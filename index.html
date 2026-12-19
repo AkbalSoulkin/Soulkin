@@ -60,6 +60,13 @@
 
 <div id="longCountLevels">
 
+<button id="cube1Button"
+        type="button"
+        aria-pressed="false"
+        onclick="toggleSoulkinCube()">
+  Cube
+</button>
+
   <div class="longCountLevel"
        data-level="hablatun"
        onclick="goToLongCountLevel(14, 11, -17264374702, 'hablatun')">
@@ -671,6 +678,14 @@
       text-anchor="start">
 </text>
 
+<!-- ===== CUBE ===== -->
+
+<g id="soulkinCube1"
+   transform="translate(550 -300) scale(1.1)"
+   style="display:none"
+   pointer-events="none">
+</g>
+
 <div id="planetLayer">
   <img id="planetMercury" src="planets/mercury.svg" alt="">
   <img id="planetVenus"   src="planets/venus.svg" alt="">
@@ -816,6 +831,7 @@
 <script src="render.js"></script>
 <script src="soulkin-tests.js"></script>
 <script src="script.js"></script>
+<script src="cube.js"></script>
 
 <script src='https://storage.ko-fi.com/cdn/scripts/overlay-widget.js'></script>
 <script>

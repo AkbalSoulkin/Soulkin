@@ -2486,6 +2486,9 @@ function updateLongCountTrigram(level){
 }
 
 function setActiveLongCountLevel(level){
+  if(level){
+    window.setSoulkinCubeVisible?.(false);
+  }
 
   document
     .querySelectorAll(".longCountLevel")
@@ -3272,6 +3275,11 @@ const heartChakra =
 heartChakra.setAttribute(
   "opacity",
   dayOffset === HEART_CHAKRA_DAY ? "1" : "0"
+);
+
+window.updateSoulkinCube?.(
+  seal,
+  dayOffset - ROOT_OFFSET
 );
 
 // Planetary cycle
@@ -6041,11 +6049,11 @@ const TRIGRAM_UNFOLD_START_DAY = Number(
 );
 
 const trigramUnfoldingFiles = [
-  "trigrams/101.svg",      // 10/11 = G3 Fire
-  "trigrams/010.svg",      // 11/11 = G7 Water
-  "other/yin.svg",         // 12/11 = G1 Heart
-  "trigrams/111.svg",      // 13/11 = G5 Heaven
-  "trigrams/000.svg"       // 14/11 = G9 Earth
+  "trigrams/001.svg",      // 10/11 = G2 
+  "trigrams/110.svg",      // 11/11 = G6 
+  "other/yin.svg",         // 12/11 = G1 
+  "trigrams/011.svg",      // 13/11 = G4 
+  "trigrams/100.svg"       // 14/11 = G8 
 ];
 
 const trigramUnfoldIndex =
@@ -6474,12 +6482,12 @@ toneTabSymbol.src = "other/yin.svg";
   occultTabSymbol.src =
     "other/yin.svg";
 
-  // Ajna = rood + 101
+  // Ajna = rood + 001
   guideTab.style.background =
     "rgba(255,0,0,0.7)";
   guideTabSymbol.style.visibility = "visible";
   guideTabSymbol.src =
-    "trigrams/101.svg";
+    "trigrams/001.svg";
 
   // Sahasrara blijft zoals bestaande code hem maakt
 }
@@ -6504,12 +6512,12 @@ toneTabSymbol.src =
   occultTabSymbol.src =
     "animals/13Chicchan.svg";
 
-  // Ajna = blauw + 010
+  // Ajna = blauw + 110
   guideTab.style.background =
     "rgba(0,0,255,0.7)";
   guideTabSymbol.style.visibility = "visible";
   guideTabSymbol.src =
-    "trigrams/010.svg";
+    "trigrams/110.svg";
 }
 
 
@@ -6564,12 +6572,12 @@ toneTabSymbol.src =
   occultTabSymbol.src =
     "animals/13Men.svg";
 
-  // Ajna = wit + 111
+  // Ajna = wit + 011
   guideTab.style.background =
     "rgba(255,255,255,0.7)";
   guideTabSymbol.style.visibility = "visible";
   guideTabSymbol.src =
-    "trigrams/111.svg";
+    "trigrams/011.svg";
 }
 
 
@@ -6594,10 +6602,10 @@ toneTabSymbol.src =
   occultTabSymbol.src =
     "animals/13Ahau.svg";
 
-  // Ajna = geel + 000
+  // Ajna = geel + 100
   guideTabSymbol.style.visibility = "visible";
   guideTabSymbol.src =
-    "trigrams/000.svg";
+    "trigrams/100.svg";
 }
 
 // ===== SVADHISTHANA: 9/11 T/M 14/11 =====
