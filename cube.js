@@ -1,3 +1,55 @@
+const cubeShowLetters = true;
+
+const cubeLetterLabels = {
+
+  // Basiswerkvelden
+
+  "00": "P",
+  "01": "B",
+  "10": "D",
+  "11": "Q",
+
+  // Yin en Yang
+
+  "0": "A",
+  "1": "Ā",
+
+  // Klinkerfamilies
+
+  "000": "O",
+  "100": "Ō",
+
+  "001": "U",
+  "101": "Ū",
+
+  "010": "E",
+  "110": "Ē",
+
+  "011": "I",
+  "111": "Ī",
+
+"0000": "H",
+"0001": "M",
+"0010": "N",
+"0011": "T",
+
+"0100": "Ş",
+"0101": "J",
+"0110": "Y",
+"0111": "R",
+
+"1000": "F",
+"1001": "V",
+"1010": "G",
+"1011": "L",
+
+"1100": "S",
+"1101": "Z",
+"1110": "C",
+"1111": "Ç",
+
+};
+
 
 (() => {
 
@@ -170,7 +222,9 @@
       "paint-order": "stroke"
     });
 
-    label.textContent = code;
+    label.textContent = cubeShowLetters
+  ? (cubeLetterLabels[code] ?? code)
+  : code;
 
     labelCell.appendChild(label);
 
@@ -580,7 +634,9 @@
         "paint-order": "stroke"
       });
 
-      label.textContent = code;
+      label.textContent = cubeShowLetters
+  ? (cubeLetterLabels[code] ?? code)
+  : code;
 
       labelCell.appendChild(label);
 
@@ -985,7 +1041,9 @@
         "paint-order": "stroke"
       });
 
-      label.textContent = code;
+      label.textContent = cubeShowLetters
+  ? (cubeLetterLabels[code] ?? code)
+  : code;
 
       labelCell.appendChild(label);
 
