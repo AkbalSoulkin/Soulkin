@@ -75,8 +75,8 @@ const cubeLetterLabels = {
   // ===== CENTRALE VIER VAKKEN =====
 
   const centerGrid = [
-    ["10", "11"],
-    ["00", "01"]
+    ["11", "01"],
+    ["10", "00"]
   ];
 
   const colors = {
