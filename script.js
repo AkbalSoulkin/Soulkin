@@ -5430,11 +5430,11 @@ const NIGHT_UNFOLD_START_DAY = Number(
 );
 
 const nightUnfolding = [
-  { code: "101", g: 3 }, // 10/11 Fire
-  { code: "010", g: 7 }, // 11/11 Water
+  { code: "001", g: 2 }, // 10/11 Fire
+  { code: "110", g: 6 }, // 11/11 Water
   { code: "0",   g: 1 }, // 12/11 Heart
-  { code: "111", g: 5 }, // 13/11 Heaven
-  { code: "000", g: 9 }  // 14/11 Earth
+  { code: "011", g: 4 }, // 13/11 Heaven
+  { code: "100", g: 8 }  // 14/11 Earth
 ];
 
 const nightUnfoldIndex =
