@@ -1919,39 +1919,34 @@ if (kind === "h" && mode === "symbols") {
 
     const a = state.h.slice(0,2);
 
-    P.forEach((c,r) => {
+    const layout = ["11", "01", "10", "00"];
 
-      P.forEach((b,col) => {
+layout.forEach((c, outer) => {
 
-        const code = a+b+c;
+  layout.forEach((b, inner) => {
 
-        cell(grid,{
+    const code = a + b + c;
 
-          kind:"h",
+    const col =
+      (outer % 2) * 2 + (inner % 2);
 
-          code,
+    const row =
+      Math.floor(outer / 2) * 2 +
+      Math.floor(inner / 2);
 
-          x:col*25,
-
-          y:r*25,
-
-          size:25,
-
-          ordinals:[0],
-
-          make:() => ({
-
-            ...state,
-
-            h:code
-
-          })
-
-        });
-
-      });
-
+    cell(grid, {
+      kind: "h",
+      code,
+      x: col * 25,
+      y: row * 25,
+      size: 25,
+      ordinals: [0],
+      make: () => ({ ...state, h: code })
     });
+
+  });
+
+});
 
     layerBar.replaceChildren();
 
