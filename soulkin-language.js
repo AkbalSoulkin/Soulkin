@@ -1620,6 +1620,67 @@
 
   }
 
+function hexBackground(code) {
+
+  const a = code.slice(0, 2);
+  const b = code.slice(2, 4);
+  const c = code.slice(4, 6);
+
+  const three = (top, mid, bottom) =>
+    `linear-gradient(180deg,
+      ${top} 0% 33.333%,
+      ${mid} 33.333% 66.667%,
+      ${bottom} 66.667% 100%
+    )`;
+
+  // Normale binaire kleurverdeling.
+  if (mode !== "symbols") {
+    return three(colors[c], colors[b], colors[a]);
+  }
+
+  // De kleuren van het oorspronkelijke mechanisme.
+  const mainColors = {
+    "01": "rgba(255,0,0,0.7)",
+    "11": "rgba(255,255,255,0.7)",
+    "10": "rgba(0,0,255,0.7)",
+    "00": "rgba(255,255,0,0.7)"
+  };
+
+  const relative =
+    typeof dayOffset === "number" &&
+    typeof daysFromCivil === "function"
+      ? dayOffset - Number(
+          daysFromCivil(-17264374702, 12, 21) -
+          daysFromCivil(1982, 8, 22)
+        )
+      : Infinity;
+
+  // De eerste 64 dagen behouden drie kleurvelden.
+  if (relative >= 0 && relative < 64) {
+    return three(
+      mainColors[c],
+      mainColors[b],
+      mainColors[a]
+    );
+  }
+
+  // Daarna dezelfde 16-dagencyclus als het mechanisme.
+  const lowerOrder = [
+    2, 2, 3, 3,
+    1, 1, 0, 0,
+    1, 1, 0, 0,
+    2, 2, 3, 3
+  ];
+
+  const lower =
+    mainColors[P[lowerOrder[hexIndex(code) % 16]]];
+
+  return `linear-gradient(180deg,
+    ${mainColors[c]} 0% 50%,
+    ${lower} 50% 100%
+  )`;
+}
+
   // ===== CREATE CELLS =====
 
   function cell(grid,{
@@ -1636,39 +1697,18 @@
 
     const box = el("div","sl-cell");
 
-    Object.assign(box.style,{
-
-      left:x+"%",
-      top:y+"%",
-
-      width:size+"%",
-      height:size+"%",
-
-      background:
-
-        kind === "h"
-
-          ? `linear-gradient(
-              180deg,
-              ${colors[code.slice(0,2)]}
-                0% 33.333%,
-              ${colors[code.slice(2,4)]}
-                33.333% 66.667%,
-              ${colors[code.slice(4)]}
-                66.667% 100%
-            )`
-
-          : color(code),
-
-      color:
-
-        kind === "h" || isLight(code)
-
-          ? "#111"
-
-          : "#fff"
-
-    });
+    Object.assign(box.style, {
+  left: x + "%",
+  top: y + "%",
+  width: size + "%",
+  height: size + "%",
+  background: kind === "h"
+    ? hexBackground(code)
+    : color(code),
+  color: kind === "h" || isLight(code)
+    ? "#111"
+    : "#fff"
+});
 
     for (const n of ordinals) {
 
@@ -1735,6 +1775,10 @@
         n,
         candidate
       );
+
+if (kind === "h" && mode === "symbols") {
+  button.style.background = "transparent";
+}
 
       button.onclick = () =>
         setState(candidate);
