@@ -3869,98 +3869,1062 @@ window.testSoulkin819Complete = function() {
 window.zoekSoulkinG6 = async function({
   aantal = 100,
   vanafJaar = 1900,
-  totJaar = 2000
+  totJaar = 2000,
+  batchGrootte = 50,
+  maxBatches = 150
 } = {}) {
 
-  if (!Number.isInteger(aantal) || aantal < 1 ||
-      !Number.isInteger(vanafJaar) ||
-      !Number.isInteger(totJaar) ||
-      vanafJaar > totJaar) {
-    throw new Error("Controleer aantal en jaartallen.");
-  }
-
-  // Soulkin-anker: 22 augustus 1982 = G9.
-  // Gebruikt de bestaande Soulkin-kalenderfunctie.
   if (typeof soulkinCalendarG !== "function") {
     throw new Error("soulkinCalendarG ontbreekt.");
   }
 
-  const query = `
-    SELECT DISTINCT ?persoon ?persoonLabel ?geboorte ?artikel
-    WHERE {
-      ?persoon wdt:P31 wd:Q5;
-               wdt:P569 ?geboorte.
+  if (!Number.isInteger(aantal) || aantal < 1 ||
+      !Number.isInteger(vanafJaar) ||
+      !Number.isInteger(totJaar) ||
+      vanafJaar > totJaar ||
+      !Number.isInteger(batchGrootte) ||
+      batchGrootte < 1 || batchGrootte > 50 ||
+      !Number.isInteger(maxBatches) || maxBatches < 1) {
+    throw new Error("Ongeldige zoekinstellingen.");
+  }
 
-      ?artikel schema:about ?persoon;
-               schema:isPartOf <https://en.wikipedia.org/>.
+  const kandidaten = [];
+  const controles = [];
+  const gezien = new Set();
 
-      FILTER(YEAR(?geboorte) >= ${vanafJaar})
-      FILTER(YEAR(?geboorte) <= ${totJaar})
+  // Onafhankelijke kalenderberekening.
+  // Anker: 22 augustus 1982 = G9.
+  function onafhankelijkeG(jaar, maand, dag) {
+    const anker = Date.UTC(1982, 7, 22);
+    const datum = Date.UTC(jaar, maand - 1, dag);
 
-      SERVICE wikibase:label {
-        bd:serviceParam wikibase:language "nl,en".
+    const dagen = Math.round(
+      (datum - anker) / 86400000
+    );
+
+    return ((dagen + 8) % 9 + 9) % 9 + 1;
+  }
+
+  function jsonp(url) {
+    return new Promise((resolve, reject) => {
+      const naam =
+        "soulkinJSONP_" +
+        Math.random().toString(36).slice(2);
+
+      const script = document.createElement("script");
+
+      const timeout = setTimeout(() => {
+        cleanup();
+        reject(new Error("API-timeout"));
+      }, 20000);
+
+      function cleanup() {
+        clearTimeout(timeout);
+        script.remove();
+        delete window[naam];
       }
-    }
-    ORDER BY ?geboorte
-    LIMIT ${Math.max(aantal * 20, 1000)}
-  `;
 
-  const endpoint = "https://query.wikidata.org/sparql";
+      window[naam] = data => {
+        cleanup();
 
-  const response = await fetch(
-    endpoint + "?query=" + encodeURIComponent(query),
-    {
-      headers: {
-        Accept: "application/sparql-results+json"
-      }
-    }
-  );
+        if (data.error) {
+          reject(new Error(
+            data.error.info || "API-fout"
+          ));
+        } else {
+          resolve(data);
+        }
+      };
 
-  if (!response.ok) {
-    throw new Error(
-      "Wikidata-fout: HTTP " + response.status
+      script.onerror = () => {
+        cleanup();
+        reject(new Error("Netwerkfout"));
+      };
+
+      script.src = url + "&callback=" +
+        encodeURIComponent(naam);
+
+      document.head.appendChild(script);
+    });
+  }
+
+  async function haalArtikelen() {
+    return jsonp(
+      "https://en.wikipedia.org/w/api.php" +
+      "?action=query" +
+      "&generator=random" +
+      "&grnnamespace=0" +
+      "&grnlimit=" + batchGrootte +
+      "&prop=pageprops" +
+      "&format=json"
     );
   }
 
-  const data = await response.json();
-  const kandidaten = [];
+  async function haalPersonen(ids) {
+    if (!ids.length) return {};
 
-  for (const item of data.results.bindings) {
-    const datum = item.geboorte.value;
-
-    const match = datum.match(
-      /^(\d{4})-(\d{2})-(\d{2})T/
+    const data = await jsonp(
+      "https://www.wikidata.org/w/api.php" +
+      "?action=wbgetentities" +
+      "&ids=" + ids.join("|") +
+      "&props=claims|labels|sitelinks" +
+      "&languages=nl|en" +
+      "&format=json"
     );
 
-    if (!match) continue;
+    return data.entities || {};
+  }
 
-    const jaar = Number(match[1]);
-    const maand = Number(match[2]);
-    const dag = Number(match[3]);
-
-    const G = soulkinCalendarG(jaar, maand, dag);
-
-    if (G !== 6) continue;
-
-    kandidaten.push({
-      naam: item.persoonLabel.value,
-      geboortedatum:
-        `${match[1]}-${match[2]}-${match[3]}`,
-      G: "G6",
-      wikipedia: item.artikel.value,
-      wikidata: item.persoon.value,
-      geboortetijd: "Onbekend",
-      enneagram: "Nog te onderzoeken"
-    });
+  for (let batch = 0; batch < maxBatches; batch++) {
 
     if (kandidaten.length >= aantal) break;
+
+    let artikelen;
+    let personen;
+
+    try {
+      artikelen = await haalArtikelen();
+
+      const paginas = Object.values(
+        artikelen.query?.pages || {}
+      );
+
+      const ids = paginas
+        .map(p => p.pageprops?.wikibase_item)
+        .filter(Boolean)
+        .filter(id => !gezien.has(id));
+
+      ids.forEach(id => gezien.add(id));
+
+      personen = await haalPersonen(ids);
+
+    } catch (error) {
+      console.warn(
+        "Batch mislukt:", batch + 1, error.message
+      );
+      continue;
+    }
+
+    for (const [id, persoon] of Object.entries(personen)) {
+
+      const claims = persoon.claims || {};
+
+      const mens = (claims.P31 || []).some(c =>
+        c.mainsnak?.datavalue?.value?.id === "Q5"
+      );
+
+      if (!mens) continue;
+
+      const geboorte = (claims.P569 || [])
+        .map(c => c.mainsnak?.datavalue?.value)
+        .find(v => v && v.precision >= 11);
+
+      if (!geboorte) continue;
+
+      const match = geboorte.time.match(
+        /^\+(\d{4})-(\d{2})-(\d{2})T/
+      );
+
+      if (!match) continue;
+
+      const jaar = Number(match[1]);
+      const maand = Number(match[2]);
+      const dag = Number(match[3]);
+
+      if (jaar < vanafJaar || jaar > totJaar) {
+        continue;
+      }
+
+      // Beide methoden onafhankelijk vergelijken.
+      const kalenderG = soulkinCalendarG(
+        jaar, maand, dag
+      );
+
+      const controleG = onafhankelijkeG(
+        jaar, maand, dag
+      );
+
+      const gelijk = kalenderG === controleG;
+
+      controles.push({
+        id,
+        kalenderG,
+        controleG,
+        gelijk
+      });
+
+      if (!gelijk) {
+        console.warn(
+          "Afwijkende G-berekening:", id,
+          kalenderG, controleG
+        );
+        continue;
+      }
+
+      if (kalenderG !== 6) continue;
+
+      const naam =
+        persoon.labels?.nl?.value ||
+        persoon.labels?.en?.value ||
+        id;
+
+      const titel =
+        persoon.sitelinks?.enwiki?.title;
+
+      const wikipedia = titel
+        ? "https://en.wikipedia.org/wiki/" +
+          encodeURIComponent(
+            titel.replace(/ /g, "_")
+          )
+        : "";
+
+      kandidaten.push({
+        naam,
+        geboortedatum:
+          `${match[1]}-${match[2]}-${match[3]}`,
+        G: "G6",
+        controle: "OK",
+        wikipedia,
+        wikidata:
+          "https://www.wikidata.org/wiki/" + id,
+        geboortetijd: "Onbekend",
+        enneagram: "Niet vastgesteld",
+        onderzoeksstatus: "Nog te beoordelen"
+      });
+
+      if (kandidaten.length >= aantal) break;
+    }
+
+    console.log(
+      `Batch ${batch + 1}/${maxBatches}: ` +
+      `${kandidaten.length}/${aantal} G6`
+    );
   }
 
-  console.table(kandidaten);
-  console.log(
-    "G6-kandidaten gevonden:",
-    kandidaten.length
+  const afwijkingen = controles.filter(
+    c => !c.gelijk
   );
 
-  return kandidaten;
+  const samenvatting = {
+    gevonden: kandidaten.length,
+    gecontroleerdeGeboortedatums: controles.length,
+    afwijkendeBerekeningen: afwijkingen.length,
+    kandidatenMetGeboortetijd: 0,
+    enneagrammenVastgesteld: 0
+  };
+
+  console.log("SAMENVATTING");
+  console.table([samenvatting]);
+
+  console.log("G6-KANDIDATEN");
+  console.table(kandidaten);
+
+  return {
+    samenvatting,
+    kandidaten,
+    controles,
+    afwijkingen
+  };
 };
+
+
+window.testSoulkinEnneagramData = function() {
+
+  // Alleen gevallen met een controleerbare
+  // geboortedatum en expliciete typering.
+  const data = [
+    {
+      naam: "Ben Higgins",
+      datum: "1989-03-23",
+      type: 4,
+      bron: "https://www.typeish.com/blog/ep-018"
+    }
+  ];
+
+  // G2 t/m G9; G1 is voorlopig niet gekoppeld.
+  const mappings = [
+    [5,7,3,1,4,6,2,8],
+    [5,7,6,1,4,3,2,8],
+    [5,8,7,1,4,3,2,6],
+    [5,8,7,1,4,6,2,3],
+    [5,8,3,2,4,6,1,7],
+    [5,8,6,2,4,3,1,7],
+    [5,7,8,2,4,3,1,6],
+    [5,7,8,2,4,6,1,3]
+  ];
+
+  const matrix = Array.from(
+    { length: 9 },
+    () => Array(9).fill(0)
+  );
+
+  const personen = data.map(p => {
+    const [jaar, maand, dag] =
+      p.datum.split("-").map(Number);
+
+    const G = soulkinCalendarG(
+      jaar, maand, dag
+    );
+
+    matrix[G - 1][p.type - 1]++;
+
+    return { ...p, G };
+  });
+
+  const scores = mappings.map((mapping, i) => {
+    let overeenkomsten = 0;
+    let vergelijkbaar = 0;
+
+    for (const p of personen) {
+      if (p.G === 1) continue;
+
+      vergelijkbaar++;
+
+      if (mapping[p.G - 2] === p.type) {
+        overeenkomsten++;
+      }
+    }
+
+    return {
+      mapping: i + 1,
+      overeenkomsten,
+      vergelijkbaar,
+      percentage: vergelijkbaar
+        ? +(100 * overeenkomsten /
+            vergelijkbaar).toFixed(1)
+        : null
+    };
+  });
+
+  const kruistabel = matrix.map((rij, i) => ({
+    G: "G" + (i + 1),
+    ...Object.fromEntries(
+      rij.map((n, j) => ["Type " + (j + 1), n])
+    )
+  }));
+
+  console.log("PERSONEN");
+  console.table(personen);
+
+  console.log("9 × 9 KRUISTABEL");
+  console.table(kruistabel);
+
+  console.log("ACHT GEOMETRISCHE MAPPINGS");
+  console.table(scores);
+
+  return {
+    personen,
+    kruistabel,
+    scores
+  };
+};
+
+
+/* ==============================================
+   SOULKIN ENNEAGRAM ONDERZOEK 2.0
+   Onafhankelijke dataset + geometrische toets
+   ============================================== */
+
+window.soulkinEnneagramOnderzoek = (() => {
+
+  const personen = [];
+
+  // Bestaande geometrische kandidaten.
+  // Elke mapping is een array met typen voor G2..G9.
+  let mappings = [];
+
+  function voegPersoonToe({
+    naam,
+    datum,
+    type,
+    bron,
+    geboortetijd = null,
+    zonsondergang = null,
+    bewijs = "zelfrapportage",
+    notitie = ""
+  }) {
+
+    if (!naam || !datum || !bron ||
+        !Number.isInteger(type) ||
+        type < 1 || type > 9) {
+      throw new Error("Ongeldige persoonsgegevens.");
+    }
+
+    const match = datum.match(
+      /^(\d{4})-(\d{2})-(\d{2})$/
+    );
+
+    if (!match) {
+      throw new Error("Gebruik datum YYYY-MM-DD.");
+    }
+
+    const jaar = +match[1];
+    const maand = +match[2];
+    const dag = +match[3];
+
+    const kalenderG = soulkinCalendarG(
+      jaar, maand, dag
+    );
+
+    let nachtG = null;
+    let status = "Geboortetijd onbekend";
+
+    // Alleen vergelijken als beide lokale tijden
+    // expliciet bekend zijn.
+    if (geboortetijd && zonsondergang) {
+
+      const tijdNaarMinuten = tijd => {
+        const m = /^(\d{2}):(\d{2})$/.exec(tijd);
+        if (!m) throw new Error("Gebruik HH:MM.");
+
+        const uren = +m[1];
+        const minuten = +m[2];
+
+        if (uren > 23 || minuten > 59) {
+          throw new Error("Ongeldige tijd.");
+        }
+
+        return uren * 60 + minuten;
+      };
+
+      const geboorteMin = tijdNaarMinuten(
+        geboortetijd
+      );
+
+      const zonMin = tijdNaarMinuten(
+        zonsondergang
+      );
+
+      // Experimentele conventie:
+      // na zonsondergang begint de volgende G.
+      nachtG = geboorteMin >= zonMin
+        ? kalenderG % 9 + 1
+        : kalenderG;
+
+      status = geboorteMin >= zonMin
+        ? "Na zonsondergang"
+        : "Voor zonsondergang";
+    }
+
+    const persoon = {
+      naam,
+      datum,
+      type,
+      bron,
+      bewijs,
+      geboortetijd,
+      zonsondergang,
+      kalenderG,
+      nachtG,
+      status,
+      notitie
+    };
+
+    personen.push(persoon);
+
+    return persoon;
+  }
+
+  function stelMappingsIn(nieuweMappings) {
+
+    if (!Array.isArray(nieuweMappings)) {
+      throw new Error("Mappings moeten een array zijn.");
+    }
+
+    for (const mapping of nieuweMappings) {
+      if (!Array.isArray(mapping) ||
+          mapping.length !== 8 ||
+          new Set(mapping).size !== 8 ||
+          mapping.some(t =>
+            !Number.isInteger(t) || t < 1 || t > 9
+          )) {
+        throw new Error(
+          "Elke mapping moet 8 unieke typen bevatten."
+        );
+      }
+    }
+
+    mappings = nieuweMappings.map(m => [...m]);
+
+    console.log(
+      mappings.length,
+      "geometrische mappings geladen."
+    );
+  }
+
+  function test({
+    gebruikNachtG = false
+  } = {}) {
+
+    const matrix = Array.from(
+      { length: 9 },
+      () => Array(9).fill(0)
+    );
+
+    const gebruikt = [];
+    const uitgesloten = [];
+
+    for (const p of personen) {
+
+      const G = gebruikNachtG
+        ? p.nachtG
+        : p.kalenderG;
+
+      if (G == null) {
+        uitgesloten.push(p);
+        continue;
+      }
+
+      matrix[G - 1][p.type - 1]++;
+
+      gebruikt.push({
+        ...p,
+        G
+      });
+    }
+
+    const kruistabel = matrix.map((rij, i) => ({
+      G: "G" + (i + 1),
+      ...Object.fromEntries(
+        rij.map((waarde, j) => [
+          "Type " + (j + 1),
+          waarde
+        ])
+      )
+    }));
+
+    const scores = mappings.map((mapping, i) => {
+
+      let correct = 0;
+      let vergelijkbaar = 0;
+
+      for (const p of gebruikt) {
+
+        // G1 heeft geen vaste typekoppeling
+        // binnen deze achtvoudige mapping.
+        if (p.G === 1) continue;
+
+        vergelijkbaar++;
+
+        if (mapping[p.G - 2] === p.type) {
+          correct++;
+        }
+      }
+
+      return {
+        mapping: i + 1,
+        correct,
+        vergelijkbaar,
+        percentage: vergelijkbaar
+          ? +(100 * correct /
+              vergelijkbaar).toFixed(2)
+          : null,
+        reeks: mapping.join(",")
+      };
+    });
+
+    scores.sort((a, b) =>
+      b.correct - a.correct
+    );
+
+    // Groepeer mappings met exact dezelfde
+    // voorspellingen op de waargenomen G-posities.
+    const groepen = new Map();
+
+    for (const mapping of mappings) {
+
+      const sleutel = gebruikt
+        .filter(p => p.G !== 1)
+        .map(p => mapping[p.G - 2])
+        .join(",");
+
+      if (!groepen.has(sleutel)) {
+        groepen.set(sleutel, 0);
+      }
+
+      groepen.set(
+        sleutel,
+        groepen.get(sleutel) + 1
+      );
+    }
+
+    const onafhankelijkeVoorspellingen =
+      [...groepen.entries()].map(
+        ([voorspelling, aantalMappings]) => ({
+          voorspelling,
+          aantalMappings
+        })
+      );
+
+    console.log("PERSONEN");
+    console.table(gebruikt);
+
+    console.log("9 × 9 KRUISTABEL");
+    console.table(kruistabel);
+
+    console.log("MAPPING-SCORES");
+    console.table(scores);
+
+    console.log(
+      "VERSCHILLENDE VOORSPELLINGSPATRONEN"
+    );
+    console.table(onafhankelijkeVoorspellingen);
+
+    console.log("SAMENVATTING");
+    console.table([{
+      personenTotaal: personen.length,
+      gebruikt: gebruikt.length,
+      uitgesloten: uitgesloten.length,
+      mappings: mappings.length,
+      verschillendePatronen:
+        onafhankelijkeVoorspellingen.length
+    }]);
+
+    return {
+      gebruikt,
+      uitgesloten,
+      kruistabel,
+      scores,
+      onafhankelijkeVoorspellingen
+    };
+  }
+
+  return {
+    voegPersoonToe,
+    stelMappingsIn,
+    test,
+    personen
+  };
+
+})();
+
+
+/* ==============================================
+   EERSTE ONDERZOEKSPERSONEN
+   ============================================== */
+
+soulkinEnneagramOnderzoek.voegPersoonToe({
+  naam: "Ben Higgins",
+  datum: "1989-03-23",
+  type: 4,
+  bron: "https://www.typeish.com/blog/ep-018",
+  bewijs: "zelfrapportage",
+  notitie: "Geboortetijd nog niet bevestigd."
+});
+
+soulkinEnneagramOnderzoek.voegPersoonToe({
+  naam: "Dave Barnes",
+  datum: "1978-06-20",
+  type: 7,
+  bron: "https://www.typologypodcast.com/",
+  bewijs: "zelfrapportage",
+  notitie: "Geboortetijd onbekend."
+});
+
+
+window.soulkinEnneagramDataset = (() => {
+  const onderzoek = window.soulkinEnneagramOnderzoek;
+
+  if (!onderzoek || !Array.isArray(onderzoek.personen)) {
+    throw new Error("soulkinEnneagramOnderzoek.personen ontbreekt.");
+  }
+
+const eigenPersonen = [
+  {
+    naam: "Ikzelf",
+    datum: "1982-08-24",
+    kalenderG: "G2",
+    type: 5,
+    alternatieveTypen: [],
+    bron: "Meerdere eigen Enneagramtests",
+    bewijs: "meerdere tests",
+    status: "bevestigd",
+    notitie: "G2 op geboortedag; type 5 komt het vaakst naar voren."
+  },
+  {
+    naam: "Greer Grammer",
+    datum: "1992-02-15",
+    type: 9,
+    alternatieveTypen: [],
+    bron: "https://www.typeish.com/blog/ep-019",
+    bewijs: "zelfrapportage in interview",
+    status: "bevestigd"
+  },
+  {
+    naam: "Tori Kelly",
+    datum: "1992-12-14",
+    type: 4,
+    alternatieveTypen: [],
+    bewijs: "interviewtypering",
+    status: "bevestigd"
+  },
+{
+  naam: "Joel Smallbone",
+  datum: "1984-06-05",
+  type: 3,
+  alternatieveTypen: [],
+  bron: "https://www.typologypodcast.com/podcast/2024/joelsmallbone",
+  datumBron: "https://www.imdb.com/name/nm3522635/bio/",
+  bewijs: "zelfrapportage in interview",
+  status: "bevestigd",
+  notitie: "Enneagramtype 3; geboortetijd onbekend."
+},
+{
+  naam: "Jill Phillips",
+  datum: "1976-02-15",
+  type: 6,
+  alternatieveTypen: [],
+  bron: "https://www.typologypodcast.com/podcast/2017/09/07/episode10/panelof6s",
+  datumBron: "https://musicbrainz.org/artist/3e32694f-74c5-4787-ac34-2c0879c42569",
+  bewijs: "zelfrapportage in groepsinterview",
+  status: "bevestigd",
+  notitie: "Enneagramtype 6; geboortetijd onbekend."
+},
+{
+  naam: "Chelsea Handler",
+  datum: "1975-02-25",
+  type: 8,
+  alternatieveTypen: [],
+  bron: "https://www.iheart.com/podcast/1119-life-will-be-the-death-of-30919373/episode/my-psychiatrist-explains-my-personality-and-46253447/",
+  datumBron: "https://www.imdb.com/name/nm1314546/bio/",
+  bewijs: "expliciete zelfrapportage in podcast",
+  status: "bevestigd",
+  notitie: "Enneagramtype 8 meerdere keren zelf bevestigd; geboortetijd onbekend."
+},
+{
+  naam: "Andy Stanley",
+  datum: "1958-05-16",
+  type: 1,
+  alternatieveTypen: [],
+  bron: "https://www.typologypodcast.com/podcast/2020/01/10/episodes04-015/andystanley",
+  datumBron: "https://www.charlesstanley.com/timeline",
+  bewijs: "podcasttypering, zelfrapportage nog te verifiëren",
+  status: "bevestigd",
+  notitie: "Type 1 volgens Typology; geboortetijd onbekend."
+},
+{
+  naam: "Gwyneth Paltrow",
+  datum: "1972-09-27",
+  type: 1,
+  alternatieveTypen: [],
+  bron: "https://podcasts.happyscribe.com/good-hang-with-amy-poehler/gwyneth-paltrow-4294643f-e830-43d9-a6f9-64e6374abb79",
+  datumBron: "https://www.biography.com/actors/gwyneth-paltrow",
+  bewijs: "expliciete zelfrapportage in podcast",
+  status: "bevestigd",
+  notitie: "Zegt zelf: I think I'm an enneagram one. Geboortetijd onbekend."
+},
+{
+  naam: "Amy Poehler",
+  datum: "1971-09-16",
+  type: 8,
+  alternatieveTypen: [],
+  bron: "https://podcasts.happyscribe.com/good-hang-with-amy-poehler/gwyneth-paltrow-4294643f-e830-43d9-a6f9-64e6374abb79",
+  datumBron: "https://www.biography.com/actors/amy-poehler",
+  bewijs: "expliciete zelfrapportage in podcast",
+  status: "bevestigd",
+  notitie: "Type 8 bevestigd rond minuut 42:25. Geboortetijd onbekend."
+},
+{
+  naam: "Claire Danes",
+  datum: "1979-04-12",
+  type: 8,
+  alternatieveTypen: [],
+  bron: "https://podcasts.happyscribe.com/good-hang-with-amy-poehler/claire-danes",
+  datumBron: "https://www.biography.com/actors/claire-danes",
+  bewijs: "zelfgerapporteerde Enneagramtest",
+  status: "bevestigd",
+  notitie: "Type 8 volgens recente eigen test, bevestigd rond 13:35. Zelftypering nog voorlopig; geboortetijd onbekend."
+},
+{
+  naam: "Nikki Glaser",
+  datum: "1984-06-01",
+  type: 3,
+  alternatieveTypen: [],
+  bron: "https://podcasts.happyscribe.com/armchair-expert-with-dax-shepard/nikki-glaser-bbdfe156-d481-474d-bbbc-e611690675ff",
+  datumBron: "https://www.imdb.com/name/nm3218751/bio/",
+  bewijs: "expliciete zelfrapportage in podcast",
+  status: "bevestigd",
+  notitie: "Type 3 in Armchair Expert; geboortetijd onbekend."
+},
+{
+  naam: "Chappell Roan",
+  datum: "1998-02-19",
+  type: 8,
+  alternatieveTypen: [],
+  bron: "https://www.wmagazine.com/culture/chappell-roan-cover-interview-2025",
+  datumBron: "https://www.biography.com/musicians/a62335057/chappell-roan",
+  bewijs: "expliciete zelfrapportage in interview",
+  status: "bevestigd",
+  notitie: "Type 8 ook bevestigd in Call Her Daddy; geboortetijd onbekend."
+},
+{
+  naam: "Alanis Morissette",
+  datum: "1974-06-01",
+  type: 4,
+  alternatieveTypen: [],
+  bron: "https://podcasts.happyscribe.com/good-hang-with-amy-poehler/alanis-morissette-live",
+  datumBron: "https://www.canadaswalkoffame.com/inductees/alanis-morissette/",
+  bewijs: "expliciete zelfrapportage in podcast",
+  status: "bevestigd",
+  notitie: "Type 4 bevestigd rond 48:49; geboortetijd onbekend."
+},
+{
+  naam: "Kate McKinnon",
+  datum: "1984-01-06",
+  type: 4,
+  alternatieveTypen: [],
+  bron: "https://podcasts.happyscribe.com/good-hang-with-amy-poehler/kate-mckinnon-98c75adb-4e33-4c14-ac9f-630bc4b0c42c",
+  datumBron: "https://www.biography.com/actors/kate-mckinnon",
+  bewijs: "expliciete zelfrapportage",
+  status: "bevestigd",
+  notitie: "Type 4 rond minuut 17; geboortetijd onbekend."
+},
+{
+  naam: "Mindy Kaling",
+  datum: "1979-06-24",
+  type: 6,
+  alternatieveTypen: [],
+  bron: "https://podcasts.happyscribe.com/good-hang-with-amy-poehler/mindy-kaling-348351a0-db10-4443-8693-fbd9828b0fe2",
+  datumBron: "https://www.imdb.com/name/nm1411676/bio/",
+  bewijs: "expliciete zelfrapportage",
+  status: "bevestigd",
+  notitie: "Type 6 rond minuut 25; geboortetijd onbekend."
+},
+{
+  naam: "Colman Domingo",
+  datum: "1969-11-28",
+  type: 8,
+  alternatieveTypen: [],
+  bron: "https://podcasts.happyscribe.com/good-hang-with-amy-poehler/colman-domingo-7ceb3117-2ff1-49e2-aba0-e114e16107cf",
+  datumBron: "https://goldenglobes.com/person/colman-domingo/",
+  bewijs: "testuitslag gerapporteerd door gesprekspartner",
+  status: "onzeker",
+  notitie: "Volgens Amy testte Colman als type 8; eigen bevestiging nog te controleren."
+},
+{
+  naam: "Rachel Dratch",
+  datum: "1966-02-22",
+  type: 9,
+  alternatieveTypen: [],
+  bron: "https://podcasts.happyscribe.com/good-hang-with-amy-poehler/rachel-dratch",
+  datumBron: "https://www.ibdb.com/broadway-cast-staff/rachel-dratch-389728",
+  bewijs: "typering door gesprekspartner",
+  status: "onzeker",
+  notitie: "Type 9 genoemd rond 1:10; eigen bevestiging nog niet gecontroleerd."
+},
+{
+  naam: "Abbi Jacobson",
+  datum: "1984-02-01",
+  type: 8,
+  alternatieveTypen: [],
+  bron: "https://podcasts.happyscribe.com/good-hang-with-amy-poehler/d-arcy-carden-live",
+  datumBron: "https://www.imdb.com/name/nm3434305/bio/",
+  bewijs: "introductie door podcastpresentator",
+  status: "onzeker",
+  notitie: "Als type 8 geïntroduceerd; eigen bevestiging nog niet gecontroleerd."
+},
+{
+  naam: "Maya Rudolph",
+  datum: "1972-07-27",
+  type: 7,
+  alternatieveTypen: [],
+  bron: "https://metacast.app/podcast/good-hang-with-amy-poehler/7x3o9xCp/maya-rudolph-live/Am3lOdej",
+  datumBron: "https://www.biography.com/actors/maya-rudolph",
+  bewijs: "typering door Amy Poehler, gedeeltelijk erkend door Maya",
+  status: "onzeker",
+  notitie: "Maya zegt haar Enneagramtype niet te herinneren; Amy noemt type 7. Geboortetijd onbekend."
+},
+{
+  naam: "Megan Fox",
+  datum: "1986-05-16",
+  type: 4,
+  alternatieveTypen: [],
+  bron: "https://podcasts.happyscribe.com/call-her-daddy/megan-fox-burned-at-the-stake-video",
+  datumBron: "https://www.biography.com/actor/megan-fox",
+  bewijs: "expliciete zelfrapportage in interview",
+  status: "bevestigd",
+  notitie: "Type 4 rond minuut 20; geboortetijd onbekend."
+},
+{
+  naam: "Seth Meyers",
+  datum: "1973-12-28",
+  type: 3,
+  alternatieveTypen: [],
+  bron: "https://podcasts.apple.com/us/podcast/seth-meyers/id1795483480?i=1000710994282",
+  datumBron: "https://goldenglobes.com/person/seth-meyers/",
+  bewijs: "secundaire vermelding; eigen uitspraak niet bevestigd",
+  status: "onzeker",
+  notitie: "Type 3 genoemd in communitydiscussie; primaire zelfrapportage nog te controleren. Geboortetijd onbekend."
+}
+
+
+];
+
+
+  const nummer = s => Number(String(s).replace(/^G/i, ""));
+
+  function leesType(p) {
+    const waarde = p.type;
+    const n = Number(waarde);
+    return Number.isInteger(n) && n >= 1 && n <= 9 ? n : null;
+  }
+
+  function leesG(p) {
+    const waarde = p.kalenderG ??
+      soulkinCalendarG(...p.datum.split("-").map(Number));
+    const n = nummer(waarde);
+    return Number.isInteger(n) && n >= 1 && n <= 9 ? n : null;
+  }
+
+  function allePersonen() {
+    const basis = onderzoek.personen || [];
+    const samen = [...basis, ...eigenPersonen];
+    const gezien = new Set();
+
+    return samen.filter(p => {
+      const sleutel = `${p.naam}|${p.datum}`.toLowerCase();
+      if (gezien.has(sleutel)) return false;
+      gezien.add(sleutel);
+      return true;
+    });
+  }
+
+  function voegToe({
+    naam, datum, type = null, alternatieveTypen = [],
+    bron = "", datumBron = "", bewijs = "onbekend",
+    status = "bevestigd", notitie = ""
+  }) {
+    if (!naam || !/^\d{4}-\d{2}-\d{2}$/.test(datum)) {
+      throw new Error("Naam en datum (YYYY-MM-DD) verplicht.");
+    }
+
+    const bestaat = allePersonen().some(p =>
+      p.naam.toLowerCase() === naam.toLowerCase() &&
+      p.datum === datum
+    );
+
+    if (bestaat) {
+      console.warn("Persoon bestaat al:", naam);
+      return null;
+    }
+
+    const persoon = {
+      naam, datum, type, alternatieveTypen,
+      bron, datumBron, bewijs, status, notitie,
+      kalenderG: soulkinCalendarG(
+        ...datum.split("-").map(Number)
+      )
+    };
+
+    eigenPersonen.push(persoon);
+    console.log("Toegevoegd:", persoon);
+    return persoon;
+  }
+
+  function analyse({ alleenBevestigd = true } = {}) {
+    const personen = allePersonen();
+    const matrix = Array.from(
+      { length: 9 },
+      () => Array(9).fill(0)
+    );
+
+    const uitgesloten = [];
+    const gebruikt = [];
+
+    for (const p of personen) {
+      const type = leesType(p);
+      const G = leesG(p);
+      const alternatieven = p.alternatieveTypen || [];
+
+      const onzeker =
+        p.status === "onzeker" ||
+        alternatieven.length > 0;
+
+      if (
+        type === null ||
+        G === null ||
+        (alleenBevestigd && onzeker)
+      ) {
+        uitgesloten.push({
+          naam: p.naam,
+          type: p.type,
+          G,
+          reden: type === null ? "Geen geldig hoofdtype" :
+            G === null ? "Geen geldige G" :
+            "Type onzeker"
+        });
+        continue;
+      }
+
+      matrix[G - 1][type - 1]++;
+
+      gebruikt.push({
+        naam: p.naam,
+        datum: p.datum,
+        G: "G" + G,
+        type,
+        bewijs: p.bewijs,
+        bron: p.bron
+      });
+    }
+
+    const rijen = matrix.map((a, i) => ({
+      G: "G" + (i + 1),
+      ...Object.fromEntries(
+        a.map((n, j) => ["type" + (j + 1), n])
+      ),
+      totaal: a.reduce((x, y) => x + y, 0)
+    }));
+
+    const typeTotalen = Array.from(
+      { length: 9 },
+      (_, j) => matrix.reduce((s, rij) => s + rij[j], 0)
+    );
+
+    console.log("SOULKIN × ENNEAGRAM — ONAFHANKELIJKE DATASET");
+    console.table(rijen);
+
+    console.log("TOTALEN PER ENNEAGRAMTYPE");
+    console.table(typeTotalen.map((n, i) => ({
+      type: i + 1,
+      aantal: n
+    })));
+
+    console.log("SAMENVATTING");
+    console.table([{
+      personenTotaal: personen.length,
+      gebruikt: gebruikt.length,
+      uitgesloten: uitgesloten.length,
+      GPosities: 9,
+      Enneagramtypen: 9
+    }]);
+
+    if (uitgesloten.length) {
+      console.log("UITGESLOTEN / ONZEKER");
+      console.table(uitgesloten);
+    }
+
+    return {
+      matrix,
+      rijen,
+      typeTotalen,
+      gebruikt,
+      uitgesloten,
+      personenTotaal: personen.length
+    };
+  }
+
+  function exporteer() {
+    const json = JSON.stringify(allePersonen(), null, 2);
+    console.log(json);
+    return json;
+  }
+
+  return {
+    personen: eigenPersonen,
+    allePersonen,
+    voegToe,
+    analyse,
+    exporteer
+  };
+})();
