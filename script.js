@@ -3114,6 +3114,24 @@ heartTriangleB.setAttribute(
   ].join(" ")
 );
 
+// ===== YANG HEART =====
+
+const toneHeartStar =
+  document.getElementById("heartStar").cloneNode(true);
+
+toneHeartStar.id = "toneHeartStar";
+
+toneHeartStar.querySelector("#heartTriangleA").id =
+  "toneHeartTriangleA";
+
+toneHeartStar.querySelector("#heartTriangleB").id =
+  "toneHeartTriangleB";
+
+toneHeartStar.setAttribute("opacity", "0");
+toneHeartStar.style.pointerEvents = "none";
+
+document.getElementById("heartStar").after(toneHeartStar);
+
 window.updateLanguage = function(){
 
   document.querySelector(".aboutTitle").innerHTML =
@@ -5023,6 +5041,53 @@ heartTriangleB.setAttribute("transform", heartTransform);
 heartTriangleA.setAttribute("opacity", heartOpacity);
 heartTriangleB.setAttribute("opacity", heartOpacity);
 
+// ===== TOON 9 - YANG HEART =====
+
+const isToneHeartDay =
+  tone === 9 &&
+  !beforeOrAtRoot;
+
+let toneHeartScale = 1;
+let toneHeartOpacity = 0;
+
+if(isToneHeartDay){
+
+  if([1, 11].includes(seal)){
+
+    // Ik / Eb
+    toneHeartScale = 1;
+    toneHeartOpacity = 1;
+
+  } else if([4, 8, 14, 18].includes(seal)){
+
+    // Chicchan / Muluc / Men / Cauac
+    toneHeartScale = 0.8;
+    toneHeartOpacity = 0.8;
+
+  } else {
+
+    toneHeartScale = 0.6;
+    toneHeartOpacity = 0.6;
+
+  }
+}
+
+toneHeartStar.setAttribute(
+  "transform",
+  `rotate(${heartAngle - 90}) scale(${toneHeartScale})`
+);
+
+toneHeartStar.setAttribute(
+  "opacity",
+  toneHeartOpacity
+);
+
+// Sterkste hart bepaalt de achtergrond.
+
+backgroundOpacity = Math.max(
+  backgroundOpacity,
+  toneHeartOpacity
+);
 
 // ===== SPECIALE HART =====
 
