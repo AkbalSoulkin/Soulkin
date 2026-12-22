@@ -410,10 +410,19 @@ return;
 
 if(activePage === "sahasrara"){
 
+  if(dayOffset < ROOT_OFFSET + 10){
+
   setPanelBackground(
-  panel,
-  `backgrounds/toon_${tone}.png`
-);
+    panel,
+    `backgrounds/toon_${tone}.png`
+  );
+
+} else {
+
+  panel.style.background =
+    "rgba(255,255,255,0.18)";
+
+}
 
 const toneText =
   pages.sahasrara?.[tone] ?? "";
@@ -601,7 +610,19 @@ if(dayOffset < SAHASRARA_TEXT_START_DAY){
 
 // Vanaf 15/11: alleen Night + vaste Ajna achtergrond
 
-setPanelBackground(panel, "backgrounds/ajna.png");
+if(dayOffset < ROOT_OFFSET + 10){
+
+  setPanelBackground(
+    panel,
+    "backgrounds/ajna.png"
+  );
+
+} else {
+
+  panel.style.background =
+    ChakraBackgrounds.ajna;
+
+}
 
 setPanelContent(
   title,

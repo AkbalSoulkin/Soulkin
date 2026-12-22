@@ -2941,31 +2941,17 @@ function showOperatorText(){
 
   infoPanelTitle.classList.remove("chakraTitle");
 
-infoPanelTitle.textContent =
+  infoPanelTitle.textContent =
     lang.operator;
 
-const operatorBackgrounds = {
-  1:  "rgba(120,0,0,0.35)",       // rood
-  2:  "rgba(255,220,0,0.25)",     // geel
-  3:  "rgba(255,255,255,0.18)",   // wit
-  4:  "rgba(80,180,255,0.25)",    // blauw
-  5:  "rgba(120,0,0,0.35)",       // rood
-  6:  "rgba(255,220,0,0.25)",     // geel
-  7:  "rgba(255,255,255,0.18)",   // wit
-  8:  "rgba(80,180,255,0.25)",    // blauw
-  9:  "rgba(0,128,0,0.25)",       // groen
-  10: "rgba(120,0,0,0.35)",       // rood
-  11: "rgba(255,220,0,0.25)",     // geel
-  12: "rgba(255,255,255,0.18)",   // wit
-  13: "rgba(80,180,255,0.25)"     // blauw
-};
-
-infoPanel.style.backgroundImage = "none";
-infoPanel.style.backgroundColor =
-  operatorBackgrounds[operator];
+  setPanelBackground(
+    infoPanel,
+    `backgrounds/toon_${operator}.png`
+  );
 
   infoPanelContent.innerHTML =
     operatorPages[operator] ?? "";
+
 }
 
 function showWavespellText(){
@@ -2986,51 +2972,26 @@ function showWavespellText(){
     wavespellWorkfieldLanguages[language] ||
     wavespell_workfields_en;
 
-
-  // ===== TITEL =====
+  const workfieldNames = [
+    "imix", "ik", "akbal", "kan", "chicchan",
+    "cimi", "manik", "lamat", "muluc", "oc",
+    "chuen", "eb", "ben", "ix", "men",
+    "cib", "caban", "etznab", "cauac", "ahau"
+  ];
 
   infoPanelTitle.classList.remove("chakraTitle");
 
-infoPanelTitle.textContent =
+  infoPanelTitle.textContent =
     lang.workfield;
-
-
-  // ===== TEKST =====
 
   infoPanelContent.innerHTML =
     workfieldPages[workfieldSeal + 1] ?? "";
 
+  setPanelBackground(
+    infoPanel,
+    `backgrounds/${workfieldNames[workfieldSeal]}.png`
+  );
 
-  // ===== WAVESPELL-KLEUR =====
-  // 11/11 = toon 1 van eerste volledige wavespell.
-  // 10/11 hoort visueel al bij rood.
-
-  const wavespellColorStart =
-    WAVESPELL_FRACTAL_START_DAY + 1;
-
-  const wavespellBlock =
-    dayOffset < wavespellColorStart
-      ? 0
-      : Math.floor(
-          (dayOffset - wavespellColorStart) / 13
-        );
-
-  const colorIndex =
-    ((wavespellBlock % 4) + 4) % 4;
-
-
-  // ===== ZELFDE ACHTERGRONDEN ALS CHAKRA'S =====
-
-  const wavespellBackgrounds = [
-    "rgba(120,0,0,0.35)",       // rood    = Muladhara
-    "rgba(255,255,255,0.18)",   // wit     = Sahasrara
-    "rgba(80,180,255,0.25)",    // blauw   = Vishuddha
-    "rgba(255,220,0,0.25)"      // geel    = Manipura
-  ];
-
-  infoPanel.style.backgroundImage = "none";
-  infoPanel.style.background =
-    wavespellBackgrounds[colorIndex];
 }
 
 function getWavespellOperator(){
@@ -3521,11 +3482,10 @@ const name = planetaryNames[seal];
 
   content.innerHTML = pages[seal + 1] ?? "";
 
-  panel.style.backgroundImage =
-    `url("backgrounds/${name}.png")`;
-
-  panel.style.backgroundSize = "cover";
-  panel.style.backgroundPosition = "center";
+  setPanelBackground(
+  panel,
+  `backgrounds/${seal + 1}.png`
+);
 }
 
 const planetaryWorkfieldButton =
