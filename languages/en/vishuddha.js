@@ -1,260 +1,122 @@
 const vishuddhaPages_en = {
 
 1: `
-0001 (Imix) · Source
-
-<br><br>
-
-People with Source often naturally form the beginning of a new development.
-
-They bring forth ideas, possibilities, or initiatives and give others the space to build upon them.
-
-Their strength lies in creating a new beginning, while their challenge may be that they focus more strongly on starting than on completing what they have set in motion.
+<strong>0001 (Imix) · Source</strong><br>
+<em>Red Dragon</em><br><br>
 
 `,
 
 2: `
-0011 (Ik) · Information
-
-<br><br>
-
-People with Information often naturally recognize patterns, connections, and meaning.
-
-They gather, organize, and share knowledge, allowing new insights to emerge.
-
-Their strength lies in making coherence within information visible, while their challenge may be that they become lost in too many possibilities or continue searching for more information before making a decision.
+<strong>0011 (Ik) · Information</strong><br>
+<em>White Wind</em><br><br>
 
 `,
 
 3: `
-0010 (Akbal) · Imagination
-
-<br><br>
-
-People with Imagination often naturally form a rich inner world.
-
-They see possibilities, images, and meanings that are not yet visible and give form to what previously existed only as an idea.
-
-Their strength lies in making inner possibilities visible, while their challenge may be that they become lost in their own inner world or keep searching for too long before bringing their ideas into reality.
+<strong>0010 (Akbal) · Imagination</strong><br>
+<em>Blue Night</em><br><br>
 
 `,
 
 4: `
-0000 (Kan) · Potential
-
-<br><br>
-
-People with Potential often naturally recognize what can grow into something new.
-
-They see possibilities before they become visible and encourage growth in themselves, others, or their surroundings.
-
-Their strength lies in recognizing and developing hidden possibilities, while their challenge may be that they keep waiting for the right moment or leave their possibilities unrealized.
+<strong>0000 (Kan) · Potential</strong><br>
+<em>Yellow Seed</em><br><br>
 
 `,
 
 5: `
-01 (Chicchan) · Energy
-
-<br><br>
-
-People with Energy often naturally sense when something needs to be set in motion.
-
-They bring vitality, drive, and change and encourage development by taking action.
-
-Their strength lies in turning energy into movement, while their challenge may be that they use their energy too impulsively or spread it across too many directions at once.
+<strong>01 (Chicchan) · Energy</strong><br>
+<em>Red Serpent</em><br><br>
 
 `,
 
 6: `
-0111 (Cimi) · Boundaries
-
-<br><br>
-
-People with Boundaries often naturally recognize when something has reached its limit.
-
-They help create space for change by letting go of what no longer fits and allowing new possibilities to enter.
-
-Their strength lies in both guarding and extending boundaries, while their challenge may be that they hold on to certainty for too long or find it difficult to let go of what is familiar.
+<strong>0111 (Cimi) · Boundaries</strong><br>
+<em>White Worldbridger</em><br><br>
 
 `,
 
 7: `
-0110 (Manik) · Interaction
-
-<br><br>
-
-People with Interaction often naturally bring people, ideas, or experiences into connection with one another.
-
-They learn through exchange and influence their surroundings through what they do, share, and apply.
-
-Their strength lies in creating meaningful interaction, while their challenge may be that they adapt too much to others or postpone their own development by constantly being there for others.
+<strong>0110 (Manik) · Interaction</strong><br>
+<em>Blue Hand</em><br><br>
 
 `,
+
 8: `
-0100 (Lamat) · Value
-
-<br><br>
-
-People with Value often naturally recognize what truly has meaning.
-
-They express beauty, quality, and harmony by giving attention to what is valuable to themselves and others.
-
-Their strength lies in making meaning visible, while their challenge may be that they are guided by judgments, extremes, or the need for recognition, causing the true value to fade from view.
+<strong>0100 (Lamat) · Value</strong><br>
+<em>Yellow Star</em><br><br>
 
 `,
 
 9: `
-0101 (Muluc) · Flow
-
-<br><br>
-
-People with Flow often naturally sense what wants to be set in motion.
-
-They set ideas, feelings, and developments in motion and adapt easily to changing circumstances.
-
-Their strength lies in allowing what wants to move forward to keep flowing, while their challenge may be that they are carried away by their own feelings or have difficulty maintaining direction when everything is constantly changing.
+<strong>0101 (Muluc) · Flow</strong><br>
+<em>Red Moon</em><br><br>
 
 `,
 
 10: `
-11 (Oc) · Relationship
-
-<br><br>
-
-People with Relationship often naturally build lasting connections with people, ideas, or communities.
-
-They create trust through involvement, cooperation, and loyalty to what truly has meaning for them.
-
-Their strength lies in connecting people through mutual trust, while their challenge may be that they become too attached to relationships, expectations, or ideals, leaving less room for growth.
+<strong>11 (Oc) · Relationship</strong><br>
+<em>White Dog</em><br><br>
 
 `,
 
 11: `
-1110 (Chuen) · Expression
-
-<br><br>
-
-People with Expression often naturally bring their inner world outward.
-
-They give form to ideas, feelings, and experiences and inspire others through their creativity, humor, or way of communicating.
-
-Their strength lies in making visible what lives within, while their challenge may be that they become lost in outward display or continue playing with possibilities without truly expressing them.
+<strong>1110 (Chuen) · Expression</strong><br>
+<em>Blue Monkey</em><br><br>
 
 `,
 
 12: `
-1100 (Eb) · Life Path
-
-<br><br>
-
-People with Life Path often develop step by step through their own experiences.
-
-They connect what they learn along the way into a direction that can help not only themselves, but others move forward as well.
-
-Their strength lies in consciously shaping their own development, while their challenge may be that they subordinate their own needs to those of others or continue holding on to experiences from the past.
+<strong>1100 (Eb) · Life Path</strong><br>
+<em>Yellow Human</em><br><br>
 
 `,
 
 13: `
-1101 (Ben) · Structure
-
-<br><br>
-
-People with Structure often naturally bring order and direction to complex situations.
-
-From a clear vision, they build a solid foundation upon which others can continue to build and know how to turn ideas into lasting forms.
-
-Their strength lies in creating stability and direction, while their challenge may be that they hold on to existing beliefs or structures when renewal is precisely what is needed.
+<strong>1101 (Ben) · Structure</strong><br>
+<em>Red Skywalker</em><br><br>
 
 `,
 
 14: `
-1111 (Ix) · Consciousness
-
-<br><br>
-
-People with Consciousness often naturally perceive what is present beneath the surface.
-
-They connect insight, intuition, and experience into a deeper understanding of themselves, others, and their surroundings.
-
-Their strength lies in becoming conscious of what is truly happening, while their challenge may be that they become lost in their own beliefs or close themselves off too much from other perspectives.
+<strong>1111 (Ix) · Consciousness</strong><br>
+<em>White Wizard</em><br><br>
 
 `,
+
 15: `
-10 (Men) · Perspective
-
-<br><br>
-
-People with Perspective often naturally see the larger whole.
-
-They recognize possibilities and developments that still remain outside the view of others and bring a vision that can provide direction for the future.
-
-Their strength lies in broadening insight by looking from different points of view, while their challenge may be that they become lost in ideals or distance themselves from the reality in which their vision must take form.
+<strong>10 (Men) · Perspective</strong><br>
+<em>Blue Eagle</em><br><br>
 
 `,
 
 16: `
-1000 (Cib) · Trace
-
-<br><br>
-
-People with Trace often naturally recognize which experiences have lasting meaning.
-
-They learn from what has been and use those insights to provide direction for themselves and others.
-
-Their strength lies in making visible the lessons that experiences leave behind, while their challenge may be that they hold on to old beliefs or events, leaving less room for new possibilities.
+<strong>1000 (Cib) · Trace</strong><br>
+<em>Yellow Warrior</em><br><br>
 
 `,
 
 17: `
-1001 (Caban) · Manifestation
-
-<br><br>
-
-People with Manifestation often naturally bring ideas, insights, or possibilities into expression within reality.
-
-They connect thought and action and give form to changes that contribute to further development.
-
-Their strength lies in making visible what previously existed only as a possibility, while their challenge may be that they hold on to their own beliefs or try too strongly to shape reality through their thinking.
+<strong>1001 (Caban) · Manifestation</strong><br>
+<em>Red Earth</em><br><br>
 
 `,
 
 18: `
-1011 (Etznab) · Reflection
-
-<br><br>
-
-People with reflection often naturally recognize what truly corresponds with reality.
-
-They see through appearances, bring clarity to complex situations, and help distinguish between what is true and what merely appears to be.
-
-Their strength lies in making truth visible without losing sight of coherence, while their challenge may be that they judge too harshly, hold on to their own beliefs, or forget that truth also requires openness to other perspectives.
+<strong>1011 (Etznab) · Reflection</strong><br>
+<em>White Mirror</em><br><br>
 
 `,
 
 19: `
-1010 (Cauac) · Coherence
-
-<br><br>
-
-People with Coherence often naturally recognize how separate parts are connected to one another.
-
-They bring change not to disrupt, but to allow a new balance to emerge in which everything works together more effectively.
-
-Their strength lies in restoring coherence through development and renewal, while their challenge may be that they want too much change at once or create unrest before a new balance has had the chance to form.
+<strong>1010 (Cauac) · Coherence</strong><br>
+<em>Blue Storm</em><br><br>
 
 `,
 
 20: `
-00 (Ahau) · Essence
-
-<br><br>
-
-People with Essence often naturally recognize what is truly essential.
-
-They focus on what has lasting meaning and inspire others by living from their deepest convictions and involvement.
-
-Their strength lies in making visible the core of people, ideas, and situations, while their challenge may be that they hold on to an idealized image or judge reality through a desire for perfection.
+<strong>00 (Ahau) · Essence</strong><br>
+<em>Yellow Sun</em><br><br>
 
 `
 

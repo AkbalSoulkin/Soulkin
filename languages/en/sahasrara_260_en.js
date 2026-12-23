@@ -1,6 +1,8 @@
 const sahasraraKinPages_en = {
 
-1: `Actualiseren + Bron`,
+1: `<em>Actualiseren + Bron</em><br><br>
+
+`,
 
 2: `Erkennen + Informatie`,
 
