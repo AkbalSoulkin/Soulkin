@@ -1921,24 +1921,24 @@ if (kind === "h" && mode === "symbols") {
 
     const layout = ["11", "01", "10", "00"];
 
-layout.forEach((c, outer) => {
+const hexGrid = [
+  ["1110", "1011", "0011", "0111"],
+  ["0110", "1111", "0101", "1101"],
+  ["0010", "1010", "0000", "1001"],
+  ["1000", "1100", "0100", "0001"]
+];
 
-  layout.forEach((b, inner) => {
+hexGrid.forEach((row, r) => {
 
-    const code = a + b + c;
+  row.forEach((bc, c) => {
 
-    const col =
-      (outer % 2) * 2 + (inner % 2);
-
-    const row =
-      Math.floor(outer / 2) * 2 +
-      Math.floor(inner / 2);
+    const code = a + bc;
 
     cell(grid, {
       kind: "h",
       code,
-      x: col * 25,
-      y: row * 25,
+      x: c * 25,
+      y: r * 25,
       size: 25,
       ordinals: [0],
       make: () => ({ ...state, h: code })

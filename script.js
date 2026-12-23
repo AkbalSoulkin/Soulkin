@@ -5052,7 +5052,7 @@ let toneHeartOpacity = 0;
 
 if(isToneHeartDay){
 
-  if([1, 11].includes(seal)){
+  if([1, 6, 11, 16].includes(seal)){
 
     // Ik / Eb
     toneHeartScale = 1;
@@ -6466,11 +6466,14 @@ if(chakraOverrideDay === 0){
   birthTabSymbol.src =
     "other/touch.svg";
 
-  // Vishuddha = groen + hear
-  occultTab.style.background =
-    "rgba(0,128,0,0.7)";
-  occultTabSymbol.src =
-    "other/hear.svg";
+  // Vishuddha = groen + Yang op 9/11
+occultTab.style.background =
+  "rgba(0,128,0,0.7)";
+
+occultTabSymbol.src =
+  chakraOverrideDay === 0
+    ? "other/yang.svg"
+    : "other/hear.svg";
 
   // Ajna = zwart, nog geen symbool
   guideTab.style.background = "black";
@@ -7039,7 +7042,7 @@ const lockedKin =
 
 if(
   lockedKin !== undefined &&
-  dayOffset >= ROOT_OFFSET
+  dayOffset >= HEXAGRAM_TEXT_START_DAY
 ){
   const targetSeal = lockedKin % 20;
 
@@ -7089,7 +7092,7 @@ hoverMap.forEach(h => {
 
   el.onmouseenter = () => {
 
-if(dayOffset < ROOT_OFFSET){
+if(dayOffset < HEXAGRAM_TEXT_START_DAY){
   hoverPath.setAttribute("opacity","0");
   return;
 }
@@ -7117,7 +7120,7 @@ el.onmouseleave = () => {
 
   if(
     lockedKin !== undefined &&
-    dayOffset >= ROOT_OFFSET
+    dayOffset >= HEXAGRAM_TEXT_START_DAY
   ){
 
     const targetSeal =

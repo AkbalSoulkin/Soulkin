@@ -624,6 +624,17 @@ if(dayOffset < ROOT_OFFSET + 10){
 
 }
 
+const AJNA_COMBINATION_START_DAY =
+  ROOT_OFFSET + 10; // 24/11
+
+const ajnaCode =
+  getAjnaHexagramCode(night, tone, seal);
+
+const ajnaCombinationText =
+  dayOffset >= AJNA_COMBINATION_START_DAY
+    ? ajnaHexagramPages[ajnaCode] ?? ""
+    : "";
+
 setPanelContent(
   title,
   content,
@@ -632,6 +643,14 @@ setPanelContent(
     <div class="nightText">
       ${nightText}
     </div>
+
+    ${ajnaCombinationText ? `
+      <div class="textDivider"></div>
+
+      <div class="combinationText">
+        ${ajnaCombinationText}
+      </div>
+    ` : ""}
   `
 );
 
