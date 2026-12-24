@@ -3,1278 +3,1581 @@ const anahataPages_nl = {
 imix: {
 
   1: `
-Bron + Bron.
+<strong>Bron + Bron</strong><br>
+<em>Gids Kin: Bron</em><br><br>
+
+Je kunt je verbonden voelen door de zorg die een begin mogelijk maakt. Een behoefte herkennen voordat die wordt uitgesproken of iemand een vertrekpunt bieden kan een stille nabijheid scheppen.
 
 <br><br>
 
-Een bron kan zelf weer uit een andere bron voortkomen.
+Als je gewend bent zorg te geven, kan het moeilijk zijn die te ontvangen. Misschien verwar je nodig zijn met geliefd zijn, of keer je terug naar oude steunpunten terwijl je behoeften veranderd zijn.
 
-Wat ergens als oorsprong verschijnt, hoeft daarom niet de eerste oorsprong te zijn.
+<br><br>
 
-Je kunt dit herkennen wanneer je teruggaat naar waar iets begon en ontdekt dat ook dat begin ergens uit is voortgekomen.
+Met Bron als gids kun je onderzoeken waar jouw vermogen om te geven vandaan komt. Jezelf laten voeden kan zorg tot een geschenk maken in plaats van een verplichting.
 `,
 
   2: `
-Bron + Energie
+<strong>Bron + Energie</strong><br>
+<em>Gids Kin: Energie</em><br><br>
+
+Een welkom begin creëren kan je natuurlijk afgaan, vooral wanneer dat begin levendig voelt. Iemands enthousiasme of bereidheid te handelen kan jouw verlangen om te ondersteunen aanwakkeren.
 
 <br><br>
 
-Een bron kan energie beschikbaar maken voor wat eruit voortkomt.
+Misschien geef je steeds meer wanneer iemand positief reageert, terwijl je eigen energie afneemt. Een enthousiast begin betekent niet dat jij het alleen moet blijven dragen.
 
-De energie hoeft daarbij niet door de bron zelf te zijn ontstaan, maar kan erdoor worden doorgegeven of omgezet.
+<br><br>
 
-Je kunt dit herkennen wanneer wat uit een bron voortkomt energie ontvangt die elders kan worden gebruikt of omgezet.
+Energie leidt Bron door je te laten voelen wat je zorg tot leven brengt en wat je uitput. Een voedende verbinding kan groeien wanneer beiden hun vitaliteit kunnen bijdragen.
 `,
 
   3: `
-Bron + Stroming
+<strong>Bron + Stroming</strong><br>
+<em>Gids Kin: Stroming</em><br><br>
+
+Je kunt genieten wanneer iets wat je hebt helpen beginnen verder reikt dan zijn oorsprong. Een gedeeld idee, een vriendelijk gebaar of gastvrije ruimte kan een eigen leven krijgen.
 
 <br><br>
 
-Wat uit een bron voortkomt, hoeft niet bij die bron te blijven.
+Het kan onrust geven wanneer mensen die je ondersteunde zich onverwacht ontwikkelen. Misschien probeer je de oorspronkelijke band te behouden in plaats van te erkennen dat de vorm verandert.
 
-Stroming kan ervoor zorgen dat wat ergens ontstaat zich verplaatst, verspreidt of verder wordt doorgegeven.
+<br><br>
 
-Je kunt dit herkennen wanneer iets een aanwijsbare oorsprong heeft, maar vervolgens ook daarbuiten aanwezig raakt.
+Stroming leidt Bron door te herinneren dat steun niet verbonden hoeft te blijven aan haar oorsprong. Wat je gaf kan betekenis houden buiten jouw aanwezigheid.
 `,
 
   4: `
-Bron + Structuur
+<strong>Bron + Structuur</strong><br>
+<em>Gids Kin: Structuur</em><br><br>
+
+Je kunt genegenheid uitdrukken door omstandigheden te scheppen waarin iemand zich gesteund voelt: een betrouwbaar thuis, heldere afspraken of een ruimte voor nieuwe ideeën.
 
 <br><br>
 
-Een bron bepaalt niet vanzelf de structuur van wat eruit voortkomt.
+Het verlangen een veilig begin te bieden kan beperkend worden wanneer je denkt dat iedereen dezelfde ordening nodig heeft. Eerdere voorwaarden voor groei kunnen hun functie verliezen.
 
-Structuur ontstaat uit de verhoudingen en ordening van delen, terwijl de bron aangeeft waar iets zijn oorsprong heeft.
+<br><br>
 
-Je kunt dit herkennen wanneer wat uit dezelfde bron voortkomt toch verschillend gestructureerd kan zijn.
+Structuur leidt Bron via de organisatie van zorg. In plaats van te bepalen wat anderen moeten worden, kun je een kader bieden dat stabiliteit én ontwikkelingsvrijheid geeft.
 `,
 
   5: `
-Bron + Manifestatie
+<strong>Bron + Manifestatie</strong><br>
+<em>Gids Kin: Manifestatie</em><br><br>
+
+Je kunt je bijzonder verbonden voelen wanneer zorg tastbaar wordt. Iemand helpen met woonruimte, middelen of het verwezenlijken van een idee kan meer betekenen dan woorden alleen.
 
 <br><br>
 
-Wat zich manifesteert, maakt zijn bron niet noodzakelijk zichtbaar.
+Wanneer het resultaat niet zichtbaar is, vraag je je misschien af of je bijdrage ertoe deed. De ontwikkeling van anderen kan vormen krijgen die je niet onmiddellijk ziet.
 
-Een manifestatie laat zien wat concreet aanwezig is, terwijl de bron betrekking heeft op waaruit het is voortgekomen.
+<br><br>
 
-Je kunt dit herkennen wanneer je ziet wat er is ontstaan, maar daaruit niet met zekerheid kunt bepalen waar het zijn oorsprong vond.
+Manifestatie leidt Bron door zichtbaar te maken hoe voeding werkelijkheid wordt, zonder ieder resultaat tot bewijs van je waarde te maken. Kleine concrete handelingen kunnen zorg uitdrukken en de toekomst openlaten.
 `
-  },
+
+},
 
 ik: {
 
   1: `
-Informatie + Informatie
+<strong>Informatie + Informatie</strong><br>
+<em>Gids Kin: Informatie</em><br><br>
+
+Je kunt nabijheid ervaren wanneer een gesprek iets onthult wat geen van beiden eerder begreep. Waarnemingen uitwisselen en aandachtige vragen stellen kan een natuurlijke vorm van belangstelling zijn.
 
 <br><br>
 
-Informatie kan zelf weer informatie over andere informatie bevatten.
+Het verlangen te begrijpen kan ertoe leiden dat je verklaringen blijft verzamelen terwijl iemand vooral gehoord wil worden. Een verhaal herhalen maakt de betekenis niet altijd duidelijker.
 
-Informatie kan daarom zowel iets beschrijven als wat daarover eerder is vastgelegd, meegedeeld of afgeleid.
+<br><br>
 
-Je kunt dit herkennen wanneer nieuwe informatie niet rechtstreeks over iets gaat, maar over informatie die daar al over bestond.
+Met Informatie als gids gaat het om de kwaliteit van de uitwisseling, niet de hoeveelheid. Zorgvuldig luisteren, je begrip toetsen en delen wat je werkelijk weet kunnen communicatie tot een echte ontmoeting maken.
 `,
 
   2: `
-Informatie + Grenzen
+<strong>Informatie + Grenzen</strong><br>
+<em>Gids Kin: Grenzen</em><br><br>
+
+Je kunt de openheid waarderen waardoor mensen vertellen wat ze ervaren. Een betekenisvol gesprek hangt ook af van wat jij mag vragen en wat tot de privésfeer van de ander behoort.
 
 <br><br>
 
-Informatie kan begrensd zijn door het bereik waarbinnen zij wordt verzameld, vastgelegd of doorgegeven.
+Nieuwsgierigheid kan opdringerig worden, zelfs uit zorg. Misschien denk je dat nabijheid volledige openheid vereist, of verzwijg je eigen behoeften uit angst iemand te belasten.
 
-Wat buiten een afbakening valt, kan bestaan zonder binnen dat bereik te worden waargenomen, vastgelegd of doorgegeven.
+<br><br>
 
-Je kunt dit herkennen wanneer de informatie waarover je beschikt kan veranderen zodra je de grens van je onderzoek, gesprek of waarneming verlegt.
+Grenzen leiden Informatie door de vrijwilligheid van communicatie te beschermen. Iemands stilte respecteren kan soms meer vertrouwen scheppen dan een antwoord verkrijgen.
 `,
 
   3: `
-Informatie + Relatie
+<strong>Informatie + Relatie</strong><br>
+<em>Gids Kin: Relatie</em><br><br>
+
+Je kunt communicatie beleven als het onderhouden van een blijvende band. Iemands woorden onthouden, vragen naar een eerdere zorg of een verandering in diens stem opmerken kan herkenning geven.
 
 <br><br>
 
-Informatie over afzonderlijke dingen beschrijft niet vanzelf de relatie tussen die dingen.
+Een misverstand kan extra zwaar wegen wanneer de relatie je dierbaar is. Misschien zie je ieder bericht als teken van nabijheid of afstand, terwijl er andere omstandigheden meespelen.
 
-Om een relatie te beschrijven is ook informatie nodig over hoe het ene zich tot het andere verhoudt.
+<br><br>
 
-Je kunt dit herkennen wanneer je veel over twee mensen, gebeurtenissen of onderdelen weet, maar nog niet weet welk verband er tussen hen bestaat.
+Relatie leidt Informatie door communicatie binnen de geschiedenis van de verbinding te plaatsen. Een eerlijk gesprek hoeft niet ieder afzonderlijk bericht de betekenis van de hele band te geven.
 `,
 
   4: `
-Informatie + Bewustzijn
+<strong>Informatie + Bewustzijn</strong><br>
+<em>Gids Kin: Bewustzijn</em><br><br>
+
+Je kunt gevoelig zijn voor hoe woorden en waarnemingen gevoelens tussen mensen beïnvloeden. Een gesprek kan een aanname zichtbaar maken waarvan je je nog niet bewust was.
 
 <br><br>
 
-Informatie kan aanwezig zijn zonder dat zij bewust wordt waargenomen.
+Je kunt denken dat een gevoel verklaren hetzelfde is als het ervaren. Misschien analyseer je iemands woorden zonder je eigen reactie erop op te merken.
 
-Dat informatie beschikbaar is, betekent daarom niet dat zij op dat moment deel uitmaakt van wat bewust wordt ervaren.
+<br><br>
 
-Je kunt dit herkennen wanneer informatie al beschikbaar was, maar je je er pas later bewust van wordt.
+Bewustzijn leidt Informatie door aandacht te geven aan wat er in en om je heen gebeurt terwijl je informatie ontvangt. Een reactie opmerken vóór je haar interpreteert maakt ruimte voor een bedachtzamer antwoord.
 `,
 
   5: `
-Informatie + Waarheid
+<strong>Informatie + Reflectie</strong><br>
+<em>Gids Kin: Reflectie</em><br><br>
+
+Je kunt veel over jezelf leren door informatie die anderen met je delen. Een onverwachte waarneming of een ander verhaal over een vertrouwde gebeurtenis kan je aanvankelijke begrip doen veranderen.
 
 <br><br>
 
-Informatie hoeft niet met de werkelijkheid overeen te komen.
+Feedback kan persoonlijk voelen, ook wanneer die slechts één handeling betreft. Misschien verwerp je informatie die je zelfbeeld verstoort of neem je andermans interpretatie over als volledige beschrijving van jezelf.
 
-Dat iets als informatie wordt vastgelegd of doorgegeven, maakt de inhoud ervan nog niet waar.
+<br><br>
 
-Je kunt dit herkennen wanneer informatie overtuigend lijkt, maar later niet met de werkelijkheid blijkt overeen te komen.
+Reflectie leidt Informatie door te vragen wat je van een boodschap kunt leren zonder haar tot je identiteit te maken. Je kunt haar betrouwbaarheid en betekenis onderzoeken terwijl je het eigen gezichtspunt van de ander erkent.
 `
 
-  },
+},
 
 akbal: {
 
-1: `
-Verbeelding + Verbeelding
+  1: `
+<strong>Verbeelding + Verbeelding</strong><br>
+<em>Gids Kin: Verbeelding</em><br><br>
 
-<br><br>
-
-Wat in de verbeelding ontstaat, kan zelf weer aanleiding worden voor nieuwe verbeelding.
-
-Een innerlijke voorstelling kan worden uitgebreid, veranderd of opnieuw voorgesteld zonder dat daarvoor eerst iets buiten de verbeelding hoeft te veranderen.
-
-Je kunt dit herkennen wanneer één beeld of mogelijkheid in gedachten aanleiding geeft tot andere beelden of mogelijkheden.
-`,
-
-2: `
-Verbeelding + Interactie
-
-<br><br>
-
-Bij interactie kan wederzijdse beïnvloeding ook veranderen wat wordt voorgesteld.
-
-Wat tijdens een interactie gebeurt, kan aanleiding geven tot beelden of mogelijkheden die daarvoor nog niet werden voorgesteld.
-
-Je kunt dit herkennen wanneer een ontmoeting of gesprek je iets anders laat voorstellen dan wat je daarvoor in gedachten had.
-`,
-
-3: `
-Verbeelding + Expressie
-
-<br><br>
-
-Niet alles wat in de verbeelding ontstaat laat zich volledig tot expressie brengen.
-
-Wanneer een innerlijke voorstelling tot expressie wordt gebracht, hoeft de uiting niet ieder aspect van die voorstelling te bevatten.
-
-Je kunt dit herkennen wanneer een beeld in je verbeelding rijker of gedetailleerder is dan je het in woorden, beelden of handelingen kunt uitdrukken.
-`,
-
-4: `
-Verbeelding + Perspectief
-
-<br><br>
-
-Wat je je voorstelt kan veranderen wanneer je hetzelfde vanuit een ander perspectief bekijkt.
-
-Een ander gezichtspunt kan aspecten of mogelijkheden naar voren brengen die binnen de eerdere voorstelling niet werden meegenomen.
-
-Je kunt dit herkennen wanneer je een situatie vanuit een andere positie probeert voor te stellen en merkt dat er een ander beeld mogelijk wordt.
-`,
-
-5: `
-Verbeelding + Samenhang
-
-<br><br>
-
-In de verbeelding kunnen afzonderlijke elementen tot een samenhangend geheel worden verbonden.
-
-Die samenhang kan binnen de voorstelling bestaan zonder dat dezelfde verbinding ook buiten die voorstelling aanwezig hoeft te zijn.
-
-Je kunt dit herkennen wanneer verschillende ideeën in gedachten bij elkaar lijken te passen, terwijl nog moet blijken of dat verband ook werkelijk bestaat.
-`
-
-  },
-
-kan: {
-
-1: `
-Potentieel + Potentieel
-
-<br><br>
-
-Een mogelijkheid kan zelf weer toegang geven tot nieuwe mogelijkheden.
-
-Wat mogelijk wordt, kan voorwaarden scheppen waardoor andere mogelijkheden bereikbaar worden die dat eerder niet waren.
-
-Je kunt dit herkennen wanneer één mogelijkheid beschikbaar wordt en daarmee mogelijkheden binnen bereik komen die daarvoor nog niet toegankelijk waren.
-`,
-
-2: `
-Potentieel + Waarde
-
-<br><br>
-
-Niet iedere mogelijkheid heeft dezelfde waarde.
-
-Welke waarde aan een mogelijkheid wordt toegekend, kan verschillen afhankelijk van de context waarin zij wordt beschouwd.
-
-Je kunt dit herkennen wanneer meerdere mogelijkheden openstaan, maar sommige daarvan meer betekenis of belang hebben dan andere.
-`,
-
-3: `
-Potentieel + Levenspad
-
-<br><br>
-
-Niet iedere mogelijkheid wordt onderdeel van een levenspad.
-
-Binnen een levenspad wordt een daadwerkelijk verloop zichtbaar, terwijl daarnaast mogelijkheden kunnen bestaan die geen deel van dat verloop worden.
-
-Je kunt dit herkennen wanneer je terugkijkt op mogelijkheden die je had, maar ziet dat niet iedere mogelijkheid onderdeel werd van het verloop van je leven.
-`,
-
-4: `
-Potentieel + Spoor
-
-<br><br>
-
-Een mogelijkheid kan aanwezig zijn zonder een spoor achter te laten.
-
-Een spoor kan zichtbaar maken wat heeft plaatsgevonden of is vastgelegd, maar hoeft niet alle mogelijkheden te bevatten die daarbij aanwezig waren.
-
-Je kunt dit herkennen wanneer je achteraf wel kunt zien wat er gebeurd is, maar niet alle mogelijkheden kunt terugvinden die er daarvoor waren.
-`,
-
-5: `
-Potentieel + Essentie
-
-<br><br>
-
-Wat in iets mogelijk is, hoeft niet samen te vallen met wat het op dat moment wezenlijk is.
-Potentieel omvat mogelijkheden die nog niet gerealiseerd hoeven te zijn, terwijl essentie betrekking heeft op wat iets in wezen tot zichzelf maakt.
-Je kunt dit herkennen wanneer je mogelijkheden in iets ziet die nog niet bepalen wat het in wezen is.
-`
-
-  },
-
-chicchan: {
-
-1: `
-Energie + Energie
-
-<br><br>
-
-Energie kan van de ene vorm in een andere vorm worden omgezet.
-
-Bij energieomzetting verandert de vorm waarin energie voorkomt, terwijl de totale energie binnen een geïsoleerd systeem behouden blijft.
-
-Je kunt dit herkennen wanneer bewegingsenergie door wrijving wordt omgezet in thermische energie.
-`,
-
-2: `
-Energie + Stroming
-
-<br><br>
-
-Energie kan door stroming van de ene plaats naar de andere worden overgedragen.
-
-Wanneer iets stroomt, kan het energie meenemen en die elders binnen of buiten een systeem afgeven.
-
-Je kunt dit herkennen wanneer stromend water warmte-energie van de ene plaats naar de andere transporteert.
-`,
-
-3: `
-Energie + Structuur
-
-<br><br>
-
-Dezelfde hoeveelheid energie kan binnen verschillende structuren tot verschillende processen bijdragen.
-
-De ordening en verbinding van onderdelen kan mede bepalen waar en op welke manier energie binnen een systeem wordt overgedragen of omgezet.
-
-Je kunt dit herkennen wanneer dezelfde energiebron in verschillend opgebouwde systemen op verschillende manieren wordt gebruikt of omgezet.
-`,
-
-4: `
-Energie + Manifestatie
-
-<br><br>
-
-De aanwezigheid van energie bepaalt niet vanzelf welk waarneembaar verschijnsel ermee gepaard gaat.
-
-Dezelfde hoeveelheid energie kan in verschillende processen worden overgedragen of omgezet en daarbij met verschillende waarneembare verschijnselen gepaard gaan.
-
-Je kunt dit herkennen wanneer energie in de ene situatie gepaard gaat met waarneembare beweging en in een andere met een waarneembare temperatuurverandering.
-`,
-
-5: `
-Energie + Bron
-
-<br><br>
-
-De aanwezigheid van energie onthult niet vanzelf uit welke bron zij afkomstig is.
-
-Energie kan uit verschillende bronnen afkomstig zijn, waardoor haar aanwezigheid alleen haar oorsprong niet noodzakelijk herkenbaar maakt.
-
-Je kunt dit herkennen wanneer je energie kunt meten of de gevolgen ervan kunt waarnemen, maar afzonderlijk moet onderzoeken waar die energie vandaan komt.
-`
-
-  },
-
-cimi: {
-
-1: `
-Grenzen + Grenzen
-
-<br><br>
-
-Een grens kan zelf binnen andere grenzen liggen.
-
-Verschillende grenzen kunnen zo niveaus van afbakening vormen zonder met elkaar samen te vallen.
-
-Je kunt dit herkennen wanneer een afgebakend gebied zelf weer binnen een ruimer afgebakend gebied ligt.
-`,
-
-2: `
-Grenzen + Relatie
-
-<br><br>
-
-Een relatie kan bestaan over een grens heen.
-
-Een afbakening onderscheidt het ene van het andere, maar sluit een onderlinge verhouding tussen beide niet noodzakelijk uit.
-
-Je kunt dit herkennen wanneer twee mensen, groepen of onderdelen duidelijk van elkaar te onderscheiden zijn en toch met elkaar in relatie staan.
-`,
-
-3: `
-Grenzen + Bewustzijn
-
-<br><br>
-
-Niet iedere grens wordt bewust waargenomen.
-
-Een afbakening kan bestaan zonder dat zij op dat moment bewust als grens wordt herkend.
-
-Je kunt dit herkennen wanneer je pas later merkt dat er al een grens bestond die je eerder niet had opgemerkt.
-`,
-
-4: `
-Grenzen + Waarheid
-
-<br><br>
-
-Een afbakening verandert niet vanzelf wat waar is.
-
-Een grens kan bepalen wat afzonderlijk wordt beschouwd, zonder daarmee te bepalen wat daarover met de werkelijkheid overeenkomt.
-
-Je kunt dit herkennen wanneer je iets binnen een bepaalde grens onderzoekt, maar die afbakening op zichzelf nog niet bepaalt welke conclusie waar is.
-`,
-
-5: `
-Grenzen + Informatie
-
-<br><br>
-
-Een grens kan bepalen welke informatie binnen een afbakening wordt meegenomen en welke daarbuiten valt.
-
-Informatie binnen een afbakening hoeft daarom geen informatie te bevatten over alles wat daarbuiten ligt.
-
-Je kunt dit herkennen wanneer je de grens van wat je onderzoekt verlegt en daardoor informatie binnen je beschouwing komt die eerder erbuiten viel.
-`
-
-  },
-
-manik: {
-
-1: `
-Interactie + Interactie
-
-<br><br>
-
-Een interactie kan zelf aanleiding geven tot verdere interacties.
-
-Wat door wederzijdse beïnvloeding verandert, kan vervolgens opnieuw invloed uitoefenen op wat ermee in wisselwerking staat.
-
-Je kunt dit herkennen wanneer een uitwisseling een reactie oproept die vervolgens weer tot een nieuwe uitwisseling leidt.
-`,
-
-2: `
-Interactie + Expressie
-
-<br><br>
-
-Expressie kan tijdens een interactie invloed hebben op wat er vervolgens tussen de betrokkenen gebeurt.
-
-Wat wordt uitgedrukt kan een reactie oproepen, waarna die reactie zelf weer deel kan worden van de interactie.
-
-Je kunt dit herkennen wanneer woorden, gebaren of handelingen een reactie bij een ander oproepen en daardoor het verdere verloop van de uitwisseling mede beïnvloeden.
-`,
-
-3: `
-Interactie + Perspectief
-
-<br><br>
-
-Dezelfde interactie kan vanuit verschillende perspectieven anders worden ervaren of beschreven.
-
-Een ander gezichtspunt kan andere aspecten van een interactie zichtbaar maken zonder dat daardoor verandert welke interactie heeft plaatsgevonden.
-
-Je kunt dit herkennen wanneer twee mensen aan hetzelfde gesprek deelnemen, maar vanuit hun eigen positie verschillend beschrijven wat er tussen hen gebeurde.
-`,
-
-4: `
-Interactie + Samenhang
-
-<br><br>
-
-Interactie leidt niet vanzelf tot samenhang.
-
-Onderdelen kunnen elkaar wederzijds beïnvloeden zonder dat zij daardoor samen een onderling verbonden geheel vormen.
-
-Je kunt dit herkennen wanneer mensen, groepen of onderdelen op elkaar reageren, maar daardoor nog niet als samenhangend geheel functioneren.
-`,
-
-5: `
-Interactie + Verbeelding
-
-<br><br>
-
-Een voorgestelde interactie hoeft niet overeen te komen met de interactie die daadwerkelijk plaatsvindt.
-
-In de verbeelding kunnen reacties en wederzijdse beïnvloeding worden voorgesteld zonder dat bekend is hoe de betrokkenen werkelijk op elkaar zullen reageren.
-
-Je kunt dit herkennen wanneer je vooraf een gesprek of ontmoeting in gedachten doorloopt, maar de werkelijke interactie anders verloopt.
-`
-
-  },
-
-lamat: {
-
-1: `
-Waarde + Waarde
-
-<br><br>
-
-Iets van waarde kan zelf bijdragen aan de waarde van iets anders.
-
-De waarde die aan iets wordt toegekend kan mede samenhangen met de waarde van datgene waarmee het verbonden is.
-
-Je kunt dit herkennen wanneer iets belangrijker voor je wordt doordat het verbonden is met iets waaraan je al waarde hecht.
-`,
-
-2: `
-Waarde + Levenspad
-
-<br><br>
-
-De waarde van wat onderdeel is van een levenspad kan in de loop ervan veranderen.
-
-Wat onderweg gebeurt kan later een andere betekenis of een ander belang krijgen door de context waarin het binnen het verdere verloop komt te staan.
-
-Je kunt dit herkennen wanneer een gebeurtenis uit je verleden later meer of minder betekenis voor je krijgt dan zij op het moment zelf had.
-`,
-
-3: `
-Waarde + Spoor
-
-<br><br>
-
-Een spoor hoeft niet dezelfde waarde te hebben als datgene waarvan het is achtergebleven.
-
-Wat achterblijft kan een eigen betekenis of belang hebben naast de waarde van datgene waarvan het een spoor vormt.
-
-Je kunt dit herkennen wanneer een voorwerp, teken of herinnering waarde voor je heeft doordat het verwijst naar iets dat niet meer aanwezig is.
-`,
-
-4: `
-Waarde + Essentie
-
-<br><br>
-
-De waarde die aan iets wordt toegekend hoeft niet samen te vallen met wat het wezenlijk tot zichzelf maakt.
-
-Iets kan veel of weinig betekenis of belang hebben zonder dat die waardering bepaalt wat het in wezen is.
-
-Je kunt dit herkennen wanneer wat iets voor jou betekent verandert, terwijl datgene zelf in wezen niet noodzakelijk is veranderd.
-`,
-
-5: `
-Waarde + Potentieel
-
-<br><br>
-
-De waarde die aan iets wordt toegekend kan mede afhangen van wat ermee mogelijk is.
-
-Ook mogelijkheden die nog niet zijn gerealiseerd kunnen betekenis of belang hebben en meewegen in de waarde die eraan wordt toegekend.
-
-Je kunt dit herkennen wanneer je ergens waarde in ziet vanwege wat ermee mogelijk is, ook al is die mogelijkheid nog niet werkelijkheid geworden.
-`
-
-  },
-
-muluc: {
-
-1: `
-Stroming + Stroming
-
-<br><br>
-
-Een stroming kan zelf deel uitmaken van een grotere stroming.
-
-Een lokale stroming kan haar eigen verloop hebben terwijl zij tegelijk wordt meegenomen in de beweging van een groter geheel.
-
-Je kunt dit herkennen wanneer een lokale stroom een eigen richting of verloop heeft, terwijl zij tegelijkertijd onderdeel is van een grotere stroom.
-`,
-
-2: `
-Stroming + Structuur
-
-<br><br>
-
-De structuur van een systeem kan mede bepalen hoe een stroming erdoorheen verloopt.
-
-De ordening en verbinding van onderdelen kan beïnvloeden langs welke routes iets wordt doorgegeven of verplaatst.
-
-Je kunt dit herkennen wanneer dezelfde vloeistof door verschillend opgebouwde kanalen een ander stromingsverloop krijgt.
-`,
-
-3: `
-Stroming + Manifestatie
-
-<br><br>
-
-Niet iedere stroming is rechtstreeks zichtbaar in wat zich manifesteert.
-
-Wat concreet waarneembaar wordt, kan gevolgen van een stroming laten zien zonder het volledige verloop ervan zichtbaar te maken.
-
-Je kunt dit herkennen wanneer een waarneembare verandering het gevolg blijkt van iets dat is verplaatst of doorgegeven, terwijl het volledige verloop daarvan niet zichtbaar was.
-`,
-
-4: `
-Stroming + Bron
-
-<br><br>
-
-Uit een stroming is niet altijd af te leiden waar zij haar oorsprong heeft.
-
-Wat wordt verplaatst of doorgegeven kan verder stromen zonder dat de bron ervan uit dat verdere verloop herkenbaar is.
-
-Je kunt dit herkennen wanneer je iets ziet stromen of doorgegeven ziet worden, maar daaruit niet direct kunt bepalen waar het vandaan komt.
-`,
-
-5: `
-Stroming + Energie
-
-<br><br>
-
-Een stroming kan energie overdragen zonder dat de stroming en de energie hetzelfde zijn.
-
-Wat stroomt kan energie meenemen, maar uit het verloop van de stroming alleen volgt niet hoeveel energie daarbij wordt overgedragen.
-
-Je kunt dit herkennen wanneer je ziet hoe water stroomt, maar aanvullende informatie nodig hebt om te bepalen hoeveel energie daarbij wordt getransporteerd.
-`
-
-  },
-
-oc: {
-
-1: `
-Relatie + Relatie
-
-<br><br>
-
-Een relatie kan zelf deel uitmaken van een groter geheel van relaties.
-
-Een afzonderlijke relatie kan bestaan naast andere relaties van dezelfde betrokkenen met elkaar of met anderen.
-
-Je kunt dit herkennen wanneer je relatie met iemand bestaat binnen een groter geheel van relaties waarin jullie beiden ook met anderen betrokken zijn.
-`,
-
-2: `
-Relatie + Bewustzijn
-
-<br><br>
-
-Een relatie kan bestaan zonder dat zij bewust wordt herkend.
-
-Van een bestaande relatie kunnen aspecten aanwezig zijn die op dat moment niet bewust worden waargenomen.
-
-Je kunt dit herkennen wanneer je je pas later bewust wordt van een relatie die al bestond voordat je haar als zodanig herkende.
-`,
-
-3: `
-Relatie + Waarheid
-
-<br><br>
-
-Dat twee dingen met elkaar in relatie staan, bepaalt niet vanzelf wat over die relatie waar is.
-
-Een relatie kan werkelijk bestaan zonder dat iedere beschrijving of interpretatie ervan met de werkelijkheid overeenkomt.
-
-Je kunt dit herkennen wanneer een relatie duidelijk bestaat, maar een bepaalde uitleg ervan later niet met de werkelijkheid blijkt overeen te komen.
-`,
-
-4: `
-Relatie + Informatie
-
-<br><br>
-
-Informatie over een relatie hoeft niet ieder aspect van die relatie te beschrijven.
-
-Informatie over een onderlinge verhouding kan bepaalde aspecten ervan beschrijven zonder noodzakelijk alle aspecten te omvatten.
+Je kunt nabijheid beleven door een gedeelde innerlijke wereld van verhalen, dromen, humor en nog onzichtbare mogelijkheden. Iemand toegang geven tot je verbeelding kan heel persoonlijk voelen.
 
-Je kunt dit herkennen wanneer je veel informatie over een relatie hebt, maar daarmee nog niet ieder aspect van die verhouding kent.
-`,
-
-5: `
-Relatie + Grenzen
-
-<br><br>
-
-Een relatie hoeft niet op te houden waar een grens bestaat.
-
-Wat binnen een relatie van elkaar wordt begrensd, kan onderscheiden blijven zonder dat de onderlinge verhouding daarmee verdwijnt.
-
-Je kunt dit herkennen wanneer twee mensen, groepen of onderdelen afzonderlijk begrensd zijn, maar hun relatie daardoor niet verdwijnt.
-`
-
-  },
-
-chuen: {
-
-1: `
-Expressie + Expressie
-
-<br><br>
-
-Een expressie kan zelf aanleiding geven tot verdere expressie.
-
-Een bestaande uiting kan materiaal of aanleiding vormen voor iets dat daarna opnieuw tot uiting wordt gebracht.
-
-Je kunt dit herkennen wanneer een woord, gebaar, beeld of handeling iemand ertoe brengt zelf iets tot uiting te brengen.
-`,
-
-2: `
-Expressie + Perspectief
-
-<br><br>
-
-Dezelfde expressie kan vanuit verschillende perspectieven anders worden opgevat.
-
-Een ander gezichtspunt kan andere aspecten van wat tot uiting is gebracht naar voren brengen zonder de oorspronkelijke expressie zelf te veranderen.
-
-Je kunt dit herkennen wanneer twee mensen dezelfde woorden, handeling of afbeelding waarnemen, maar er vanuit hun eigen perspectief iets anders in herkennen.
-`,
-
-3: `
-Expressie + Samenhang
-
-<br><br>
-
-Meerdere uitingen vormen niet vanzelf een samenhangend geheel.
-
-Afzonderlijke expressies kunnen naast elkaar bestaan zonder dat zij onderling zo verbonden zijn dat zij samen één geheel vormen.
-
-Je kunt dit herkennen wanneer woorden, beelden of handelingen ieder iets tot uiting brengen, maar samen nog geen duidelijk geheel vormen.
-`,
-
-4: `
-Expressie + Verbeelding
-
-<br><br>
-
-Uit een expressie is niet altijd de volledige voorstelling erachter af te leiden.
-
-Een expressie kan bepaalde aspecten van een voorstelling weergeven zonder die voorstelling in ieder detail over te brengen.
-
-Je kunt dit herkennen wanneer je iets in gedachten voor je ziet, maar merkt dat je woorden, beeld of handeling niet alles weergeven wat je je had voorgesteld.
-`,
-
-5: `
-Expressie + Interactie
-
-<br><br>
-
-Een reactie binnen een interactie kan invloed hebben op wat daarna tot uiting wordt gebracht.
-
-De reactie van een ander kan aanleiding geven om een uiting aan te vullen, aan te passen of op een andere manier voort te zetten.
-
-Je kunt dit herkennen wanneer je iets zegt of doet en je volgende uiting aanpast aan de reactie die daarop volgt.
-`,
-
-  },
-
-eb: {
-
-1: `
-Levenspad + Levenspad
-
-<br><br>
-
-Twee levenspaden kunnen een deel van hun verloop gezamenlijk doormaken zonder volledig hetzelfde verloop te hebben.
-
-Mensen kunnen gedurende een deel van hun leven gebeurtenissen, plaatsen of omstandigheden met elkaar delen, terwijl hun afzonderlijke levenspaden verschillend blijven.
-
-Je kunt dit herkennen wanneer iemand gedurende een periode deel uitmaakt van je leven, terwijl jullie levens daarvoor en daarna ieder een eigen verloop hebben.
-`,
-
-2: `
-Levenspad + Spoor
-
-<br><br>
-
-De sporen van een levenspad hoeven niet het volledige verloop ervan weer te geven.
-
-Wat bewaard, vastgelegd of zichtbaar blijft kan bepaalde delen van een levenspad herkenbaar maken zonder het gehele verloop ervan te bevatten.
-
-Je kunt dit herkennen wanneer foto's, herinneringen of documenten iets over je verleden laten zien, maar niet alles wat je hebt meegemaakt.
-`,
-
-3: `
-Levenspad + Essentie
-
-<br><br>
-
-Wat iemand gedurende een levenspad meemaakt is niet hetzelfde als wat diegene wezenlijk is.
-
-Gebeurtenissen en omstandigheden kunnen deel worden van een levensverloop zonder afzonderlijk te bepalen wat iemand in wezen tot zichzelf maakt.
-
-Je kunt dit herkennen wanneer een gebeurtenis een belangrijk deel van je levensverhaal is, maar niet op zichzelf bepaalt wie je bent.
-`,
-
-4: `
-Levenspad + Potentieel
-
-<br><br>
-
-Binnen een levenspad hoeven niet alle aanwezige mogelijkheden werkelijkheid te worden.
-
-Tijdens een daadwerkelijk verloop kunnen meerdere mogelijkheden bestaan zonder dat al die mogelijkheden onderdeel worden van wat werkelijk gebeurt.
-
-Je kunt dit herkennen wanneer je verschillende mogelijkheden overweegt, maar je levensverloop uiteindelijk niet ieder daarvan omvat.
-`,
-
-5: `
-Levenspad + Waarde
-
-<br><br>
-
-Niet alles wat deel uitmaakt van een levenspad hoeft dezelfde waarde te hebben.
-
-Gebeurtenissen, keuzes en perioden binnen een levensverloop kunnen verschillend worden gewaardeerd zonder dat zij daardoor ophouden deel van dat verloop te zijn.
-
-Je kunt dit herkennen wanneer sommige delen van je levensverhaal veel betekenis voor je hebben, terwijl andere delen voor jou minder belangrijk zijn.
-`
-
-  },
-
-ben: {
-
-1: `
-Structuur + Structuur
-
-<br><br>
-
-Een structuur kan zelf onderdeel zijn van een grotere structuur.
-
-Onderdelen die samen een bepaalde ordening vormen, kunnen als geheel opnieuw een onderdeel vormen binnen een andere ordening.
-
-Je kunt dit herkennen wanneer afzonderlijke onderdelen samen een eenheid vormen die zelf weer deel uitmaakt van een groter opgebouwd geheel.
-`,
-
-2: `
-Structuur + Manifestatie
-
-<br><br>
-
-Een structuur hoeft niet volledig zichtbaar te zijn in wat zich manifesteert.
-
-Wat concreet waarneembaar is kan bepaalde aspecten van een structuur zichtbaar maken zonder die structuur volledig weer te geven.
-
-Je kunt dit herkennen wanneer je aan wat zichtbaar is iets van de opbouw kunt herkennen, maar daaruit niet ieder onderdeel of iedere verbinding kunt afleiden.
-`,
-
-3: `
-Structuur + Bron
-
-<br><br>
-
-Uit de structuur van iets is niet altijd af te leiden waar het zijn oorsprong heeft.
-
-Een bepaalde opbouw kan bij verschillende oorsprongen voorkomen, zodat structuur en bron niet noodzakelijk uit elkaar zijn af te leiden.
-
-Je kunt dit herkennen wanneer je de opbouw van iets kunt onderzoeken, maar aanvullende informatie nodig hebt om vast te stellen waar het vandaan komt.
-`,
-
-4: `
-Structuur + Energie
-
-<br><br>
-
-Een structuur kan blijven bestaan terwijl de hoeveelheid energie die erin wordt overgedragen of omgezet verandert.
-
-Een verandering in energieoverdracht of -omzetting hoeft niet noodzakelijk gepaard te gaan met een verandering van structuur.
-
-Je kunt dit herkennen wanneer een systeem dezelfde opbouw behoudt terwijl het op verschillende momenten verschillende hoeveelheden energie ontvangt, overdraagt of omzet.
-`,
-
-5: `
-Structuur + Stroming
-
-<br><br>
-
-Binnen dezelfde structuur kunnen verschillende stromingen plaatsvinden.
-
-Wat binnen een structuur wordt verplaatst of doorgegeven kan veranderen zonder dat de ordening en verbinding van de onderdelen daardoor noodzakelijk veranderen.
-
-Je kunt dit herkennen wanneer hetzelfde netwerk op verschillende momenten verschillende stromen draagt terwijl de verbindingen hetzelfde blijven.
-`
-
-  },
-
-ix: {
-
-1: `
-Bewustzijn + Bewustzijn
-
-<br><br>
-
-Wat bewust wordt ervaren kan zelf opnieuw onderwerp van bewustzijn worden.
-
-Je kunt je bewust zijn van een ervaring, gedachte of waarneming en daarnaast opmerken dat je je daarvan bewust bent.
-
-Je kunt dit herkennen wanneer je iets opmerkt en vervolgens merkt dat je je ervan bewust bent dat je het hebt opgemerkt.
-`,
-
-2: `
-Bewustzijn + Waarheid
-
-<br><br>
-
-Iets bewust ervaren maakt wat wordt ervaren nog niet waar.
-
-Een bewuste waarneming, herinnering of interpretatie kan met de werkelijkheid overeenkomen zonder dat dit door haar bewuste aanwezigheid alleen gegarandeerd is.
-
-Je kunt dit herkennen wanneer je bewust iets waarneemt of aanneemt, maar later ontdekt dat het anders in elkaar zat dan je dacht.
-`,
-
-3: `
-Bewustzijn + Informatie
-
-<br><br>
-
-Wat bewust wordt opgemerkt hoeft niet alle beschikbare informatie te omvatten.
-
-Informatie kan aanwezig of toegankelijk zijn zonder dat zij op dat moment deel uitmaakt van wat iemand bewust opmerkt.
-
-Je kunt dit herkennen wanneer informatie al voor je aanwezig was, maar je haar pas later bewust opmerkt.
-`,
-
-4: `
-Bewustzijn + Grenzen
-
-<br><br>
-
-Bewust worden van iets betekent niet dat ook de grenzen ervan volledig worden herkend.
-
-Je kunt iets bewust waarnemen zonder precies te herkennen waar het ophoudt of waar iets anders begint.
-
-Je kunt dit herkennen wanneer je merkt dat iets aanwezig is, maar nog niet duidelijk kunt aangeven waar de grens ervan ligt.
-`,
-
-5: `
-Bewustzijn + Relatie
-
-<br><br>
-
-Bewust zijn van afzonderlijke dingen betekent niet dat ook hun onderlinge relatie bewust wordt herkend.
-
-Je kunt meerdere dingen bewust waarnemen zonder op te merken hoe zij zich tot elkaar verhouden.
-
-Je kunt dit herkennen wanneer twee gebeurtenissen of omstandigheden je al bewust waren, maar je pas later opmerkt hoe zij zich tot elkaar verhouden.
-`
-
-  },
-
-men: {
-
-1: `
-Perspectief + Perspectief
-
-<br><br>
-
-Hetzelfde kan vanuit meerdere perspectieven worden beschouwd.
-
-Een verandering van gezichtspunt kan andere aspecten zichtbaar maken zonder dat het beschouwde zelf daardoor hoeft te veranderen.
-
-Je kunt dit herkennen wanneer je dezelfde situatie vanuit een andere positie bekijkt en daardoor iets opmerkt wat vanuit je eerdere gezichtspunt niet zichtbaar was.
-`,
-
-2: `
-Perspectief + Samenhang
-
-<br><br>
-
-Vanuit één perspectief hoeft niet alle samenhang tussen onderdelen zichtbaar te zijn.
-
-Een gezichtspunt kan bepaalde onderlinge verbindingen zichtbaar maken zonder daarmee iedere bestaande verbinding te tonen.
-
-Je kunt dit herkennen wanneer je vanuit een ander gezichtspunt een verbinding tussen onderdelen opmerkt die je vanuit het eerdere gezichtspunt niet had gezien.
-`,
-
-3: `
-Perspectief + Verbeelding
-
-<br><br>
-
-Vanuit verschillende perspectieven kunnen verschillende mogelijkheden voorstelbaar worden.
-
-Een ander gezichtspunt kan aanleiding geven om mogelijkheden voor te stellen die eerder niet in de voorstelling aanwezig waren.
-
-Je kunt dit herkennen wanneer je een situatie vanuit een andere positie bekijkt en je daardoor een ander mogelijk verloop kunt voorstellen.
-`,
-
-4: `
-Perspectief + Interactie
-
-<br><br>
-
-Een perspectief kan veranderen door wat er tijdens een interactie gebeurt.
-
-De reactie of inbreng van een ander kan aanleiding geven om hetzelfde vanuit een ander gezichtspunt te beschouwen.
-
-Je kunt dit herkennen wanneer je na een gesprek of ontmoeting iets vanuit een ander gezichtspunt bekijkt dan daarvoor.
-`,
-
-5: `
-Perspectief + Expressie
-
-<br><br>
-
-Vanuit verschillende perspectieven kan hetzelfde op verschillende manieren tot uiting worden gebracht.
-
-Het gezichtspunt van waaruit iets wordt beschouwd kan invloed hebben op welke aspecten ervan in een uiting naar voren komen.
-
-Je kunt dit herkennen wanneer twee mensen dezelfde gebeurtenis beschrijven, maar vanuit hun verschillende gezichtspunten andere aspecten ervan benadrukken.
-`
-
-  },
-
-cib: {
-
-1: `
-Spoor + Spoor
-
 <br><br>
 
-Een bestaand spoor kan zelf onderdeel worden van wat later als spoor achterblijft.
+Gedeelde fantasieën kunnen zo betekenisvol worden dat gewone verschillen teleurstellen. Misschien neem je aan dat de ander hetzelfde beeld op dezelfde manier begrijpt.
 
-Wat van iets is achtergebleven kan later worden gekopieerd, beschreven of opgenomen in iets dat zelf bewaard blijft.
-
-Je kunt dit herkennen wanneer een oude tekst, afbeelding of vondst wordt gekopieerd of beschreven en die kopie of beschrijving later zelf bewaard blijft.
-`,
-
-2: `
-Spoor + Essentie
-
-<br><br>
-
-Een spoor hoeft niet alles te bevatten wat wezenlijk was aan datgene waarvan het is achtergebleven.
-
-Wat bewaard blijft kan bepaalde kenmerken herkenbaar maken zonder daarmee volledig weer te geven wat het oorspronkelijke wezenlijk tot zichzelf maakte.
-
-Je kunt dit herkennen wanneer een foto, tekst of herinnering iets van iemand of iets bewaart, maar daarmee niet noodzakelijk volledig weergeeft wat diegene of datgene wezenlijk was.
-`,
-
-3: `
-Spoor + Potentieel
-
-<br><br>
-
-Uit een spoor zijn niet noodzakelijk alle mogelijkheden af te leiden die aanwezig waren voordat het ontstond.
-
-Wat achterblijft van wat werkelijk gebeurde hoeft geen sporen te bevatten van mogelijkheden die niet werden gerealiseerd.
-
-Je kunt dit herkennen wanneer een gemaakte keuze is vastgelegd, terwijl uit die vastlegging niet vanzelf blijkt welke andere keuzes op dat moment mogelijk waren.
-`,
-
-4: `
-Spoor + Waarde
-
 <br><br>
-
-Dat iets als spoor bewaard is gebleven bepaalt niet vanzelf welke waarde het heeft.
-
-Hetzelfde spoor kan in verschillende contexten verschillend worden gewaardeerd zonder dat het spoor zelf daardoor verandert.
 
-Je kunt dit herkennen wanneer één bewaarde zin, foto of voorwerp voor jou meer waarde heeft dan een veel grotere hoeveelheid ander bewaard materiaal.
+Met Verbeelding als gids kan je innerlijke wereld een uitnodiging worden in plaats van een verwachting. Anderen mogen er eigen betekenissen aan toevoegen zonder je fantasieën te hoeven vervullen.
 `,
-
-5: `
-Spoor + Levenspad
-
-<br><br>
-
-Een spoor uit een eerder moment kan later opnieuw onderdeel worden van een levenspad.
-
-Wat bewaard is gebleven kan op een later moment opnieuw worden aangetroffen of gebruikt en daarmee deel worden van een nieuwe gebeurtenis binnen dat levensverloop.
-
-Je kunt dit herkennen wanneer je jaren later een oude brief of foto terugvindt en dat terugvinden zelf weer onderdeel wordt van je verdere levensverloop.
-`
-
-  },
-
-caban: {
-
-1: `
-Manifestatie + Manifestatie
-
-<br><br>
-
-Hetzelfde kan zich op meer dan één manier manifesteren.
 
-Een concrete verschijning sluit niet uit dat hetzelfde ook in een andere concrete vorm zichtbaar of merkbaar wordt.
+  2: `
+<strong>Verbeelding + Interactie</strong><br>
+<em>Gids Kin: Interactie</em><br><br>
 
-Je kunt dit herkennen wanneer hetzelfde verschijnsel zich op verschillende momenten of onder verschillende omstandigheden anders manifesteert.
-`,
-
-2: `
-Manifestatie + Bron
+Je verbeelding kan bijzonder levendig worden wanneer je samen iets doet. Een spontaan spel, creatief experiment of gezamenlijk project kan onverwachte mogelijkheden onthullen.
 
 <br><br>
-
-Uit een manifestatie is niet altijd af te leiden waar zij haar oorsprong heeft.
-
-Eenzelfde concrete verschijning kan uit verschillende bronnen voortkomen zonder dat aan de verschijning zelf direct zichtbaar is welke bron eraan voorafging.
 
-Je kunt dit herkennen wanneer je iets concreets waarneemt, maar uit die verschijning alleen niet kunt vaststellen waaruit het is voortgekomen.
-`,
-
-3: `
-Manifestatie + Energie
+Misschien houd je vast aan de uitkomst die je voor ogen had voordat de ander kon reageren. Iedere bijdrage sturen kan de waardevolle ontdekking beperken.
 
 <br><br>
-
-Wat zich manifesteert geeft niet vanzelf volledig weer welke energie daarbij aanwezig is of wordt overgedragen.
-
-Eenzelfde concrete verschijning kan voorkomen bij verschillende energetische toestanden zonder dat het verschil rechtstreeks uit de verschijning blijkt.
 
-Je kunt dit herkennen wanneer een verschijnsel waarneembaar is, maar metingen nodig zijn om vast te stellen hoeveel energie aanwezig is of wordt overgedragen.
+Interactie leidt Verbeelding door de wereld op jouw ideeën te laten antwoorden. Door onverwachte reacties toe te laten, kan gedeelde verbeelding verder groeien dan je aanvankelijke bedoeling.
 `,
 
-4: `
-Manifestatie + Stroming
+  3: `
+<strong>Verbeelding + Expressie</strong><br>
+<em>Gids Kin: Expressie</em><br><br>
 
-<br><br>
-
-Een manifestatie hoeft niet het volledige verloop van een stroming zichtbaar te maken.
-
-Een momentane verschijning kan onderdeel zijn van een stromend verloop zonder dat dat gehele verloop in die verschijning zichtbaar is.
-
-Je kunt dit herkennen wanneer je één moment van een stroming ziet, maar daarmee nog niet noodzakelijk weet hoe zij daarvoor verliep of daarna verdergaat.
-`,
-
-5: `
-Manifestatie + Structuur
+Je kunt gevoelens soms gemakkelijker delen via beelden, muziek, verhalen of gebaren dan via letterlijke uitleg. Een innerlijke ervaring vormgeven laat anderen iets van je wereld ontmoeten.
 
 <br><br>
-
-Wat zich concreet manifesteert kan onderdeel zijn van een grotere structuur.
-
-Een waarneembare verschijning kan binnen een ordening één onderdeel vormen zonder zelf de volledige opbouw daarvan te omvatten.
 
-Je kunt dit herkennen wanneer iets dat concreet aanwezig is één onderdeel vormt van een groter opgebouwd geheel.
-`
+Soms verbergt de schoonheid van een creatie het oorspronkelijke gevoel. Misschien hoop je dat iemand een onuitgesproken behoefte alleen door symboliek herkent.
 
-  },
-
-etznab: {
-
-1: `
-Waarheid + Waarheid
-
 <br><br>
-
-Meerdere ware uitspraken kunnen tegelijkertijd waar zijn zonder hetzelfde te zeggen.
 
-Dat één uitspraak waar is sluit niet uit dat een andere, niet-tegenstrijdige uitspraak eveneens waar is.
-
-Je kunt dit herkennen wanneer twee verschillende uitspraken over hetzelfde beide kloppen, maar elk iets anders ervan beschrijft.
+Expressie leidt Verbeelding door de innerlijke ervaring toegankelijk te maken zonder haar rijkdom te verliezen. Je kunt iemand uitnodigen in je wereld en tegelijk helder spreken over wat je nodig hebt.
 `,
-
-2: `
-Waarheid + Informatie
-
-<br><br>
 
-Wat waar is hoeft niet volledig in de beschikbare informatie aanwezig te zijn.
+  4: `
+<strong>Verbeelding + Perspectief</strong><br>
+<em>Gids Kin: Perspectief</em><br><br>
 
-Beschikbare informatie kan correct zijn zonder daarmee alles te omvatten wat over iets waar is.
+Je kunt je voorstellen hoe het leven eruitziet vanuit de positie van iemand met heel andere omstandigheden. Dit kan onbekende ervaringen met openheid en mededogen benaderbaar maken.
 
-Je kunt dit herkennen wanneer nieuwe informatie beschikbaar komt over iets dat al waar was voordat die informatie beschikbaar werd.
-`,
-
-3: `
-Waarheid + Grenzen
-
 <br><br>
-
-Een ware uitspraak kan alleen binnen bepaalde grenzen geldig zijn.
 
-Wat onder bepaalde omstandigheden waar is hoeft buiten die omstandigheden niet eveneens waar te zijn.
+Een ingebeeld perspectief kan overtuigend voelen zonder juist te zijn. Misschien denk je te weten wat iemand voelt omdat je diens situatie levendig verbeeldt, terwijl je diens woorden mist.
 
-Je kunt dit herkennen wanneer een uitspraak klopt binnen de omstandigheden waarop zij betrekking heeft, maar niet zonder meer op andere omstandigheden kan worden toegepast.
-`,
-
-4: `
-Waarheid + Relatie
-
 <br><br>
-
-Dat iets waar is over afzonderlijke dingen betekent niet dat daarmee ook hun onderlinge relatie is vastgesteld.
-
-Ware uitspraken over afzonderlijke elementen kunnen bestaan zonder dat daaruit vanzelf volgt hoe die elementen zich tot elkaar verhouden.
 
-Je kunt dit herkennen wanneer je meerdere feiten kent, maar daaruit alleen nog niet kunt vaststellen of en hoe zij met elkaar verbonden zijn.
+Perspectief leidt Verbeelding door te herinneren dat een ingebeelde blik slechts één mogelijke blik is. Nieuwsgierigheid naar het eigen verhaal van de ander maakt empathie beter gegrond.
 `,
 
   5: `
-Waarheid + Bewustzijn
+<strong>Verbeelding + Samenhang</strong><br>
+<em>Gids Kin: Samenhang</em><br><br>
+
+Je kunt verhalen en thema's herkennen die schijnbaar losse ervaringen verbinden. Het delen van zulke patronen kan je innerlijke wereld begrijpelijk maken voor anderen.
 
 <br><br>
 
-Iets kan waar zijn zonder dat iemand zich daarvan bewust is.
+Wanneer een verhaal emotioneel belangrijk wordt, wil je misschien iedere ontmoeting erin laten passen. Onverwachte details lijken dan storend in plaats van uitnodigingen tot heroverweging.
 
-Wat werkelijk het geval is hoeft niet bewust gekend te worden om waar te zijn.
+<br><br>
 
-Je kunt dit herkennen wanneer je iets ontdekt dat al het geval was voordat je je ervan bewust werd.
+Samenhang leidt Verbeelding door onderscheid te maken tussen wat werkelijk verbonden is en wat door associatie samenkomt. Een gedeeld verhaal kan betekenisvol zijn zonder alles te verklaren.
 `
 
-  },
+},
+
+kan: {
+
+  1: `
+<strong>Potentieel + Potentieel</strong><br>
+<em>Gids Kin: Potentieel</em><br><br>
+
+Je kunt geraakt worden door wat jullie samen zouden kunnen worden: leren, ontdekken of iets opbouwen dat bij het begin nog onbeschrijfbaar is. Groei aanmoedigen kan genegenheid uitdrukken.
+
+<br><br>
+
+Iemands potentieel is geen belofte over diens toekomst. Misschien investeer je in wat je je voorstelt in plaats van de persoon die er nu is te herkennen.
+
+<br><br>
+
+Met Potentieel als gids kun je mogelijkheid onderscheiden van verwachting. Iemand de vrijheid geven op eigen tempo te groeien laat hoop samengaan met aanvaarding.
+`,
+
+  2: `
+<strong>Potentieel + Waarde</strong><br>
+<em>Gids Kin: Waarde</em><br><br>
+
+Je kunt waardevolle eigenschappen in mensen zien vóór anderen ze opmerken. Een klein teken van nieuwsgierigheid, vriendelijkheid of talent kan je inspireren hun ontwikkeling te steunen.
+
+<br><br>
+
+Wanneer je focust op wat iemand kan bereiken, kan die het gevoel krijgen dat diens waarde afhangt van jouw verwachting. Ook je eigen onafgemaakte werk kun je te streng beoordelen.
+
+<br><br>
+
+Waarde leidt Potentieel door te vragen wat al waardering verdient voordat het verder groeit. Aanmoediging ondersteunt meer wanneer groei welkom is, niet vereist om gewaardeerd te worden.
+`,
+
+  3: `
+<strong>Potentieel + Levenspad</strong><br>
+<em>Gids Kin: Levenspad</em><br><br>
+
+Je kunt geboeid raken door kruispunten in andermans leven, vooral wanneer nieuwe richtingen ontdekt worden. Mogelijkheden bespreken kan opties zichtbaar maken die eerder niet overwogen werden.
+
+<br><br>
+
+Misschien voel je je verantwoordelijk voor de richting die volgens jou het beste past. Wat jij veelbelovend vindt hoeft niet overeen te komen met hun prioriteiten of omstandigheden.
+
+<br><br>
+
+Levenspad leidt Potentieel door kansen binnen iemands eigen reis te plaatsen. Een keuze helpen verkennen zonder die namens iemand te maken laat de mogelijkheid deel worden van diens eigen pad.
+`,
+
+  4: `
+<strong>Potentieel + Spoor</strong><br>
+<em>Gids Kin: Spoor</em><br><br>
+
+Je kunt aanwijzingen voor ontwikkeling vinden in wat eerdere ervaringen achterlieten. Een herinnerde interesse, onafgemaakt project of klein succes kan nog onbenutte vermogens laten zien.
+
+<br><br>
+
+Een spoor kan je ook verleiden de toekomst op een verouderd beeld van iemand te baseren. Eerdere prestaties of moeilijkheden garanderen geen toekomstig verloop.
+
+<br><br>
+
+Spoor leidt Potentieel door geschiedenis als aanwijzing te gebruiken, niet als bestemming. Je kunt eren wat overblijft en toch nieuwe, eerder onzichtbare mogelijkheden ontdekken.
+`,
+
+  5: `
+<strong>Potentieel + Essentie</strong><br>
+<em>Gids Kin: Essentie</em><br><br>
+
+Je kunt anderen willen helpen vermogens te ontdekken die werkelijk bij hen passen. Groei voelt misschien vooral betekenisvol wanneer ze iets wezenlijks onthult in plaats van meer prestaties toe te voegen.
+
+<br><br>
+
+Zoeken naar authentiek potentieel kan beperkend worden wanneer je maar één juiste ontwikkeling ziet. Misschien wijs je een nieuwe interesse af omdat die niet bij het bestaande beeld past.
+
+<br><br>
+
+Essentie leidt Potentieel door blijvende betekenis te herkennen zonder haar vorm voor te schrijven. Wat fundamenteel is kan zich in meerdere mogelijkheden uitdrukken.
+`
+
+},
+
+chicchan: {
+
+  1: `
+<strong>Energie + Energie</strong><br>
+<em>Gids Kin: Energie</em><br><br>
+
+Je kunt sterke verbondenheid voelen wanneer een ontmoeting bij beiden enthousiasme, moed of levendigheid oproept. Samen actief zijn kan een belangrijke vorm van genegenheid zijn.
+
+<br><br>
+
+Wanneer de intensiteit afneemt, vraag je je misschien af of de verbinding betekenis verloor. Je kunt prikkels blijven zoeken terwijl rust het gezamenlijke genieten zou helpen.
+
+<br><br>
+
+Met Energie als gids herken je verschillende vormen en niveaus van vitaliteit. Een relatie hoeft niet voortdurend intens te zijn; samen herstellen kan even waardevol zijn als gedeelde opwinding.
+`,
+
+  2: `
+<strong>Energie + Stroming</strong><br>
+<em>Gids Kin: Stroming</em><br><br>
+
+Je kunt merken hoe de energie tussen mensen gedurende een ontmoeting wisselt. Enthousiasme, stille aandacht en hernieuwde levendigheid dragen elk iets bij.
+
+<br><br>
+
+Een gewenst energieniveau vasthouden kan de natuurlijke beweging verstoren. Misschien duw je een gesprek of activiteit vooruit terwijl de ander een pauze nodig heeft.
+
+<br><br>
+
+Stroming leidt Energie door je te laten reageren op veranderende ritmes in plaats van intensiteit te forceren. Een verbinding laten ademen maakt hernieuwd enthousiasme mogelijk zonder voortdurende inspanning.
+`,
+
+  3: `
+<strong>Energie + Structuur</strong><br>
+<em>Gids Kin: Structuur</em><br><br>
+
+Je kunt zorg uitdrukken door je kracht in te zetten waar die nuttig is. Een gezamenlijk doel, routine of duidelijke afspraak kan enthousiasme richten op wat de ander ondersteunt.
+
+<br><br>
+
+Onduidelijke verwachtingen kunnen meer energie kosten dan bedoeld. Een star schema kan juist te weinig ruimte laten voor de spontane levendigheid die iets betekenisvol maakte.
+
+<br><br>
+
+Structuur leidt Energie door kanalen voor inspanning te scheppen. Afspraken die ieders draagkracht erkennen maken samenwerking duurzaam zonder genegenheid tot verplichtingen te maken.
+`,
+
+  4: `
+<strong>Energie + Manifestatie</strong><br>
+<em>Gids Kin: Manifestatie</em><br><br>
+
+Je kunt plezier vinden wanneer enthousiasme iets wordt dat jullie werkelijk kunnen ervaren. Een project afronden of een oprechte intentie uitvoeren kan een verbinding levendig maken.
+
+<br><br>
+
+Misschien meet je gevoelens af aan de grootte van hun zichtbare uitkomst. Wanneer je inspanning niet oplevert wat je hoopte, lijkt je energie verspild.
+
+<br><br>
+
+Manifestatie leidt Energie door te tonen hoe vitaliteit in werkelijke omstandigheden vorm krijgt. Merk op wat je handelingen mogelijk maken, ook wanneer een bescheiden resultaat betekenisvolle inspanning belichaamt.
+`,
+
+  5: `
+<strong>Energie + Bron</strong><br>
+<em>Gids Kin: Bron</em><br><br>
+
+Je kunt willen begrijpen wat je kracht vernieuwt en belangstelling voor anderen wekt. Een vertrouwde plek, ondersteunende band of intrinsiek voedende activiteit kan je betrokkenheid herstellen.
+
+<br><br>
+
+Misschien vertrouw je op één persoon of omgeving alsof die je enige bron van vitaliteit is. Wanneer die verandert, lijken andere manieren van herstel moeilijk te vinden.
+
+<br><br>
+
+Bron leidt Energie door aandacht te richten op haar voeding. Begrijpen wat je levenskracht ondersteunt kan je anderen laten benaderen vanuit bereidheid in plaats van afhankelijkheid van voortdurende aanvulling.
+`
+
+},
+
+cimi: {
+
+  1: `
+<strong>Grenzen + Grenzen</strong><br>
+<em>Gids Kin: Grenzen</em><br><br>
+
+Je kunt zorg ervaren door respect voor persoonlijke ruimte, privacy en keuzevrijheid. Een relatie waarin je grenzen erkend worden kan bijzonder veilig en betekenisvol voelen.
+
+<br><br>
+
+Een grens beschermen kan ertoe leiden dat iedere toenadering een inbreuk lijkt. Om niet afstandelijk over te komen kun je juist ongemak verdragen.
+
+<br><br>
+
+Met Grenzen als gids onderzoek je welke grenzen werkelijke behoeften beschermen en welke bespreekbaar zijn. Wederzijdse toestemming laat nabijheid groeien zonder verlies van zelfstandigheid.
+`,
+
+  2: `
+<strong>Grenzen + Relatie</strong><br>
+<em>Gids Kin: Relatie</em><br><br>
+
+Je kunt verlangen naar relaties waarin nabijheid en onafhankelijkheid samengaan. Weten dat iemand je behoeften, afspraken en ruimte respecteert kan vertrouwen versterken.
+
+<br><br>
+
+Een groeiende band kan eerder duidelijke grenzen ter discussie stellen. Misschien zie je een vraag om intimiteit als eis, of verander je een grens alleen om de relatie te behouden.
+
+<br><br>
+
+Relatie leidt Grenzen door te vragen wat zowel de band als beide individuen ondersteunt. Grenzen bespreken als gedeelde zorg maakt ze uitingen van respect in plaats van obstakels.
+`,
+
+  3: `
+<strong>Grenzen + Bewustzijn</strong><br>
+<em>Gids Kin: Bewustzijn</em><br><br>
+
+Je kunt een grens eerst merken aan spanning, opluchting of ongemak. Zulke reacties helpen herkennen wanneer meer ruimte of ander contact nodig is.
+
+<br><br>
+
+Een gevoel alleen verklaart niet waarom een grens nodig is. Vertrouwd ongemak kan je doen denken dat iemand een grens overschreed terwijl verduidelijking nodig is.
+
+<br><br>
+
+Bewustzijn leidt Grenzen door reacties te observeren vóór je de situatie definieert. Je behoeften herkennen en rechtstreeks verwoorden beschermt je ruimte zonder aannames over andermans intenties.
+`,
+
+  4: `
+<strong>Grenzen + Reflectie</strong><br>
+<em>Gids Kin: Reflectie</em><br><br>
+
+Je kunt over je grenzen leren door ontmoetingen die je onrustig of onverwacht op je gemak laten voelen. Terugkijken onthult soms behoeften die je toen niet herkende.
+
+<br><br>
+
+Misschien verwijt je jezelf dat iemand je grens niet respecteerde, of zie je iedere ongemakkelijke reactie als bewijs van andermans fout. Reflectie vervangt geen verantwoordelijkheid of communicatie.
+
+<br><br>
+
+Reflectie leidt Grenzen door de invloed van eerdere ervaringen te begrijpen. Dat inzicht kan huidige grenzen verduidelijken zonder het verleden opnieuw te moeten beleven.
+`,
+
+  5: `
+<strong>Grenzen + Informatie</strong><br>
+<em>Gids Kin: Informatie</em><br><br>
+
+Je kunt waarderen dat je weet waar je aan toe bent, vooral wanneer verwachtingen onduidelijk zijn. Heldere woorden over tijd, privacy en verantwoordelijkheid vergemakkelijken contact.
+
+<br><br>
+
+Misschien veronderstel je dat een grens begrepen is omdat die voor jou vanzelfsprekend lijkt. Een slecht uitgelegde vraag kan juist beperkter overkomen dan bedoeld.
+
+<br><br>
+
+Informatie leidt Grenzen door onderscheid te maken tussen wat meegedeeld en wat aangenomen is. Een behoefte helder verwoorden laat anderen reageren terwijl jij noodzakelijke grenzen kunt stellen.
+`
+
+},
+
+manik: {
+
+  1: `
+<strong>Interactie + Interactie</strong><br>
+<em>Gids Kin: Interactie</em><br><br>
+
+Je kunt nabijheid ontdekken in het actieve reageren op elkaar. Samen werken, spelen of een probleem oplossen kan een verbinding onthullen die alleen praten niet zichtbaar maakt.
+
+<br><br>
+
+Misschien ga je zo op in de uitwisseling dat een pauze als afwijzing voelt. Een reactie proberen uit te lokken kan de ander weinig ruimte voor initiatief laten.
+
+<br><br>
+
+Met Interactie als gids blijft het ritme wederzijds. Betekenisvolle uitwisseling laat beiden handelen, ontvangen, pauzeren en op eigen wijze reageren.
+`,
+
+  2: `
+<strong>Interactie + Expressie</strong><br>
+<em>Gids Kin: Expressie</em><br><br>
+
+Je kunt genegenheid tonen via levendige humor, gebaren en creatieve bijdragen. Een expressieve reactie kan warmte geven aan een praktische gezamenlijke activiteit.
+
+<br><br>
+
+In het enthousiasme kun je een grap maken wanneer iemand op iets anders hoopte. Ook kun je uiterlijke blijdschap verwarren met instemming.
+
+<br><br>
+
+Expressie leidt Interactie door ieders bijdrage zichtbaarder te maken. Wanneer je reactie je werkelijke bedoeling overbrengt, hoeft de ander niet naar haar betekenis te gissen.
+`,
+
+  3: `
+<strong>Interactie + Perspectief</strong><br>
+<em>Gids Kin: Perspectief</em><br><br>
+
+Je kunt genieten van ontdekken hoe verschillend mensen dezelfde taak benaderen. Samenwerking laat je manieren van werken of reageren ontmoeten die je alleen niet zou ontdekken.
+
+<br><br>
+
+Misschien verwacht je dat iemand de situatie vanuit jouw positie ziet, terwijl diens verantwoordelijkheden of informatie verschillen. Verschillen over de aanpak betekenen geen gebrek aan zorg.
+
+<br><br>
+
+Perspectief leidt Interactie door tussen de gezichtspunten van deelnemers te bewegen. Vragen hoe de activiteit voor de ander eruitziet helpt je bijdrage aanpassen zonder jezelf te verliezen.
+`,
+
+  4: `
+<strong>Interactie + Samenhang</strong><br>
+<em>Gids Kin: Samenhang</em><br><br>
+
+Je kunt opmerken hoe handelingen van meerdere mensen een gezamenlijke onderneming mogelijk maken. Afzonderlijke inspanningen op elkaar afstemmen kan voldoening geven wanneer iedereen betekenisvol bijdraagt.
+
+<br><br>
+
+In het verbinden van bijdragen kun je een verschil missen dat niet door coördinatie oplosbaar is. Iemands zelfstandigheid kan even belangrijk zijn als het gedeelde doel.
+
+<br><br>
+
+Samenhang leidt Interactie door productieve verbindingen van geforceerde te onderscheiden. Een gedeelde activiteit krijgt betekenis wanneer verschillende bijdragen elkaar ondersteunen zonder identiek te worden.
+`,
+
+  5: `
+<strong>Interactie + Verbeelding</strong><br>
+<em>Gids Kin: Verbeelding</em><br><br>
+
+Je kunt inventieve mogelijkheden in je ontmoetingen brengen. Wanneer uitwisseling repetitief wordt, kan een nieuw spel, aanpak of vorm van hulp iets onverwachts openen.
+
+<br><br>
+
+Misschien ga je op in de reactie die je je voorstelt in plaats van de werkelijke reactie op te merken. Niet iedereen ziet of wil dezelfde mogelijkheid.
+
+<br><br>
+
+Verbeelding leidt Interactie door alternatieven voor te stellen die uitgeprobeerd kunnen worden in plaats van aangenomen. Samen een idee verkennen maakt creativiteit een uitnodiging en laat de ander mee vormgeven.
+`
+
+},
+
+lamat: {
+
+  1: `
+<strong>Waarde + Waarde</strong><br>
+<em>Gids Kin: Waarde</em><br><br>
+
+Je kunt verbondenheid voelen wanneer jullie waarderingen erkend en gerespecteerd worden. Schoonheid, vrijgevigheid of een betekenisvolle prestatie delen kan een ervaring verrijken.
+
+<br><br>
+
+Verschillen in smaak kunnen pijnlijk worden wanneer ze persoonlijke waarde lijken te weerspiegelen. Misschien zoek je overeenstemming als bevestiging dat wat jou raakt waardevol is.
+
+<br><br>
+
+Met Waarde als gids onderzoek je betekenis zonder een gezamenlijke rangorde te eisen. Wederzijdse waardering kan juist bestaan waar voorkeuren verschillen.
+`,
+
+  2: `
+<strong>Waarde + Levenspad</strong><br>
+<em>Gids Kin: Levenspad</em><br><br>
+
+Je kunt genegenheid tonen door keuzes te steunen die iemands werkelijke prioriteiten weerspiegelen. Begrijpen wat iemand waardevol vindt helpt diens richting waarderen, ook als die verschilt van de jouwe.
+
+<br><br>
+
+Misschien beoordeel je beslissingen aan jouw succesmaatstaven. Een afwijking van een vertrouwd doel kan lijken op waardeverlies in plaats van richtingsverandering.
+
+<br><br>
+
+Levenspad leidt Waarde door betekenis binnen het verloop van iemands leven te plaatsen. Wat eerder belangrijk was kan later een andere betekenis krijgen; respect kan meegroeien.
+`,
+
+  3: `
+<strong>Waarde + Spoor</strong><br>
+<em>Gids Kin: Spoor</em><br><br>
+
+Je kunt bijzondere genegenheid koesteren voor voorwerpen, plekken of herinneringen met een indruk van een betekenisvolle ontmoeting. Een klein aandenken kan meer waard zijn dan iets conventioneel kostbaars.
+
+<br><br>
+
+Misschien bewaar je iets zelfs wanneer het je aan een pijnlijke interpretatie bindt. Anderen delen wellicht niet de betekenis van hetzelfde spoor.
+
+<br><br>
+
+Spoor leidt Waarde door te vragen wat een blijvende indruk nu voor jou vertegenwoordigt. Je kunt de herinnering waarderen terwijl de huidige waarde verandert.
+`,
+
+  4: `
+<strong>Waarde + Essentie</strong><br>
+<em>Gids Kin: Essentie</em><br><br>
+
+Je kunt je aangetrokken voelen tot eigenschappen die betekenis houden voorbij prestaties, populariteit of uiterlijk. Iemands blijvende karakter herkennen kan genegenheid uitdrukken.
+
+<br><br>
+
+Het wezenlijke waarderen kan je tijdelijke interesses of uiterlijke prestaties te snel doen afwijzen. Die details kunnen voor de ander juist belangrijk zijn.
+
+<br><br>
+
+Essentie leidt Waarde naar betekenis onder vergelijking. Waardering wordt ruimer wanneer zowel blijvende eigenschappen als hun huidige uitingsvormen erkend worden.
+`,
+
+  5: `
+<strong>Waarde + Potentieel</strong><br>
+<em>Gids Kin: Potentieel</em><br><br>
+
+Je kunt geïnteresseerd zijn in de waarde van wat nog niet erkend of ontwikkeld is. Iemand aanmoedigen een onopgemerkt talent te onderzoeken kan vertrouwen uitdrukken.
+
+<br><br>
+
+Misschien investeer je in een mogelijkheid omdat die waardevol zou worden bij verwezenlijking, niet omdat iemand haar zelf betekenisvol vindt. Onvoltooide inspanning kan druk geven.
+
+<br><br>
+
+Potentieel leidt Waarde door ruimte voor ontwikkeling te waarderen zonder iets terug te eisen. Een mogelijkheid kan een relatie al verrijken door gedeelde nieuwsgierigheid en ontdekking.
+`
+
+},
+
+muluc: {
+
+  1: `
+<strong>Stroming + Stroming</strong><br>
+<em>Gids Kin: Stroming</em><br><br>
+
+Je kunt je thuis voelen in relaties die door wisselende ritmes groeien zonder elk moment te plannen. Een gesprek dat natuurlijk van lachen naar stilte beweegt kan intiem aanvoelen.
+
+<br><br>
+
+Onderbrekingen of afstand kunnen je doen vrezen dat de verbinding stilstaat. Bij het herstellen van het oude ritme kun je een nieuw ritme missen.
+
+<br><br>
+
+Met Stroming als gids laat je beweging variëren. Openheid voor verandering sluit bewuste keuzes niet uit wanneer een situatie daarom vraagt.
+`,
+
+  2: `
+<strong>Stroming + Structuur</strong><br>
+<em>Gids Kin: Structuur</em><br><br>
+
+Je kunt de natuurlijke ontwikkeling van een gedeelde ervaring waarderen én de afspraken die haar mogelijk maken. Een vertrouwde ontmoetingsplek geeft spontaan contact ruimte.
+
+<br><br>
+
+Wanneer plannen veranderen, kun je twijfelen tussen het verwachte ritme en het afgesproken kader. Te starre afspraken laten weinig ruimte voor ontdekking.
+
+<br><br>
+
+Structuur leidt Stroming door beweging een ondersteunende omgeving te geven. Betrouwbare, aanpasbare afspraken laten verbinding natuurlijk groeien zonder giswerk over de volgende stap.
+`,
+
+  3: `
+<strong>Stroming + Manifestatie</strong><br>
+<em>Gids Kin: Manifestatie</em><br><br>
+
+Je kunt de ontwikkeling van een verbinding merken wanneer die het dagelijkse leven beïnvloedt. Een gesprek wordt een activiteit, een wens een afspraak, een gevoel krijgt vorm.
+
+<br><br>
+
+Misschien wil je een tastbaar resultaat voordat het proces zich heeft kunnen ontwikkelen. Geen zichtbare verandering hoeft geen stilstand te betekenen.
+
+<br><br>
+
+Manifestatie leidt Stroming door je te laten zien welke vormen het proces al heeft aangenomen. Aandacht voor wat werkelijk gebeurt geeft beweging betekenis zonder vaste bestemming.
+`,
+
+  4: `
+<strong>Stroming + Bron</strong><br>
+<em>Gids Kin: Bron</em><br><br>
+
+Je kunt nabijheid voelen wanneer je terugkeert naar ervaringen die de natuurlijke beweging vernieuwen. Een rustig gesprek, vertrouwde activiteit of plek kan de vanzelfsprekendheid herstellen.
+
+<br><br>
+
+Het kan verleidelijk zijn de precieze omstandigheden van de eerste verbinding opnieuw te scheppen. Wat haar aanvankelijk voedde hoeft haar huidige ritme niet te dragen.
+
+<br><br>
+
+Bron leidt Stroming door te vragen waar beweging nu haar voeding krijgt. Terugkeren naar wat werkelijk ondersteunt kan vernieuwen zonder het verleden te herhalen.
+`,
+
+  5: `
+<strong>Stroming + Energie</strong><br>
+<em>Gids Kin: Energie</em><br><br>
+
+Je kunt aanvoelen wanneer de emotionele sfeer van een ontmoeting versnelt of rustiger wordt. Je ontvankelijkheid helpt met de aanwezige levendigheid mee te bewegen.
+
+<br><br>
+
+Misschien blijf je je aanpassen aan een uitputtend ritme. Een plotseling enthousiasme kan je juist doen versnellen terwijl de ervaring een zachter tempo vraagt.
+
+<br><br>
+
+Energie leidt Stroming naar de beschikbare kracht voor deelname. Opmerken hoe beiden beïnvloed worden maakt aanpassing zorgvuldiger en houdt hernieuwde betrokkenheid mogelijk.
+`
+
+},
+
+oc: {
+
+  1: `
+<strong>Relatie + Relatie</strong><br>
+<em>Gids Kin: Relatie</em><br><br>
+
+Je kunt betekenis vinden in de continuïteit van een band: gedeelde geschiedenis, vertrouwen en vertrouwde aanwezigheid. Iemand laten merken dat je beschikbaar blijft kan genegenheid zijn.
+
+<br><br>
+
+Het behouden van de verbinding kan zo centraal worden dat ieders behoeften eronder verdwijnen. Misschien voel je verantwoordelijkheid terwijl wederzijdse deelname afgenomen is.
+
+<br><br>
+
+Met Relatie als gids merk je hoe de band werkelijk door beiden gedragen wordt. Betrokkenheid blijkt uit eerlijke deelname, niet uit de verplichting elke relatie ongewijzigd te behouden.
+`,
+
+  2: `
+<strong>Relatie + Bewustzijn</strong><br>
+<em>Gids Kin: Bewustzijn</em><br><br>
+
+Door de nabijheid van een ander kun je jezelf sterker gewaarworden. Vertrouwde patronen van genegenheid, angst of verwachting worden zichtbaar waar een relatie belangrijk is.
+
+<br><br>
+
+Misschien identificeer je je zo met je rol dat je eigen ervaring buiten de band uit beeld raakt. De relatie voortdurend observeren kan genieten bemoeilijken.
+
+<br><br>
+
+Bewustzijn leidt Relatie door ruimte te maken voor ieders directe ervaring. Opmerken wat nabijheid oproept ondersteunt eerlijk contact en laat beiden meer zijn dan hun gezamenlijke rollen.
+`,
+
+  3: `
+<strong>Relatie + Reflectie</strong><br>
+<em>Gids Kin: Reflectie</em><br><br>
+
+Je kunt leren hoe je vertrouwt, zorgt en erkenning zoekt door geschiedenis met een ander. Een vertrouwd meningsverschil of onverwachte vriendelijkheid kan een patroon onthullen.
+
+<br><br>
+
+Het is verleidelijk de ander als spiegel van je hele innerlijke leven te zien. Diens reacties kunnen eerdere ervaringen oproepen zonder daardoor veroorzaakt te zijn.
+
+<br><br>
+
+Reflectie leidt Relatie door te onderzoeken wat de band over jouw deelname onthult. Je kunt ervan leren en tegelijk iemands onafhankelijke ervaringen, intenties en behoeften erkennen.
+`,
+
+  4: `
+<strong>Relatie + Informatie</strong><br>
+<em>Gids Kin: Informatie</em><br><br>
+
+Je kunt een duurzame band voeden door details uit iemands leven te onthouden en contact te onderhouden. Nieuws delen en vragen hoe iets ging laat blijken dat diens ervaring ertoe doet.
+
+<br><br>
+
+Bij weinig of dubbelzinnig contact vul je misschien hiaten in met interpretaties over de relatie. Gebrek aan informatie betekent niet noodzakelijk veranderd gevoel.
+
+<br><br>
+
+Informatie leidt Relatie door nauwkeurige, zorgvuldige communicatie. Een aanname toetsen en een behoefte uitspreken verheldert de band beter dan haar toestand uit onvolledige signalen afleiden.
+`,
+
+  5: `
+<strong>Relatie + Grenzen</strong><br>
+<em>Gids Kin: Grenzen</em><br><br>
+
+Je kunt je veilig voelen wanneer beiden een grens kunnen uitspreken zonder de verbinding te bedreigen. Wederzijds respect maakt nabijheid tot een vrije keuze.
+
+<br><br>
+
+Trouw willen blijven kan je iemands gevraagde ruimte doen missen of verplichtingen aangaan die niet goed voelen. Eisen noch zelfopoffering garanderen intimiteit.
+
+<br><br>
+
+Grenzen leiden Relatie door vrijwillige deelname te beschermen. Een verbinding kan betekenis houden wanneer zelfstandigheid een onderdeel ervan is, niet een bewijs van afwezigheid.
+`
+
+},
+
+chuen: {
+
+  1: `
+<strong>Expressie + Expressie</strong><br>
+<em>Gids Kin: Expressie</em><br><br>
+
+Je kunt genegenheid ervaren via de vele manieren waarop mensen zich tonen. Een spontane grap, attent bericht of creatief gebaar kan iets diepers overbrengen dan de vorm zelf.
+
+<br><br>
+
+Begrepen willen worden kan druk geven ieder gevoel meteen uit te drukken. Misschien pas je je expressie aan de gewenste reactie aan en verlies je de oorspronkelijke bedoeling.
+
+<br><br>
+
+Met Expressie als gids blijft de vorm verbonden met wat erachter zit. Eerlijke zelfexpressie kan een reactie uitnodigen zonder goedkeuring noodzakelijk te maken.
+`,
+
+  2: `
+<strong>Expressie + Perspectief</strong><br>
+<em>Gids Kin: Perspectief</em><br><br>
+
+Je kunt graag ontdekken hoe hetzelfde gevoel afhankelijk van de ontvanger anders verwoord wordt. Een ander beeld, verhaal of uitleg kan alsnog een ontmoeting mogelijk maken.
+
+<br><br>
+
+Bij aanpassen aan andermans gezichtspunt kun je verbergen wat er werkelijk toe doet. Of je vindt hun interpretatie onjuist omdat die afwijkt van je bedoeling.
+
+<br><br>
+
+Perspectief leidt Expressie door zowel jouw positie van spreken als de positie van ontvangst te herkennen. Dat onderscheid maakt communicatie flexibel zonder je eigen stem op te geven.
+`,
+
+  3: `
+<strong>Expressie + Samenhang</strong><br>
+<em>Gids Kin: Samenhang</em><br><br>
+
+Je kunt voldoening vinden wanneer verschillende uitingen samen een betekenisvol geheel vormen. Wat je zegt, maakt en doet kan een kwaliteit tonen die één gebaar niet kan overbrengen.
+
+<br><br>
+
+Een uiting die niet bij je zelfbeeld lijkt te passen kan ongemakkelijk voelen. Toch kunnen tegenstrijdige emoties bij dezelfde ervaring horen zonder elkaar ongeldig te maken.
+
+<br><br>
+
+Samenhang leidt Expressie door verbanden tussen de uitingsvormen van je innerlijke ervaring te herkennen. Complexiteit toelaten in plaats van eenvormigheid afdwingen maakt zelfexpressie oprechter.
+`,
+
+  4: `
+<strong>Expressie + Verbeelding</strong><br>
+<em>Gids Kin: Verbeelding</em><br><br>
+
+Je kunt geraakt worden door onverwachte manieren om gevoelens uit te drukken. Een beeld of verzonnen verhaal kan iemand toegang geven tot mogelijkheden die gewone taal moeilijk beschrijft.
+
+<br><br>
+
+Het enthousiasme voor een fantasierijke vorm kan je van het oorspronkelijke gevoel wegleiden. Misschien verwacht je dat iemand het symbool precies zo begrijpt als jij.
+
+<br><br>
+
+Verbeelding leidt Expressie door nieuwe vormen aan te bieden voor wat je deelt. Creativiteit verdiept verbinding als ze verkenning uitnodigt en ruimte laat voor direct contact.
+`,
+
+  5: `
+<strong>Expressie + Interactie</strong><br>
+<em>Gids Kin: Interactie</em><br><br>
+
+Je kunt ontdekken wat je wilt zeggen dankzij iemands reactie. Een gedeelde grap of gesprek kan een uiting worden die geen van beiden alleen had kunnen maken.
+
+<br><br>
+
+Misschien pas je je zo snel aan de reactie aan dat je bedoeling onherkenbaar wordt. Of je blijft uitdrukken terwijl luisteren de uitwisseling zou helpen.
+
+<br><br>
+
+Interactie leidt Expressie door communicatie wederzijds te maken. Ruimte voor reactie maakt gezamenlijke ontwikkeling mogelijk zonder de ander verantwoordelijk te maken voor jouw gevoelens.
+`
+
+},
+
+eb: {
+
+  1: `
+<strong>Levenspad + Levenspad</strong><br>
+<em>Gids Kin: Levenspad</em><br><br>
+
+Je kunt waarderen dat twee levens een tijdlang naast elkaar lopen terwijl elk zijn richting behoudt. Samen terugkijken op keerpunten kan een band opnieuw waarde geven.
+
+<br><br>
+
+Misschien verwacht je dat een gedeeld verleden een gezamenlijke toekomst garandeert. Een richtingsverandering kan persoonlijk voelen terwijl die uit andere omstandigheden voortkomt.
+
+<br><br>
+
+Met Levenspad als gids onderzoek je hoe twee reizen elkaar ontmoeten zonder één vooraf bepaald verloop te worden. Genegenheid ondersteunt het heden terwijl ieders toekomst openblijft.
+`,
+
+  2: `
+<strong>Levenspad + Spoor</strong><br>
+<em>Gids Kin: Spoor</em><br><br>
+
+Je kunt de betekenis van je reis herkennen in wat eerdere ontmoetingen achterlieten. Een herinnerd gesprek kan je richting beïnvloeden lang nadat de situatie veranderde.
+
+<br><br>
+
+Misschien voel je dat je een richting moet blijven volgen omdat je er al zoveel in investeerde. Een vroegere verplichting of fout kan geen ruimte voor iets anders lijken te laten.
+
+<br><br>
+
+Spoor leidt Levenspad door het verleden als leerbron te bieden. Invloed erkennen zonder iedere keuze erdoor te laten bepalen maakt het mogelijk ervaringen naar nieuwe levensfasen mee te nemen.
+`,
+
+  3: `
+<strong>Levenspad + Essentie</strong><br>
+<em>Gids Kin: Essentie</em><br><br>
+
+Je kunt een levensrichting zoeken die verbonden voelt met wat je het meest raakt. In een relatie waardeer je misschien iemand die blijvende eigenschappen door je veranderingen heen herkent.
+
+<br><br>
+
+Trouw aan jezelf blijven kan beperkend worden wanneer je maar één juiste weg ziet. Een kans die niet bij een oud zelfbeeld past kan je vermijden.
+
+<br><br>
+
+Essentie leidt Levenspad door te herinneren dat blijvende betekenis telkens nieuwe vormen kan aannemen. Richtingsverandering hoeft geen vertrek van het fundamentele te zijn.
+`,
+
+  4: `
+<strong>Levenspad + Potentieel</strong><br>
+<em>Gids Kin: Potentieel</em><br><br>
+
+Je kunt inspiratie vinden in een ontmoeting wanneer iemand nieuwe richtingen ontdekt. Samen opties verkennen kan vrijheid en gedeelde ontdekking oproepen.
+
+<br><br>
+
+Veel mogelijke paden kunnen overweldigen, vooral wanneer een keuze andere opties lijkt af te sluiten. Wachten op de perfecte richting kan een betekenisvolle stap verhinderen.
+
+<br><br>
+
+Potentieel leidt Levenspad door opties te belichten zonder de afloop te beloven. Je kunt een haalbare stap kiezen en open blijven voor mogelijkheden die pas onderweg zichtbaar worden.
+`,
+
+  5: `
+<strong>Levenspad + Waarde</strong><br>
+<em>Gids Kin: Waarde</em><br><br>
+
+Je kunt betekenis vinden in hoe keuzes uitdrukken wat je werkelijk waardeert. Samen een levensfase doorlopen kan rijk zijn bij wederzijds respect voor prioriteiten.
+
+<br><br>
+
+Het is gemakkelijk andermans voortgangsmaatstaf over te nemen wanneer diens goedkeuring belangrijk is. Een succesvol ogende richting kan voor jou weinig waarde hebben.
+
+<br><br>
+
+Waarde leidt Levenspad door de betekenis van je verbintenissen te onderzoeken. In plaats van te vergelijken herken je hoe keuzes je werkelijke prioriteiten weerspiegelen, naast die van anderen.
+`
+
+},
+
+ben: {
+
+  1: `
+<strong>Structuur + Structuur</strong><br>
+<em>Gids Kin: Structuur</em><br><br>
+
+Je kunt genegenheid uitdrukken door betrouwbare afspraken te maken. Duidelijke verantwoordelijkheden, vertrouwde plekken en routines kunnen een band een stevig fundament geven.
+
+<br><br>
+
+Een nuttige regeling wordt lastig wanneer die als onveranderlijke voorwaarde geldt. Misschien behoud je een regel die haar functie verloor of word je onrustig wanneer een patroon verandert.
+
+<br><br>
+
+Met Structuur als gids kijk je hoe elementen van een relatie geordend zijn en wie ze dienen. Betrouwbare, aanpasbare afspraken kunnen stabiliteit scheppen.
+`,
+
+  2: `
+<strong>Structuur + Manifestatie</strong><br>
+<em>Gids Kin: Manifestatie</em><br><br>
+
+Je kunt waarderen wanneer een gezamenlijke regeling tastbaar wordt, bijvoorbeeld een functionerend huishouden of georganiseerd project. Orde in praktijk brengen kan zorg uitdrukken.
+
+<br><br>
+
+Misschien verwar je zichtbaar succes met ieders tevredenheid. Een goed georganiseerd resultaat kan behoeften verbergen die de ordening niet ondersteunt.
+
+<br><br>
+
+Manifestatie leidt Structuur door te kijken wat een regeling daadwerkelijk in levens teweegbrengt. Praktische effecten laten zien wat behouden en wat herzien moet worden.
+`,
+
+  3: `
+<strong>Structuur + Bron</strong><br>
+<em>Gids Kin: Bron</em><br><br>
+
+Je kunt aandacht hebben voor de fundamenten van een gedeelde levenswijze. Begrijpen waarom een afspraak of gewoonte ontstond maakt de oorspronkelijke behoeften herkenbaar.
+
+<br><br>
+
+Misschien organiseer je een verbinding nog steeds rond een noodzaak die veranderd is. Of je introduceert een structuur zonder te bedenken wat haar draagt.
+
+<br><br>
+
+Bron leidt Structuur terug naar de voorwaarden die een regeling voeden. Haar doel herinneren helpt een kader scheppen dat mensen ondersteunt in plaats van andersom.
+`,
+
+  4: `
+<strong>Structuur + Energie</strong><br>
+<em>Gids Kin: Energie</em><br><br>
+
+Je kunt graag vorm geven aan het enthousiasme van een gezamenlijk project. Een plan of eerlijke taakverdeling laat mensen hun krachten bijdragen.
+
+<br><br>
+
+Wanneer de regeling te veel inspanning vraagt, handhaaf je misschien haar vorm in plaats van uitputting te erkennen. Structuur alleen kan haar benodigde vitaliteit niet leveren.
+
+<br><br>
+
+Energie leidt Structuur door de werkelijke draagkracht te overwegen. Ruimte voor herstel, wisselend enthousiasme en verschillende krachten maakt het kader duurzaam.
+`,
+
+  5: `
+<strong>Structuur + Stroming</strong><br>
+<em>Gids Kin: Stroming</em><br><br>
+
+Je kunt waarde vinden in een relatie met continuïteit én aanpassingsvermogen. Een betrouwbare routine biedt een anker vanwaar nieuwe ervaringen ontstaan.
+
+<br><br>
+
+Als het leven van tempo verandert, kun je moeite hebben een bestaande regeling mee te laten veranderen. Misschien verdedig je een vorm die haar eigen doel hindert.
+
+<br><br>
+
+Stroming leidt Structuur door zichtbaar te maken waar beweging weerstand ontmoet. De regeling aanpassen behoudt haar functie zonder ieder onderdeel vast te houden.
+`
+
+},
+
+ix: {
+
+  1: `
+<strong>Bewustzijn + Bewustzijn</strong><br>
+<em>Gids Kin: Bewustzijn</em><br><br>
+
+Je kunt de stille intimiteit waarderen van volledig aanwezig zijn bij iemand. Een ervaring tijdens haar verloop waarnemen laat subtiele verschuivingen in gevoelens en aandacht zien.
+
+<br><br>
+
+Bewust willen blijven kan afstand scheppen wanneer je iedere reactie bewaakt in plaats van het moment te leven. Zelfbewustzijn geeft ook geen volledig begrip van de ander.
+
+<br><br>
+
+Met Bewustzijn als gids kunnen waarneming en deelname samengaan. Een verbinding kan zich door gewone aanwezigheid tonen zonder voortdurend onderzocht te moeten worden.
+`,
+
+  2: `
+<strong>Bewustzijn + Reflectie</strong><br>
+<em>Gids Kin: Reflectie</em><br><br>
+
+Je kunt aspecten van jezelf herkennen door hoe een ontmoeting je raakt. Een sterke reactie kan een eerder onopgemerkte aanname of kwetsbaarheid zichtbaar maken.
+
+<br><br>
+
+Misschien neem je die herkenning als bewijs dat de situatie buiten jou de betekenis heeft die je in jezelf ziet. Een herinnering verklaart niet iemands motief.
+
+<br><br>
+
+Reflectie leidt Bewustzijn door te onderzoeken wat je reactie onthult zonder de ontmoeting ertoe te beperken. Zelfinzicht kan samengaan met openheid voor wat onafhankelijk van jouw interpretatie bestaat.
+`,
+
+  3: `
+<strong>Bewustzijn + Informatie</strong><br>
+<em>Gids Kin: Informatie</em><br><br>
+
+Je kunt merken hoe een feit of andermans verhaal je ervaring van een situatie verandert. Leren kan je aandacht voor een verbinding verdiepen.
+
+<br><br>
+
+Misschien denk je dat het bewust ervaren van een gevoel betekent dat je ook de oorzaak juist begrijpt. Een overtuigende indruk kan feitelijke verduidelijking nodig hebben.
+
+<br><br>
+
+Informatie leidt Bewustzijn door waarnemingen met innerlijke aandacht te verbinden. Onderscheid tussen opmerken en afleiden helpt aanwezig blijven zonder subjectieve zekerheid voor volledige kennis aan te zien.
+`,
+
+  4: `
+<strong>Bewustzijn + Grenzen</strong><br>
+<em>Gids Kin: Grenzen</em><br><br>
+
+Je kunt gevoelig zijn voor hoe bewustzijn verandert in iemands nabijheid. Diens emoties en verwachtingen kunnen gemakkelijk je aandacht bezighouden.
+
+<br><br>
+
+Ontvankelijkheid kan het onderscheid bemoeilijken tussen je eigen ervaring en wat je over iemand begrijpt. Je kunt je ook terugtrekken om onaangedaan te blijven.
+
+<br><br>
+
+Grenzen leiden Bewustzijn door ieders ervaring onderscheiden te houden. Je kunt aanwezig zijn bij iemands gevoelens zonder ze over te nemen, met mededogen én zelfbewustzijn.
+`,
+
+  5: `
+<strong>Bewustzijn + Relatie</strong><br>
+<em>Gids Kin: Relatie</em><br><br>
+
+Je kunt aspecten van bewustzijn ontdekken via de voortdurende aanwezigheid van iemand die je vertrouwt. Een relatie laat veranderingen in je denken, emoties en aandacht zien.
+
+<br><br>
+
+Als je jezelf zo nauwkeurig observeert, kan de ander zich bekeken in plaats van ontmoet voelen. Inzicht in een patroon verandert het niet vanzelf.
+
+<br><br>
+
+Relatie leidt Bewustzijn door inzicht onderdeel te laten worden van gedeelde ervaring. Verwoorden, luisteren en wederzijds aanpassen kunnen bewustzijn tot zorgvuldiger contact maken.
+`
+
+},
+
+men: {
+
+  1: `
+<strong>Perspectief + Perspectief</strong><br>
+<em>Gids Kin: Perspectief</em><br><br>
+
+Je kunt je aangetrokken voelen tot relaties waarin uiteenlopende gezichtspunten vrij verkend worden. Een gedeelde ervaring vanuit verschillende posities bekijken kan intellectueel en emotioneel betekenisvol zijn.
+
+<br><br>
+
+Misschien neem je steeds afstand voor meer overzicht terwijl directe deelname nodig is. Een brede interpretatie kan ook een belangrijk persoonlijk detail verhullen.
+
+<br><br>
+
+Met Perspectief als gids herken je dat geen enkel gezichtspunt alles toont. Bewegen tussen afstand en betrokkenheid helpt verschillen waarderen zonder één blik als volledig te beschouwen.
+`,
+
+  2: `
+<strong>Perspectief + Samenhang</strong><br>
+<em>Gids Kin: Samenhang</em><br><br>
+
+Je kunt voldoening vinden in begrijpen hoe verschillende ervaringen binnen een grotere context passen. Bij onenigheid zie je misschien verbanden tussen gezichtspunten die betrokkenen zelf missen.
+
+<br><br>
+
+De wens perspectieven te verzoenen kan werkelijk onverenigbare verklaringen verhullen of een verband verzinnen. Een verschil begrijpen vereist niet dat je het oplost.
+
+<br><br>
+
+Samenhang leidt Perspectief door te vragen welke verbanden onderbouwd zijn en welke onzeker blijven. Ruimer begrip laat meerdere posities bestaan zonder ze tot één uitleg te dwingen.
+`,
+
+  3: `
+<strong>Perspectief + Verbeelding</strong><br>
+<em>Gids Kin: Verbeelding</em><br><br>
+
+Je kunt verbeelding inzetten om verder te kijken dan het direct beschikbare gezichtspunt. Andere omstandigheden voorstellen helpt nieuwsgierig reageren in plaats van meteen oordelen.
+
+<br><br>
+
+Een levendig bedachte verklaring kan zo overtuigend worden dat je niet meer toetst of ze past. Misschien vul je iemands gezichtspunt in vanuit je eigen ervaring.
+
+<br><br>
+
+Verbeelding leidt Perspectief door alternatieven te openen, niet conclusies vast te stellen. Ingebeelde gezichtspunten als mogelijkheden onderzoeken maakt begrip ruimhartiger én nauwkeuriger.
+`,
+
+  4: `
+<strong>Perspectief + Interactie</strong><br>
+<em>Gids Kin: Interactie</em><br><br>
+
+Je kunt nieuwe perspectieven ontdekken door ontmoetingen met mensen met andere gewoonten, vaardigheden of omstandigheden. Samen iets doen maakt een abstract verschil begrijpelijk.
+
+<br><br>
+
+Misschien denk je dat observeren van afstand voldoende inzicht geeft in andermans ervaring. Of je deelname blijft zo door je eerste blik gevormd dat je feedback mist.
+
+<br><br>
+
+Interactie leidt Perspectief door werkelijke reacties je begrip te laten herzien. Deelnemen, luisteren en aanpassen onthullen wat vanuit observatie alleen niet zichtbaar is.
+`,
+
+  5: `
+<strong>Perspectief + Expressie</strong><br>
+<em>Gids Kin: Expressie</em><br><br>
+
+Je kunt waarderen hoe mensen hun gezichtspunt via taal, creativiteit en stijl onthullen. Hun expressie biedt toegang tot een eerder onoverwogen perspectief.
+
+<br><br>
+
+Misschien analyseer je vooral wat een uiting betekent zonder te herkennen dat iemand gewoon wil delen. Je eigen blik niet uitspreken kan eveneens afstand creëren.
+
+<br><br>
+
+Expressie leidt Perspectief door gezichtspunten overdraagbaar te maken. Zeggen hoe iets jou verschijnt en vragen hoe het een ander verschijnt maakt verschil een kans op verbinding.
+`
+
+},
+
+cib: {
+
+  1: `
+<strong>Spoor + Spoor</strong><br>
+<em>Gids Kin: Spoor</em><br><br>
+
+Je kunt verbondenheid ervaren door indrukken die zich opstapelen uit herhaalde ontmoetingen. Vertrouwde gebaren, gesprekken en kleine tradities geven een band blijvende betekenis.
+
+<br><br>
+
+Misschien interpreteer je een huidige ontmoeting uitsluitend via eerdere sporen. Ouder verdriet of geluk beïnvloedt verwachtingen zonder het heden volledig te verklaren.
+
+<br><br>
+
+Met Spoor als gids kijk je hoe gedragen indrukken samenhangen met wat je nu achterlaat. Een gedeelde geschiedenis eren hoeft haar niet de volgende ontmoeting te laten bepalen.
+`,
+
+  2: `
+<strong>Spoor + Essentie</strong><br>
+<em>Gids Kin: Essentie</em><br><br>
+
+Je kunt in herinneringen aan een persoon of relatie zoeken naar eigenschappen die door veranderende omstandigheden herkenbaar blijven. Een kleine herinnering kan iets wezenlijks dragen.
+
+<br><br>
+
+Misschien verwar je één memorabele indruk met de essentie van de persoon. Die kan eigenschappen hebben die nooit zichtbaar werden, en diens leven ontwikkelt zich verder.
+
+<br><br>
+
+Essentie leidt Spoor door blijvende betekenis te onderscheiden van de herinnering waarin die herkenbaar werd. Je kunt waarderen wat overblijft zonder het spoor de hele persoon te laten definiëren.
+`,
+
+  3: `
+<strong>Spoor + Potentieel</strong><br>
+<em>Gids Kin: Potentieel</em><br><br>
+
+Wat eerdere ontmoetingen achterlieten kan je herinneren aan onverkende mogelijkheden. Een verlaten idee of herinnerde moed kan nieuw contact of creativiteit uitnodigen.
+
+<br><br>
+
+Misschien verwacht je dat een oude mogelijkheid nog beschikbaar is omdat haar indruk sterk blijft. Mensen en omstandigheden kunnen een andere richting hebben genomen.
+
+<br><br>
+
+Potentieel leidt Spoor door te vragen wat nu werkelijk uit het overgeblevene kan groeien. In plaats van het verleden te herstellen kun je mogelijkheden verkennen die bij het heden passen.
+`,
+
+  4: `
+<strong>Spoor + Waarde</strong><br>
+<em>Gids Kin: Waarde</em><br><br>
+
+Je kunt betekenis hechten aan wat mensen in je leven achterlaten: een geleerde vaardigheid, voorwerp of verandering in zelfbegrip. Die sporen helpen hun bijdrage waarderen.
+
+<br><br>
+
+Een aandenken bewaren kan soms als verplichting aanvoelen. Misschien bewaar je iets hoewel het voor jou geen betekenis meer heeft.
+
+<br><br>
+
+Waarde leidt Spoor door te onderzoeken wat een indruk vandaag waard is. Een ontmoeting kan betekenis houden zonder ieder spoor te bewaren; waardering kan naast loslaten bestaan.
+`,
+
+  5: `
+<strong>Spoor + Levenspad</strong><br>
+<em>Gids Kin: Levenspad</em><br><br>
+
+Je kunt je eigen ontwikkeling begrijpen via blijvende effecten van ontmoetingen en keuzes. Herkennen van die invloeden geeft continuïteit tussen levensfasen.
+
+<br><br>
+
+Misschien denk je dat een sterke indruk je reis moet blijven sturen. Ervaringen kunnen betekenis houden ook wanneer de richting die ze ooit suggereerden niet meer past.
+
+<br><br>
+
+Levenspad leidt Spoor door wat achterblijft binnen een groter levensverloop te plaatsen. Je kunt gevolgen en geschenken erkennen terwijl je zelf kiest hoe ze de volgende richting informeren.
+`
+
+},
+
+caban: {
+
+  1: `
+<strong>Manifestatie + Manifestatie</strong><br>
+<em>Gids Kin: Manifestatie</em><br><br>
+
+Je kunt genegenheid bijzonder helder ervaren wanneer ze concreet wordt. Een bezoek, gezamenlijke onderneming of praktische hulp kan herkenbaar zorg overbrengen.
+
+<br><br>
+
+Misschien verwacht je van iedere oprechte intentie zichtbaar bewijs, of vergelijk je banden via hun tastbare resultaten. Sommige zorg wordt pas later zichtbaar.
+
+<br><br>
+
+Met Manifestatie als gids merk je de werkelijke ervaringen op die handelingen scheppen. Concrete bijdragen waarderen hoeft niet elk gevoel door een waarneembare prestatie te laten bewijzen.
+`,
+
+  2: `
+<strong>Manifestatie + Bron</strong><br>
+<em>Gids Kin: Bron</em><br><br>
+
+Je kunt willen ontdekken wat een zichtbaar resultaat mogelijk maakte. Een maaltijd, afgerond project of troostend moment kan de stille zorg en middelen daarachter onthullen.
+
+<br><br>
+
+Bij sterke focus op het resultaat kun je vergeten wie het begin ondersteunde. Of je schrijft een manifestatie aan één vertrouwde bron toe terwijl meerdere voorwaarden bijdroegen.
+
+<br><br>
+
+Bron leidt Manifestatie naar de voeding achter wat vorm kreeg. Die fundamenten herkennen helpt dankbaarheid uitdrukken en voorwaarden voor waardevolle bijdragen onderhouden.
+`,
+
+  3: `
+<strong>Manifestatie + Energie</strong><br>
+<em>Gids Kin: Energie</em><br><br>
+
+Je kunt genieten van actief intenties in praktijk brengen. Een tastbare bijdrage voelt betekenisvol wanneer ze de levendigheid van betrokkenen draagt.
+
+<br><br>
+
+De wens iets te laten gebeuren kan je laten doorgaan nadat je draagkracht afnam. Misschien beoordeel je iemands zorg ook via diens zichtbare inspanning.
+
+<br><br>
+
+Energie leidt Manifestatie door te vragen hoeveel kracht werkelijk voor verwezenlijking beschikbaar is. Ieders draagkracht respecteren laat gerealiseerde intenties zorg uitdrukken zonder uitputting of druk.
+`,
+
+  4: `
+<strong>Manifestatie + Stroming</strong><br>
+<em>Gids Kin: Stroming</em><br><br>
+
+Je kunt zien hoe een verbinding geleidelijk zichtbaar wordt. Herhaalde gesprekken, veranderende routines en spontane samenwerking kunnen ongepland iets betekenisvols vormen.
+
+<br><br>
+
+Misschien houd je vast aan de aangenomen vorm, hoewel het proces dat haar voortbracht verandert. Een resultaat garandeert niet dat die vorm blijft passen.
+
+<br><br>
+
+Stroming leidt Manifestatie door te herinneren dat tastbare werkelijkheid ook beweegt. Waarderen wat aanwezig is en het verder laten ontwikkelen geeft gedeelde ervaring meer vrijheid.
+`,
+
+  5: `
+<strong>Manifestatie + Structuur</strong><br>
+<em>Gids Kin: Structuur</em><br><br>
+
+Je kunt genegenheid uitdrukken door een intentie betrouwbaar vorm te geven. Een ontmoeting organiseren, middelen voorbereiden of verantwoordelijkheid verduidelijken maakt zorg praktisch.
+
+<br><br>
+
+De wens een resultaat te bereiken kan de benodigde organisatie verhullen. Iets betekenisvols kan onhoudbaar worden doordat verantwoordelijkheden nooit gedeeld waren.
+
+<br><br>
+
+Structuur leidt Manifestatie door omstandigheden te ondersteunen waarin een verwezenlijkte intentie blijft functioneren. Een doordacht kader laat zorg herhaaldelijk ervaren zonder dat één persoon alles draagt.
+`
+
+},
+
+etznab: {
+
+  1: `
+<strong>Reflectie + Reflectie</strong><br>
+<em>Gids Kin: Reflectie</em><br><br>
+
+Je kunt je verbonden voelen met ervaringen die iets onopgemerkts over jezelf onthullen. Iemands aanwezigheid kan je reacties, verwachtingen, bescherming of genegenheid zichtbaar maken.
+
+<br><br>
+
+Het is verleidelijk iedere ontmoeting als boodschap over je innerlijke leven te zien. Jezelf in alles zoeken kan verhullen wie de ander werkelijk is.
+
+<br><br>
+
+Met Reflectie als gids onderzoek je reacties én erken je de onafhankelijkheid van hun aanleiding. Opmerken wat beiden meebrengen kan eerlijker begrip scheppen.
+`,
+
+  2: `
+<strong>Reflectie + Informatie</strong><br>
+<em>Gids Kin: Informatie</em><br><br>
+
+Je kunt willen begrijpen waarom sommige ontmoetingen je zo raken. Leren wat werkelijk gebeurde of andermans verhaal horen kan je interpretatie van je eigen reactie veranderen.
+
+<br><br>
+
+Misschien trek je uit een vertrouwd gevoel een conclusie voordat de omstandigheden getoetst zijn. Een ongemakkelijk gesprek kan een oude associatie oproepen zonder dezelfde oorzaak te hebben.
+
+<br><br>
+
+Informatie leidt Reflectie door details te bieden waaraan interpretaties getoetst worden. Gebeurtenissen verduidelijken en aannames onderzoeken laat je leren zonder emotionele herkenning als bewijs van intentie te behandelen.
+`,
+
+  3: `
+<strong>Reflectie + Grenzen</strong><br>
+<em>Gids Kin: Grenzen</em><br><br>
+
+Je kunt merken dat ontmoetingen verschillende delen van je innerlijke ervaring wakker maken. Terugkijken onthult soms behoefte aan ruimte, toestemming of een nog onuitgesproken grens.
+
+<br><br>
+
+Zelfonderzoek kan te ver gaan als je schadelijk gedrag ermee verontschuldigt of alle verantwoordelijkheid op je neemt. Je reactie begrijpen neemt andermans verantwoordelijkheid niet weg.
+
+<br><br>
+
+Grenzen leiden Reflectie door jouw ervaring te onderscheiden van wat bij de ander hoort. Weten waar verantwoordelijkheid begint en eindigt maakt zelfinzicht ondersteunend in plaats van beschuldigend.
+`,
+
+  4: `
+<strong>Reflectie + Relatie</strong><br>
+<em>Gids Kin: Relatie</em><br><br>
+
+Je kunt merken dat hechte relaties kanten van jezelf onthullen die elders minder zichtbaar zijn. Gedeelde geschiedenis maakt vertrouwde én onverwachte reacties betekenisvol.
+
+<br><br>
+
+Een relatie kan aan een eerdere band herinneren, waardoor je op gelijkenissen reageert in plaats van de aanwezige persoon. Misschien zoek je bevestiging van een patroon terwijl de band verandert.
+
+<br><br>
+
+Relatie leidt Reflectie door zelfinzicht te gronden in wederzijdse ervaring door de tijd. Verwoorden en luisteren helpen beiden de huidige verbinding op eigen voorwaarden te herkennen.
+`,
+
+  5: `
+<strong>Reflectie + Bewustzijn</strong><br>
+<em>Gids Kin: Bewustzijn</em><br><br>
+
+Je kunt nieuwsgierig zijn naar het moment waarop een ontmoeting persoonlijk betekenisvol wordt. Opmerken hoe gedachten, herinneringen of emoties ontstaan onthult iets van je reactie.
+
+<br><br>
+
+Misschien raak je zo bezig met de betekenis van je reactie dat je het gevoel zelf mist. Reflectie vereist geen onmiddellijke uitleg van elke ervaring.
+
+<br><br>
+
+Bewustzijn leidt Reflectie door aanwezigheid vóór conclusies te bevorderen. Tijd nemen voor de zich ontwikkelende ervaring maakt later begrip zorgvuldiger en minder automatisch.
+`
+
+},
 
 cauac: {
 
-1: `
-Samenhang + Samenhang
+  1: `
+<strong>Samenhang + Samenhang</strong><br>
+<em>Gids Kin: Samenhang</em><br><br>
+
+Je kunt betekenis vinden in hoe verschillende aspecten van gedeeld leven elkaar ondersteunen. Een gesprek, handeling en verandering kunnen samen een patroon onthullen dat diepte geeft.
 
 <br><br>
 
-Afzonderlijke vormen van samenhang kunnen zelf deel uitmaken van een grotere samenhang.
+Misschien hecht je aan een uitleg waarin alles verbonden lijkt. Wat niet past wil je dan alsnog opnemen in plaats van het onzeker te laten.
 
-Onderdelen die binnen afzonderlijke gehelen met elkaar verbonden zijn, kunnen daarnaast verbindingen hebben met onderdelen van andere gehelen.
+<br><br>
 
-Je kunt dit herkennen wanneer binnen verschillende groepen samenhang bestaat en er daarnaast ook verbindingen tussen die groepen aanwezig zijn.
+Met Samenhang als gids onderzoek je welke verbindingen zonder dwang herkenbaar zijn. Een betekenisvol geheel kan onafhankelijke delen, open vragen en veranderend begrip bevatten.
 `,
 
-2: `
-Samenhang + Verbeelding
+  2: `
+<strong>Samenhang + Verbeelding</strong><br>
+<em>Gids Kin: Verbeelding</em><br><br>
+
+Je kunt graag mogelijke verbanden tussen aanvankelijk losse ervaringen ontdekken. Een groter patroon voorstellen helpt een ingewikkelde situatie nieuwsgierig te benaderen.
 
 <br><br>
 
-Een bestaande samenhang hoeft niet alle verbindingen te omvatten die je je kunt voorstellen.
+Je kunt ook een overtuigende uitleg vormen die gebeurtenissen sterker verbindt dan de aanwijzingen toelaten. Een verhaal kan emotioneel betekenisvol zijn zonder werkelijk verbanden te beschrijven.
 
-Tussen onderdelen kunnen verbindingen worden voorgesteld zonder dat die verbindingen daardoor werkelijk binnen het geheel aanwezig zijn.
+<br><br>
 
-Je kunt dit herkennen wanneer je een verband tussen dingen kunt bedenken zonder daarmee al te weten of dat verband daadwerkelijk bestaat.
+Verbeelding leidt Samenhang door onderzoekbare mogelijkheden te genereren in plaats van te verdedigen conclusies. Creativiteit laat complexiteit begrijpen én ruimte voor tegenstrijdige feiten.
 `,
 
-3: `
-Samenhang + Interactie
+  3: `
+<strong>Samenhang + Interactie</strong><br>
+<em>Gids Kin: Interactie</em><br><br>
+
+Je kunt zien hoe een relatie door voortdurende wederzijdse reacties gevormd wordt in plaats van alleen intenties. Zien hoe handelingen elkaar beïnvloeden onthult samenwerking en moeilijkheden.
 
 <br><br>
 
-Samenhang tussen onderdelen vereist niet dat die onderdelen rechtstreeks met elkaar interageren.
+Misschien verklaar je een probleem via een model waarin iemands werkelijke ervaring ontbreekt. Een van buiten waargenomen patroon vervangt geen bijdrage van betrokkenen.
 
-Onderdelen kunnen binnen hetzelfde geheel met elkaar samenhangen zonder dat tussen die onderdelen zelf een directe wisselwerking plaatsvindt.
+<br><br>
 
-Je kunt dit herkennen wanneer twee onderdelen binnen hetzelfde geheel met elkaar verbonden zijn, maar niet rechtstreeks op elkaar reageren.
+Interactie leidt Samenhang door verbanden via echte uitwisseling zichtbaar te maken. Luisteren, antwoorden en veranderingen opmerken helpt patronen begrijpen zonder ze als vaststaand te zien.
 `,
 
-4: `
-Samenhang + Expressie
+  4: `
+<strong>Samenhang + Expressie</strong><br>
+<em>Gids Kin: Expressie</em><br><br>
+
+Je kunt graag communiceren hoe aspecten van een ingewikkelde ervaring bij elkaar horen. Woorden of beelden vinden voor het patroon helpt iemand begrijpen wat je wilt overbrengen.
 
 <br><br>
 
-Niet alle samenhang binnen een geheel hoeft in een expressie naar voren te komen.
+Een samenhangend verhaal willen presenteren kan details uitsluiten die niet netjes passen. Gemengde gevoelens hoeven niet allemaal verklaard te worden voor eerlijke expressie.
 
-Een uiting kan bepaalde verbindingen tussen onderdelen weergeven zonder daarmee alle bestaande samenhang tot uitdrukking te brengen.
+<br><br>
 
-Je kunt dit herkennen wanneer je een samenhangend geheel beschrijft en daarbij sommige onderlinge verbindingen benoemt terwijl andere niet in de beschrijving voorkomen.
+Expressie leidt Samenhang door verbindingen in een toetsbare vorm te brengen. Een patroon delen als huidig begrip in plaats van onbetwijfelbare conclusie laat het door gesprek verder ontwikkelen.
 `,
 
-5: `
-Samenhang + Perspectief
+  5: `
+<strong>Samenhang + Perspectief</strong><br>
+<em>Gids Kin: Perspectief</em><br><br>
+
+Je kunt zien hoe losse delen zich verbinden wanneer je op een andere schaal kijkt. Een veranderde positie onthult een ordening die dichtbij moeilijk zichtbaar was.
 
 <br><br>
 
-Dezelfde samenhang kan vanuit verschillende perspectieven anders worden beschouwd.
+Misschien denk je dat een breed patroon individuele ervaring verklaart, terwijl details niet in het grotere beeld passen. Schalen onthullen verschillende verbanden.
 
-Welke verbindingen binnen een samenhang worden beschouwd, kan verschillen afhankelijk van het gekozen gezichtspunt, terwijl de verbindingen zelf hetzelfde kunnen blijven.
+<br><br>
 
-Je kunt dit herkennen wanneer twee mensen hetzelfde samenhangende geheel vanuit verschillende posities bekijken en daarbij niet noodzakelijk dezelfde onderlinge verbindingen opmerken.
+Perspectief leidt Samenhang door een geheel vanuit meerdere posities te bekijken. Bewegen tussen detail en context houdt een patroon open voor correctie in plaats van afhankelijk van één blik.
 `
 
-  },
+},
 
 ahau: {
 
-1: `
-Essentie + Essentie
+  1: `
+<strong>Essentie + Essentie</strong><br>
+<em>Gids Kin: Essentie</em><br><br>
+
+Je kunt diepe waardering voelen voor wat betekenis houdt in een veranderende verbinding. Stille erkenning van iemands aanwezigheid kan meer betekenen dan diens prestaties of bijdragen.
 
 <br><br>
 
-Niet één enkel kenmerk hoeft volledig te bepalen wat iets wezenlijk tot zichzelf maakt.
+Zoeken naar het wezenlijke kan je doen vasthouden aan een vast beeld van jezelf of anderen. Eén beschrijving hoeft niet alle vormen van iemands ontwikkeling te vertegenwoordigen.
 
-Meerdere kenmerken kunnen gezamenlijk wezenlijk zijn zonder dat één daarvan afzonderlijk de volledige essentie weergeeft.
+<br><br>
 
-Je kunt dit herkennen wanneer meerdere kenmerken wezenlijk bij iets horen, terwijl geen daarvan afzonderlijk weergeeft wat het geheel in essentie is.
+Met Essentie als gids laat je fundamentele betekenis via verschillende ervaringen zichtbaar worden. Diepe waardering vereist niet dat een band onveranderd blijft.
 `,
 
-2: `
-Essentie + Potentieel
+  2: `
+<strong>Essentie + Potentieel</strong><br>
+<em>Gids Kin: Potentieel</em><br><br>
+
+Je kunt voelen dat belangrijke eigenschappen zich op nog onzichtbare manieren kunnen ontvouwen. Zulke mogelijkheden ondersteunen kan aanvoelen als eren wat al belangrijk is in iemand.
 
 <br><br>
 
-Wat iets wezenlijk is valt niet noodzakelijk samen met alles wat het zou kunnen worden of doen.
+Misschien denk je dat één specifieke toekomst iemands ware natuur moet uitdrukken. Mensen kunnen ook interesses verkennen zonder dat die hen definiëren.
 
-Iets kan meerdere mogelijkheden hebben zonder dat iedere mogelijkheid afzonderlijk bepaalt wat het wezenlijk is.
+<br><br>
 
-Je kunt dit herkennen wanneer iets meerdere mogelijkheden heeft, terwijl wat het wezenlijk is niet met al die mogelijkheden samenvalt.
+Potentieel leidt Essentie door ontwikkelingsruimte te openen zonder haar vorm vooraf te bepalen. Het fundamentele herkennen kan samengaan met nieuwsgierigheid naar onverwachte uitingen.
 `,
 
-3: `
-Essentie + Waarde
+  3: `
+<strong>Essentie + Waarde</strong><br>
+<em>Gids Kin: Waarde</em><br><br>
+
+Je kunt bijzonder geraakt worden door erkenning die uiterlijke prestaties overstijgt. Iemands stille aanwezigheid, oprechtheid of eigenheid kan voor jou betekenisvol zijn zonder algemene erkenning.
 
 <br><br>
 
-Wat iets wezenlijk is bepaalt niet vanzelf welke waarde eraan wordt toegekend.
+Misschien verwacht je dat anderen dezelfde waarde hechten aan wat jij wezenlijk vindt. Verschil in waardering kan pijnlijk worden wanneer het als ontkenning van betekenis voelt.
 
-Een wezenlijk kenmerk kan in verschillende contexten verschillende waarde hebben zonder daardoor op te houden wezenlijk te zijn.
+<br><br>
 
-Je kunt dit herkennen wanneer hetzelfde wezenlijke kenmerk in verschillende situaties verschillend wordt gewaardeerd.
+Waarde leidt Essentie door het fundamentele te onderscheiden van waardering binnen omstandigheden. Je kunt diepe prioriteiten eren zonder iedereen dezelfde ervaring te laten hebben.
 `,
 
-4: `
-Essentie + Levenspad
+  4: `
+<strong>Essentie + Levenspad</strong><br>
+<em>Gids Kin: Levenspad</em><br><br>
+
+Je kunt de continuïteit van iemands karakter door levensfasen heen waarderen. Herkennen wat betekenis houdt terwijl omstandigheden veranderen verdiept verbinding.
 
 <br><br>
 
-Wat iets wezenlijk tot zichzelf maakt hoeft niet bij iedere verandering in zijn levenspad mee te veranderen.
+Misschien verwacht je dat iemand een vroegere uitingsvorm van zijn essentie blijft behouden. Een nieuwe richting lijkt dan niet te passen bij wie je dacht dat die persoon was.
 
-Een levensverloop kan verschillende gebeurtenissen en veranderingen omvatten terwijl bepaalde wezenlijke kenmerken behouden blijven.
+<br><br>
 
-Je kunt dit herkennen wanneer iemands omstandigheden en levensverloop sterk veranderen terwijl bepaalde wezenlijke kenmerken van die persoon herkenbaar blijven.
+Levenspad leidt Essentie door te tonen dat blijvende betekenis telkens nieuwe vormen kan aannemen. Verandering toestaan kan erkenning van het wezenlijke zijn in plaats van het loslaten ervan.
 `,
 
-5: `
-Essentie + Spoor
+  5: `
+<strong>Essentie + Spoor</strong><br>
+<em>Gids Kin: Spoor</em><br><br>
+
+Je kunt ontdekken dat een kleine herinnering iets wezenlijks over een vroegere ontmoeting onthult. Wat overblijft laat herkennen waarom een band voorbij zichtbare omstandigheden belangrijk was.
 
 <br><br>
 
-Niet alles wat wezenlijk is hoeft een blijvend spoor achter te laten.
+Misschien zoek je bewijs dat iets betekenisvols bestond en twijfel je bij weinig sporen. Niet iedere wezenlijke eigenschap wordt vastgelegd en een spoor omvat nooit de hele ervaring.
 
-Dat een wezenlijk kenmerk later niet meer in een spoor herkenbaar is, betekent niet dat het daarvoor niet wezenlijk was.
+<br><br>
 
-Je kunt dit herkennen wanneer iets wat eerder wezenlijk aanwezig was later niet meer in een herkenbaar spoor terug te vinden is.
+Spoor leidt Essentie door glimpen te bieden van wat ooit herkenbaar werd. Je kunt indrukken waarderen zonder te eisen dat ze alles omvatten, zodat betekenis blijft wanneer de zichtbare vorm verdwijnt.
 `
 
-  }
+}
 
 };

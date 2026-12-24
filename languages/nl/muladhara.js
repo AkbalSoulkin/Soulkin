@@ -1,307 +1,305 @@
-
-
-
-
 const muladharaPages_nl = {
 
 1: `
-Bron verlangt verborgen naar Essentie.
+<strong>Bron + Essentie</strong><br>
+<em>Occulte Kin: Essentie</em><br><br>
+
+Je kunt je aangetrokken voelen tot momenten waarop iets ontstaat: een idee wordt mogelijk, iemand ontvangt de nodige steun of een nieuwe richting opent zich. Onder de voldoening van iets beginnen of voeden kan een dieper verlangen liggen dat hetgeen je voortbrengt een eigen betekenis krijgt. Misschien wil je iets oprechts herkennen in wat je helpt creëren, in plaats van alleen verantwoordelijk te zijn voor het begin.
 
 <br><br>
 
-Mensen met Bron willen vaak niet alleen iets nieuws laten ontstaan, maar hopen ook dat wat zij voortbrengen werkelijk betekenis krijgt en zichzelf kan worden.
-
-Onder hun drang om ideeën, mogelijkheden of ontwikkelingen op gang te brengen ligt een verlangen om iets wezenlijks achter te laten dat verder reikt dan het eerste begin.
-
-Dit kan zich uiten in een sterke behoefte om iets authentieks en betekenisvols voort te brengen, maar ook in teleurstelling wanneer wat zij beginnen uiteindelijk een andere vorm of betekenis krijgt dan zij oorspronkelijk voor ogen hadden.
+Dit verlangen kan loslaten moeilijk maken wanneer iets zich anders ontwikkelt dan je oorspronkelijk voor ogen had. Misschien vraag je je af of je bijdrage de moeite waard was wanneer de uiteindelijke betekenis voor jou niet herkenbaar is. Ook kun je een uitzonderlijk doel zoeken in een begin dat op een stillere manier betekenisvol is.
 
 <br><br>
 
+Binnen Soulkin is Essentie de occulte Kin van Bron. Ze vertegenwoordigt de diepere betekenis die je door scheppen en voeden kunt zoeken. Je hoeft vooraf niet te bepalen wat iets uiteindelijk betekent. Door het een eigen karakter te laten ontwikkelen, ontdek je misschien dat de waarde van een begin niet afhangt van hoeveel de uitkomst op je oorspronkelijke intentie lijkt.
 `,
 
 2: `
-Informatie verlangt verborgen naar Samenhang.
+<strong>Informatie + Samenhang</strong><br>
+<em>Occulte Kin: Samenhang</em><br><br>
+
+Je kunt genieten van een nieuw feit, andermans verhaal of het vinden van woorden voor een waarneming die je eerder ontging. Toch kan de voldoening van informatie verkrijgen vergezeld gaan van een dieper verlangen om te begrijpen hoe de afzonderlijke dingen die je weet bij elkaar horen. Wat je het meest raakt, kan het moment zijn waarop verspreide details een betekenisvol geheel vormen.
 
 <br><br>
 
-Mensen met Informatie willen vaak niet alleen weten en begrijpen, maar zoeken ook naar hoe afzonderlijke gegevens met elkaar verbonden zijn.
-
-Onder hun behoefte om patronen te herkennen, kennis te verzamelen en inzichten te delen ligt een verlangen om van losse informatie een begrijpelijk geheel te maken.
-
-Dit kan zich uiten in een sterke behoefte om verbanden te ontdekken en betekenis te vinden, maar ook in moeite om iets los te laten zolang nog niet duidelijk is hoe alle onderdelen met elkaar samenhangen.
+Een onbeantwoorde vraag kan lang na een gesprek of onderzoek in gedachten blijven. Misschien blijf je informatie zoeken omdat je nog niet ziet hoe de onderdelen samenhangen, of voel je je aangetrokken tot een verklaring die alles lijkt op te lossen. De opluchting van een gevonden patroon maakt dat patroon op zichzelf niet betrouwbaar.
 
 <br><br>
 
+Binnen Soulkin is Samenhang de occulte Kin van Informatie. Ze symboliseert het onderliggende verlangen verbanden te herkennen tussen dingen die waargenomen, geleerd en overgebracht kunnen worden. Misschien vind je meer zekerheid in begrip dat openblijft voor nieuwe informatie dan in begrip dat vereist dat ieder detail klopt. Soms is weten waar een verband nog onzeker is zelf een betekenisvol deel van het begrijpen.
 `,
 
 3: `
-Verbeelding verlangt verborgen naar Waarheid.
+<strong>Verbeelding + Reflectie</strong><br>
+<em>Occulte Kin: Reflectie</em><br><br>
+
+Je kunt vrijheid vinden in de innerlijke wereld van beelden, verhalen en mogelijkheden die verder reikt dan wat direct zichtbaar is. Onder deze creatieve openheid kan ook een verlangen liggen te ontdekken wat je verbeelding over je eigen ervaring onthult. Een droom, fictieve scène of onverwachte associatie kan betekenis krijgen doordat een eerder onopgemerkt gevoel een vorm krijgt die je kunt ontmoeten.
 
 <br><br>
 
-Mensen met Verbeelding willen vaak niet alleen nieuwe beelden, ideeën en betekenissen vormen, maar verlangen er ook naar dat hun innerlijke wereld aansluiting vindt bij de werkelijkheid.
-
-Onder hun rijke innerlijke belevingswereld ligt een behoefte om te ervaren dat wat zij zich voorstellen, aanvoelen of creëren ergens werkelijk mee overeenkomt.
-
-Dit kan zich uiten in een sterke behoefte om hun ideeën aan de werkelijkheid te toetsen, maar ook in twijfel wanneer hun innerlijke voorstelling en de werkelijkheid niet met elkaar overeenkomen.
+Daardoor kan een ingebeelde mogelijkheid intens persoonlijk aanvoelen. Misschien zoek je er bevestiging voor buiten jezelf of raak je teleurgesteld wanneer omstandigheden niet lijken op wat je innerlijk voor ogen had. Een beeld kan iets belangrijks weerspiegelen over je hoop, angsten of herinneringen zonder een ander nauwkeurig te beschrijven of de toekomst te voorspellen.
 
 <br><br>
 
+Binnen Soulkin is Reflectie de occulte Kin van Verbeelding. Ze vertegenwoordigt de mogelijkheid aspecten van jezelf te ontmoeten via de innerlijke vormen die je creëert. In plaats van te eisen dat de wereld jouw verbeelding bevestigt, kun je vragen wat een beeld je helpt opmerken in je eigen ervaring. Dat onderscheid houdt verbeelding expressief en onderzoekend zonder de verbinding met de geleefde werkelijkheid te verliezen.
 `,
 
 4: `
-Potentieel verlangt verborgen naar Manifestatie.
+<strong>Potentieel + Manifestatie</strong><br>
+<em>Occulte Kin: Manifestatie</em><br><br>
+
+Je kunt je van nature aangetrokken voelen tot dingen die zich nog ontwikkelen. Een vermogen dat nog niet naar voren is gekomen, een onaf idee of een nieuw initiatief kan nieuwsgierigheid wekken. Onder deze aantrekkingskracht van mogelijkheden kan een persoonlijker verlangen liggen om te ervaren dat wat je hebt herkend werkelijkheid wordt, dat een vermogen een vorm krijgt die je kunt ontmoeten en delen.
 
 <br><br>
 
-Mensen met Potentieel willen vaak niet alleen mogelijkheden zien, maar verlangen er ook naar deze uiteindelijk terug te zien in de werkelijkheid.
-
-Onder hun gevoel voor wat zou kunnen ontstaan ligt een behoefte om te ervaren dat mogelijkheden daadwerkelijk een zichtbare vorm kunnen krijgen.
-
-Dit kan zich uiten in een sterke behoefte om groei en ontwikkeling werkelijkheid te zien worden, maar ook in teleurstelling wanneer mogelijkheden aanwezig blijven zonder ooit tot uiting te komen.
+Wanneer mogelijkheden onverwezenlijkt blijven, kun je een bijzondere teleurstelling voelen, zelfs als niets concreets verloren is gegaan. Misschien investeer je nog lang in een belofte nadat de omstandigheden veranderd zijn, of voelt een ervaring onvolledig tot ze een zichtbaar resultaat geeft. Niet iedere mogelijkheid is een verantwoordelijkheid en niet iedere betekenisvolle ontwikkeling hoeft voltooid te worden.
 
 <br><br>
 
+Binnen Soulkin is Manifestatie de occulte Kin van Potentieel. Ze symboliseert het verlangen om wat als mogelijkheid bestaat aanwezig te laten worden in de gedeelde werkelijkheid. Een kleine haalbare stap kan helpen ontdekken welke mogelijkheden klaar zijn om zich te ontwikkelen. Je kunt ook erkennen wat je geleerd hebt zonder iedere mogelijkheid die je tegenkomt tastbaar te hoeven maken.
 `,
 
 5: `
-Energie verlangt verborgen naar Spoor.
+<strong>Energie + Spoor</strong><br>
+<em>Occulte Kin: Spoor</em><br><br>
+
+Je kunt levendigheid ervaren wanneer je handelt, reageert of iets in beweging brengt. Onder die vitaliteit kan een verlangen liggen dat je inspanningen ook voorbij het moment waarop je ze levert betekenis hebben. Je kunt bijzondere voldoening vinden in het herkennen dat een ontmoeting of bijdrage een indruk achterliet die blijft bestaan nadat je directe energie besteed is.
 
 <br><br>
 
-Mensen met Energie willen vaak niet alleen beweging en verandering teweegbrengen, maar verlangen er ook naar dat hun inzet iets achterlaat.
-
-Onder hun natuurlijke daadkracht en behoefte aan beweging ligt een verlangen om te ervaren dat wat zij in beweging brengen een blijvende indruk heeft.
-
-Dit kan zich uiten in een sterke behoefte om een merkbare invloed te hebben, maar ook in frustratie wanneer veel energie wordt ingezet zonder dat daarvan later iets merkbaar overblijft.
+Wanneer na een periode van intensieve inspanning niets veranderd lijkt, kun je ongewoon gefrustreerd raken. Misschien gebruik je meer kracht om een blijvend effect na te streven of onderschat je stillere bijdragen omdat hun gevolgen niet onmiddellijk zichtbaar zijn. Rust kan dan aanvoelen als een onderbreking van betekenis in plaats van een noodzakelijk onderdeel van duurzame activiteit.
 
 <br><br>
 
+Binnen Soulkin is Spoor de occulte Kin van Energie. Het vertegenwoordigt wat kan overblijven nadat de beweging voorbij is. Je kunt niet altijd weten hoe je handelingen herinnerd zullen worden of welke gevolgen ze in andermans leven hebben. Door het verschil tussen betekenisvol deelnemen en de behoefte een blijvend teken achter te laten op te merken, kun je vitaal handelen zonder je waarde afhankelijk te maken van de duur van je invloed.
 `,
 
 6: `
-Grenzen verlangt verborgen naar Perspectief.
+<strong>Grenzen + Perspectief</strong><br>
+<em>Occulte Kin: Perspectief</em><br><br>
+
+Je kunt bijzonder gevoelig zijn voor het onderscheid tussen wat binnen een situatie hoort en wat erbuiten ligt. Achter de behoefte aan duidelijke grenzen kan ook nieuwsgierigheid liggen naar de grotere wereld daarbuiten. Zodra je begrijpt waar de ene ruimte eindigt en de andere begint, wil je misschien zien hoe de scheiding vanuit een andere positie oogt.
 
 <br><br>
 
-Mensen met Grenzen willen vaak niet alleen herkennen waar iets eindigt, maar verlangen er ook naar te begrijpen wat er aan de andere kant van die begrenzing mogelijk is.
-
-Onder hun behoefte aan duidelijke afbakening ligt een verlangen om situaties vanuit een ruimer gezichtspunt te kunnen bekijken.
-
-Dit kan zich uiten in een sterke behoefte om verder te kijken dan wat op dat moment begrensd lijkt, maar ook in onzekerheid wanneer een ander perspectief vertrouwde grenzen ter discussie stelt.
+Een vertrouwde grens kan veiligheid geven, terwijl eroverheen kijken even belangrijk kan voelen. Misschien wissel je tussen het beschermen van je ruimte en het willen begrijpen van omstandigheden die je gevestigde begrip uitdagen. Een breder gezichtspunt kan inzicht brengen, maar maakt een persoonlijke grens niet automatisch overbodig.
 
 <br><br>
 
+Binnen Soulkin is Perspectief de occulte Kin van Grenzen. Het vertegenwoordigt het diepere verlangen de context te begrijpen waarin onderscheid betekenis heeft. Je kunt een grens vanuit een ander gezichtspunt onderzoeken zonder je recht op behoud ervan op te geven. Erkennen dat een grens op meerdere manieren begrepen kan worden helpt duidelijkheid over je behoeften te combineren met openheid naar afwijkende ervaringen.
 `,
 
 7: `
-Interactie verlangt verborgen naar Bewustzijn.
+<strong>Interactie + Bewustzijn</strong><br>
+<em>Occulte Kin: Bewustzijn</em><br><br>
+
+Je kunt de wereld leren kennen via direct contact, praktische activiteit en de reacties die op je deelname ontstaan. Onder het plezier in uitwisseling kan een stiller verlangen liggen om bewust te worden van wat ontmoetingen werkelijk in jou teweegbrengen. Een interactie kan bijzonder betekenisvol voelen wanneer ze een gevoel, neiging of manier van reageren onthult die je eerder niet opmerkte.
 
 <br><br>
 
-Mensen met Interactie willen vaak niet alleen uitwisseling ervaren, maar verlangen er ook naar bewust te worden van wat er binnen die wisselwerking gebeurt.
-
-Onder hun behoefte aan contact, uitwisseling en wederzijdse beïnvloeding ligt een verlangen om te ervaren wat ontmoetingen in henzelf en anderen teweegbrengen.
-
-Dit kan zich uiten in een sterke behoefte aan betekenisvolle interactie, maar ook in onrust wanneer er veel uitwisseling plaatsvindt zonder dat duidelijk wordt wat deze werkelijk teweegbrengt.
+Wanneer je actief blijft zonder tijd om de betekenis van een ervaring te herkennen, kan er iets ontbreken ondanks de hoeveelheid contact. Misschien zoek je een nieuwe ontmoeting in de hoop op duidelijkheid of verwacht je dat de reactie van een ander je eigen innerlijke toestand verklaart. Voortdurende interactie onthult niet noodzakelijk alles wat zich in je afspeelt.
 
 <br><br>
 
+Binnen Soulkin is Bewustzijn de occulte Kin van Interactie. Het symboliseert het diepere bewustzijn dat via wederzijdse beïnvloeding kan ontstaan. Jezelf tijd geven om veranderingen in aandacht, emoties en begrip op te merken kan een ontmoeting voorbij haar directe resultaat betekenis geven. Je kunt zowel de handeling waarderen als het bewustzijn dat uit deelname voortkomt.
 `,
 
 8: `
-Waarde verlangt verborgen naar Structuur.
+<strong>Waarde + Structuur</strong><br>
+<em>Occulte Kin: Structuur</em><br><br>
+
+Je kunt sterke waardering hebben voor eigenschappen die gemakkelijk over het hoofd gezien worden: een mooi detail, een zorgzaam gebaar of iets wat met toewijding gemaakt is. Onder die waardering kan een verlangen liggen om wat je waardeert een betrouwbare plek in je leven te geven. Misschien wil je dat betekenisvolle dingen niet alleen door intenties ondersteund worden, maar ook door hoe je omgeving, verbintenissen en tijd organiseert.
 
 <br><br>
 
-Mensen met Waarde willen vaak niet alleen herkennen wat betekenisvol is, maar verlangen er ook naar dat wat zij waarderen een duidelijke en duurzame plaats krijgt.
-
-Onder hun gevoel voor betekenis, kwaliteit en belang ligt een behoefte aan een vorm waarin waarde behouden en gedragen kan worden.
-
-Dit kan zich uiten in een sterke behoefte om betekenisvolle dingen een stevige plaats in hun leven te geven, maar ook in moeite wanneer bestaande structuren niet langer ondersteunen wat voor hen werkelijk van waarde is.
+Het kan bijzonder moeilijk zijn wanneer een routine of verantwoordelijkheid weinig ruimte laat voor wat werkelijk belangrijk is. Tegelijkertijd kun je een regeling behouden omdat ze ooit een belangrijke waarde uitdrukte, zelfs nadat ze dat niet meer doet. De vorm waarmee je iets eert kan belangrijker worden dan de betekenis die ze moest dienen.
 
 <br><br>
 
+Binnen Soulkin is Structuur de occulte Kin van Waarde. Ze vertegenwoordigt het onderliggende verlangen betekenis een duurzame omgeving te geven. Onderzoeken hoe je werkelijke keuzes je prioriteiten ondersteunen helpt onderscheid maken tussen wat je waardeert en de regelingen die je eromheen creëerde. Een structuur kan veranderen terwijl de waarde die ze dient betekenisvol blijft.
 `,
 
 9: `
-Stroming verlangt verborgen naar Levenspad.
+<strong>Stroming + Levenspad</strong><br>
+<em>Occulte Kin: Levenspad</em><br><br>
+
+Je kunt gevoelig zijn voor de beweging van ervaringen: hoe gevoelens zich ontwikkelen, omstandigheden veranderen en het ene moment zich opent naar het andere. Onder je vermogen met deze beweging mee te gaan kan een verlangen liggen te herkennen hoe ze bijdraagt aan je grotere levensverloop. Misschien voel je bijzondere voldoening wanneer een tijdelijke ervaring betekenis blijkt te hebben binnen je voortdurende reis.
 
 <br><br>
 
-Mensen met Stroming willen vaak niet alleen meegaan met wat zich ontwikkelt, maar verlangen er ook naar dat al die beweging ergens toe leidt.
-
-Onder hun natuurlijke vermogen om gevoelens, ideeën en ontwikkelingen te laten doorstromen ligt een behoefte om te ervaren dat wat voorbijgaat onderdeel is van een groter traject.
-
-Dit kan zich uiten in een sterke behoefte om betekenis te ervaren in de weg die zij afleggen, maar ook in onzekerheid wanneer het leven blijft veranderen zonder dat zichtbaar wordt waar die beweging hen brengt.
+Veranderingsperioden kunnen onrustig worden wanneer je niet herkent waar ze je heen brengen. Misschien zoek je voor iedere ontwikkeling een bestemming of blijf je je aanpassen in de hoop dat uiteindelijk een duidelijke richting zichtbaar wordt. Beweging vereist niet noodzakelijk een vooraf bepaald doel, maar in beweging blijven is geen vervanging voor een keuze maken.
 
 <br><br>
 
+Binnen Soulkin is Levenspad de occulte Kin van Stroming. Het vertegenwoordigt het diepere verlangen veranderende ervaringen deel te laten worden van een betekenisvolle persoonlijke reis. Je kunt het leven zich laten ontvouwen terwijl je opmerkt hoe je deelname richting geeft. Betekenis kan ontstaan door de keuzes onderweg, zonder vooraf te hoeven weten waar de gehele beweging heen leidt.
 `,
 
 10: `
-Relatie verlangt verborgen naar Expressie.
+<strong>Relatie + Expressie</strong><br>
+<em>Occulte Kin: Expressie</em><br><br>
+
+Je kunt betekenis ervaren in duurzame verbinding, wederzijds vertrouwen en het gevoel een plaats te hebben in iemands leven. Onder deze waardering voor banden kan een intiemer verlangen liggen dat de verbinding herkenbaar wordt via woorden, gebaren, gedeelde ervaringen of andere uitingsvormen. Misschien wil je dat wat tussen mensen gevoeld wordt ook openlijk ontmoet kan worden.
 
 <br><br>
 
-Mensen met Relatie willen vaak niet alleen verbondenheid ervaren, maar verlangen er ook naar dat die verbondenheid tot uitdrukking komt.
-
-Onder hun behoefte aan vertrouwen, betrokkenheid en nabijheid ligt een verlangen om te ervaren dat wat tussen mensen bestaat ook zichtbaar, voelbaar of deelbaar wordt.
-
-Dit kan zich uiten in een sterke behoefte om verbondenheid te uiten en terug te zien, maar ook in onzekerheid wanneer een relatie aanwezig is zonder dat duidelijk tot uitdrukking komt wat zij voor de ander betekent.
+Wanneer genegenheid zelden geuit wordt, kun je twijfelen of de relatie voor de ander evenveel betekent als voor jou. Misschien zoek je signalen in stilte of verwacht je dezelfde manier van communiceren die jou natuurlijk afgaat. Verschillende expressievormen wijzen niet noodzakelijk op verschillende hoeveelheden zorg, hoewel je eigen behoefte aan communicatie erkenning verdient.
 
 <br><br>
 
+Binnen Soulkin is Expressie de occulte Kin van Relatie. Ze symboliseert het verlangen dat een band een vorm krijgt waarin zijn betekenis gedeeld kan worden. Door te herkennen hoe je genegenheid wilt geven en ontvangen, kun je je behoeften directer uiten. Eerlijke uitwisseling laat een relatie zichtbaarder worden zonder voortdurende bevestiging van haar bestaan te eisen.
 `,
 
 11: `
-Expressie verlangt verborgen naar Relatie.
+<strong>Expressie + Relatie</strong><br>
+<em>Occulte Kin: Relatie</em><br><br>
+
+Je kunt een sterke behoefte voelen om wat in je leeft vorm te geven, via taal, humor, muziek, beelden of dagelijkse handelingen. Onder de voldoening van zelfexpressie kan een verlangen liggen dat die uiting een ander bereikt en echte verbinding schept. Misschien gaat het niet alleen om hoe je werk ontvangen wordt, maar om het gevoel dat iemand via die uiting iets betekenisvols van jou heeft ontmoet.
 
 <br><br>
 
-Mensen met Expressie willen vaak niet alleen zichtbaar maken wat in hen leeft, maar verlangen er ook naar dat hun uiting werkelijk verbinding tot stand brengt.
-
-Onder hun behoefte om ideeën, gevoelens en ervaringen naar buiten te brengen ligt een verlangen om daarmee iemand of iets te bereiken.
-
-Dit kan zich uiten in een sterke behoefte om zichzelf te delen en daarin verbondenheid te ervaren, maar ook in teleurstelling wanneer wat zij uitdrukken geen aansluiting vindt of onbeantwoord blijft.
+Wanneer wat je deelt onbeantwoord blijft of anders begrepen wordt dan bedoeld, kun je je geïsoleerder voelen dan de situatie aanvankelijk suggereert. Misschien verander je je presentatie om nabijheid te verkrijgen of trek je je expressie terug vanwege teleurstelling. Een onvolledige ontmoeting vermindert niet noodzakelijk de betekenis van wat je hebt uitgedrukt.
 
 <br><br>
 
+Binnen Soulkin is Relatie de occulte Kin van Expressie. Ze vertegenwoordigt het diepere verlangen dat wat uiterlijk zichtbaar wordt deelneemt aan een blijvende menselijke verbinding. Je kunt iets van jezelf delen zonder dat het intimiteit hoeft te garanderen. Een ander vrij laten reageren helpt authentieke expressie te onderscheiden van de druk er een band mee te verzekeren.
 `,
 
 12: `
-Levenspad verlangt verborgen naar Stroming.
+<strong>Levenspad + Stroming</strong><br>
+<em>Occulte Kin: Stroming</em><br><br>
+
+Je kunt aandacht hebben voor je levensverloop en hoe keuzes, verbintenissen en ontmoetingen de persoon vormen die je wordt. Onder dat verlangen naar betekenisvolle richting kan ook een verlangen liggen dat je reis levendig, ontvankelijk en open voor verandering blijft. Misschien wil je niet alleen ergens aankomen, maar ook natuurlijk mee kunnen bewegen met de ervaringen onderweg.
 
 <br><br>
 
-Mensen met Levenspad willen vaak niet alleen een weg volgen en zich onderweg ontwikkelen, maar verlangen er ook naar dat die weg ruimte blijft bieden voor beweging en verandering.
-
-Onder hun behoefte om ervaringen tot een doorgaand traject te verbinden ligt een verlangen om mee te kunnen bewegen met wat het leven onderweg met zich meebrengt.
-
-Dit kan zich uiten in een sterke behoefte om hun weg vrij te laten ontwikkelen, maar ook in onrust wanneer omstandigheden de voortgang blokkeren of het leven anders begint te stromen dan zij hadden verwacht.
+Wanneer een plan moeilijk uitvoerbaar wordt, kun je twijfelen tussen het beschermen van je gekozen richting en het reageren op wat het leven nu mogelijk maakt. Een verbintenis kan spanning geven wanneer je iedere aanpassing verwart met falen. Toch kan meegaan met omstandigheden zonder bewuste keuzes je ook losmaken van je eigen richting.
 
 <br><br>
 
+Binnen Soulkin is Stroming de occulte Kin van Levenspad. Ze vertegenwoordigt het diepere verlangen naar beweging binnen het verloop dat je leven neemt. Je kunt verbonden blijven met betekenisvolle verbintenissen en tegelijk hun uitvoering laten veranderen. Een reis kan betekenis houden wanneer haar tempo, vorm of tussenbestemmingen afwijken van wat je oorspronkelijk voor je zag.
 `,
 
 13: `
-Structuur verlangt verborgen naar Waarde.
+<strong>Structuur + Waarde</strong><br>
+<em>Occulte Kin: Waarde</em><br><br>
+
+Je kunt van nature opmerken wat een systeem laat functioneren: betrouwbare regelingen, duidelijke verantwoordelijkheden en het organiseren van verschillende bijdragen. Onder de voldoening van orde scheppen kan het verlangen liggen te weten dat wat je onderhoudt werkelijk betekenisvol is. Een structuur kan bijzonder bevredigend voelen wanneer stabiliteit iets waardevols laat voortbestaan.
 
 <br><br>
 
-Mensen met Structuur willen vaak niet alleen orde en samenhang aanbrengen, maar verlangen er ook naar dat wat zij opbouwen werkelijk van betekenis is.
-
-Onder hun behoefte aan organisatie, stabiliteit en een stevig fundament ligt een verlangen om iets te dragen dat voor henzelf of anderen waarde heeft.
-
-Dit kan zich uiten in een sterke behoefte om tijd en aandacht te besteden aan wat werkelijk betekenisvol is, maar ook in twijfel wanneer een structuur goed functioneert zonder dat nog duidelijk is waarvoor zij eigenlijk dient.
+Je kunt onrust ervaren wanneer een regeling goed werkt maar niet meer lijkt te ondersteunen wat voor jou belangrijk is. Misschien houd je haar in stand omdat afbreken verspilling lijkt of zoek je meer efficiëntie terwijl de diepere vraag haar doel betreft. Iets kan goed georganiseerd zijn zonder het in zijn huidige vorm waard te zijn.
 
 <br><br>
 
+Binnen Soulkin is Waarde de occulte Kin van Structuur. Ze symboliseert de onderliggende betekenis die je door ordening en stabiliteit kunt zoeken. Door te onderzoeken wie een structuur dient en wat ze mogelijk maakt, onderscheid je een effectieve van een betekenisvolle regeling. Zo kun je je vermogen kaders te bouwen en onderhouden inzetten voor wat je werkelijk de moeite waard vindt.
 `,
 
 14: `
-Bewustzijn verlangt verborgen naar Interactie.
+<strong>Bewustzijn + Interactie</strong><br>
+<em>Occulte Kin: Interactie</em><br><br>
+
+Je kunt gevoelig zijn voor je bewustzijn en de manieren waarop aandacht, denken en voelen ervaringen vormen. Onder dat opmerkingsvermogen kan het verlangen liggen dat er door jouw aanwezigheid iets gebeurt: dat de wereld op je reageert en je begrip geraakt wordt door wat buiten jezelf bestaat. Bewustzijn kan bijzonder betekenisvol worden wanneer het deel uitmaakt van een levende uitwisseling.
 
 <br><br>
 
-Mensen met Bewustzijn willen vaak niet alleen waarnemen wat in henzelf en hun omgeving aanwezig is, maar verlangen er ook naar daarmee in wisselwerking te staan.
-
-Onder hun behoefte aan gewaarzijn en ervaring ligt een verlangen om door contact met mensen, ideeën en omstandigheden zelf beïnvloed te worden en invloed uit te oefenen.
-
-Dit kan zich uiten in een sterke behoefte aan ervaringen die hun bewustzijn in aanraking brengen met iets buiten henzelf, maar ook in een gevoel van afzondering wanneer zij veel waarnemen zonder werkelijk deel te nemen aan wat zij ervaren.
+Als je veel observeert of reflecteert, kun je soms afstand voelen van wat je begrijpt. Misschien wacht je op meer helderheid voordat je deelneemt, ook wanneer deelname iets kan onthullen wat uitsluitend waarnemen niet kan. Omgekeerd kan een ontmoeting zo meeslepend zijn dat je tijdelijk niet merkt wat je daarin ervaart.
 
 <br><br>
 
+Binnen Soulkin is Interactie de occulte Kin van Bewustzijn. Ze vertegenwoordigt het diepere verlangen dat bewustzijn de ervaring ontmoet via wederzijdse handeling en reactie. Je hoeft een ontmoeting niet volledig te begrijpen voordat je eraan deelneemt. Bewegen tussen bewustzijn en deelname laat begrip door werkelijk contact groeien terwijl je aandacht houdt voor ieders ervaring.
 `,
 
 15: `
-Perspectief verlangt verborgen naar Grenzen.
+<strong>Perspectief + Grenzen</strong><br>
+<em>Occulte Kin: Grenzen</em><br><br>
+
+Je kunt genieten van wisselen tussen gezichtspunten en zien hoe een andere positie de betekenis van wat je waarneemt verandert. Onder deze openheid voor een ruimere blik kan een verlangen liggen naar duidelijkheid over waar een bepaald perspectief begint, eindigt en relevant wordt. Misschien zoek je een kader dat onderscheid maakt tussen wat nu belangrijk is en alles wat mogelijk overwogen kan worden.
 
 <br><br>
 
-Mensen met Perspectief willen vaak niet alleen vanuit verschillende gezichtspunten kijken, maar verlangen er ook naar te weten waarbinnen hun blik betekenis krijgt.
-
-Onder hun behoefte om verder te kijken en het grotere geheel te zien ligt een verlangen naar grenzen die duidelijk maken welk deel van dat geheel op dat moment relevant is.
-
-Dit kan zich uiten in een sterke behoefte om hun blik ergens op te kunnen richten, maar ook in onrust wanneer er zoveel mogelijke perspectieven zijn dat nergens meer een duidelijke begrenzing ontstaat.
+Wanneer vele gezichtspunten even goed mogelijk lijken, kan het lastig zijn te bepalen waarop je je aandacht richt. Misschien blijf je de context verbreden zonder de specifieke vraag te herkennen die een antwoord nodig heeft. Op andere momenten verlang je naar een vaste conclusie omdat het aantal mogelijke interpretaties overweldigend geworden is.
 
 <br><br>
 
+Binnen Soulkin is Grenzen de occulte Kin van Perspectief. Het symboliseert het diepere verlangen naar een positie vanwaaruit de grotere wereld betekenisvol onderscheiden kan worden. Een geschikte reikwijdte kiezen vereist niet dat je andere gezichtspunten ontkent. Door de grenzen van een blik te herkennen, kun je haar inzichten benutten zonder te verwachten dat ze ieder ervaringsaspect verklaart.
 `,
 
 16: `
-Spoor verlangt verborgen naar Energie.
+<strong>Spoor + Energie</strong><br>
+<em>Occulte Kin: Energie</em><br><br>
+
+Je kunt betekenis vinden in indrukken die na een ervaring overblijven: een herinnerde ontmoeting, een verworven vaardigheid of het gevolg van een handeling. Onder die aandacht voor wat blijft kan het verlangen liggen dat het opnieuw actief wordt. Misschien hoop je dat het bewaarde beweging in het heden kan inspireren in plaats van alleen verslag te zijn van wat ooit gebeurde.
 
 <br><br>
 
-Mensen met Spoor willen vaak niet alleen bewaren wat ervaringen hebben achtergelaten, maar verlangen er ook naar dat wat uit het verleden voortkomt opnieuw beweging kan veroorzaken.
-
-Onder hun aandacht voor herinneringen, ervaringen en blijvende indrukken ligt een verlangen dat deze niet alleen bewaard blijven, maar ook invloed hebben op wat verder ontstaat.
-
-Dit kan zich uiten in een sterke behoefte om voort te bouwen op eerdere ervaringen, maar ook in frustratie wanneer wat zij hebben geleerd of achtergelaten geen nieuwe beweging meer teweegbrengt.
+Een vroegere ervaring kan frustreren wanneer je geen manier vindt haar betekenis mee te nemen. Misschien houd je een aandenken vast terwijl je verlangt naar de oorspronkelijke vitaliteit of probeer je een moment na te maken waarvan de voorwaarden niet meer bestaan. Dat een herinnering betekenis houdt vereist niet dat haar oorspronkelijke intensiteit terugkeert.
 
 <br><br>
 
+Binnen Soulkin is Energie de occulte Kin van Spoor. Ze symboliseert het verlangen dat wat overblijft een bron van hernieuwde activiteit wordt. Je kunt vragen waartoe een indruk je vandaag uitnodigt, in plaats van het verleden op precies dezelfde manier tot leven te brengen. Een spoor kan bijdragen aan nieuwe ervaringen zonder de betekenis van zijn oorsprong te verliezen.
 `,
 
 17: `
-Manifestatie verlangt verborgen naar Potentieel.
+<strong>Manifestatie + Potentieel</strong><br>
+<em>Occulte Kin: Potentieel</em><br><br>
+
+Je kunt je aangetrokken voelen tot wat een herkenbare plaats kreeg in de werkelijkheid, vooral wanneer een intentie iets wordt wat werkelijk ervaren kan worden. Onder de voldoening van verwezenlijking kan een verlangen liggen te ontdekken wat nog mogelijk is binnen wat al bestaat. Een uitkomst voelt misschien het betekenisvolst wanneer ze een vertrekpunt voor verdere ontwikkeling wordt in plaats van alleen een voltooiing.
 
 <br><br>
 
-Mensen met Manifestatie willen vaak niet alleen zien wat werkelijkheid is geworden, maar verlangen er ook naar te ervaren welke mogelijkheden daarin nog verborgen liggen.
-
-Onder hun aandacht voor wat zichtbaar en concreet aanwezig is ligt een verlangen naar wat daaruit nog verder zou kunnen ontstaan.
-
-Dit kan zich uiten in een sterke behoefte om nieuwe mogelijkheden te blijven zien in wat al bestaat, maar ook in ontevredenheid wanneer de werkelijkheid minder mogelijkheden lijkt te bevatten dan zij hadden gehoopt.
+Nadat je iets vorm hebt gegeven, kijk je misschien al snel wat het vervolgens kan worden. Het resultaat kan beperkt voelen vergeleken met de vele eerdere mogelijkheden; je kunt de huidige waarde missen omdat je al verbeteringen bedenkt. Niet iedere gerealiseerde vorm heeft voortdurende uitbreiding nodig om betekenisvol te zijn.
 
 <br><br>
 
+Binnen Soulkin is Potentieel de occulte Kin van Manifestatie. Het symboliseert het diepere verlangen ontwikkelingsvermogen binnen gedeelde werkelijkheid te ontmoeten. Je kunt iets waarderen om wat het geworden is en nieuwsgierig blijven naar wat het mogelijk maakt. Een resultaat zijn eigen periode van bestaan gunnen helpt nieuwe mogelijkheden herkennen zonder verdere groei als voorwaarde voor voldoening te stellen.
 `,
 
 18: `
-Waarheid verlangt verborgen naar Verbeelding.
+<strong>Reflectie + Verbeelding</strong><br>
+<em>Occulte Kin: Verbeelding</em><br><br>
+
+Je kunt aandacht hebben voor wat een ontmoeting over jezelf laat herkennen, vooral hoe reacties aannames, herinneringen of verwachtingen onthullen. Onder die zoektocht naar begrip kan een verlangen liggen andere manieren van ervaren en reageren te verbeelden. Je kunt bijzondere betekenis vinden wanneer een inzicht een mogelijkheid opent die eerder niet zichtbaar was binnen je interpretatie.
 
 <br><br>
 
-Mensen met Waarheid willen vaak niet alleen zien wat met de werkelijkheid overeenkomt, maar verlangen er ook naar zich voor te stellen wat vanuit die werkelijkheid mogelijk kan worden.
-
-Onder hun behoefte aan echtheid en overeenstemming ligt een verlangen om verder te kunnen kijken dan wat op dit moment werkelijk aanwezig is.
-
-Dit kan zich uiten in een sterke behoefte om vanuit de werkelijkheid nieuwe beelden en mogelijkheden te vormen, maar ook in moeite wanneer verbeelding hen vraagt ruimte te geven aan iets waarvoor nog geen bevestiging in de werkelijkheid bestaat.
+Reflectie kan beperkend worden wanneer je telkens naar dezelfde verklaring van jezelf terugkeert. Misschien zie je een vertrouwde reactie als bewijs van een onveranderlijke identiteit of verbeeld je een geheel andere versie van jezelf om te ontsnappen aan wat je hebt herkend. Geen van beide hoeft alles wie je bent te vertegenwoordigen.
 
 <br><br>
 
+Binnen Soulkin is Verbeelding de occulte Kin van Reflectie. Ze vertegenwoordigt het diepere verlangen dat zelfinzicht nieuwe mogelijkheden opent in plaats van alleen bestaande patronen bevestigt. Je kunt andere interpretaties en reacties onderzoeken terwijl je aandacht houdt voor wat werkelijk gebeurde. Een ingebeelde mogelijkheid kan je helpen een flexibeler zelfbegrip te ontwikkelen zonder haar oorspronkelijke werkelijkheid te ontkennen.
 `,
 
 19: `
-Samenhang verlangt verborgen naar Informatie.
+<strong>Samenhang + Informatie</strong><br>
+<em>Occulte Kin: Informatie</em><br><br>
+
+Je kunt van nature verbanden herkennen die een complexe situatie begrijpelijk maken. Onder de voldoening van ontdekken hoe onderdelen bij elkaar horen kan een verlangen liggen naar specifieke waarnemingen, feiten of communicatie die de aard van de relaties onthullen. Misschien wil je meer dan het gevoel dat iets klopt: je wilt begrijpen waarop het verband werkelijk berust.
 
 <br><br>
 
-Mensen met Samenhang willen vaak niet alleen ervaren dat verschillende onderdelen met elkaar verbonden zijn, maar verlangen er ook naar dat zichtbaar wordt hoe die verbinding in elkaar zit.
-
-Onder hun behoefte aan coherentie en onderlinge verbondenheid ligt een verlangen naar informatie die de relaties binnen het geheel herkenbaar maakt.
-
-Dit kan zich uiten in een sterke behoefte om te weten wat binnen een groter geheel gebeurt, maar ook in onzekerheid wanneer zij samenhang ervaren zonder voldoende informatie om te zien waarop deze berust.
+Wanneer een algemeen patroon overtuigend lijkt maar details onduidelijk blijven, kun je spanning voelen tussen begrip en beschikbare informatie. Misschien zoek je alleen aanwijzingen die het patroon ondersteunen of word je onrustig bij een waarneming die er niet in past. Informatie die een interpretatie tegenspreekt kan even bruikbaar zijn als informatie die ze bevestigt.
 
 <br><br>
 
+Binnen Soulkin is Informatie de occulte Kin van Samenhang. Ze symboliseert het onderliggende verlangen betekenisvolle relaties herkenbaar te maken door wat waargenomen, overgebracht en onderzocht kan worden. Je kunt nieuwe details je begrip laten hervormen zonder onzekerheid als betekenisverlies te zien. Een samenhangend beeld wordt betrouwbaarder wanneer zijn verbanden zowel bevraagd als gewaardeerd kunnen worden.
 `,
 
 20: `
-Essentie verlangt verborgen naar Bron.
+<strong>Essentie + Bron</strong><br>
+<em>Occulte Kin: Bron</em><br><br>
+
+Je kunt je aangetrokken voelen tot de betekenis die herkenbaar blijft door de veranderende vormen van mensen, ervaringen en ideeën heen. Onder die aandacht voor het wezenlijke kan het verlangen liggen te begrijpen waar die betekenis voor het eerst ontving wat ze nodig had om zich te ontwikkelen. De omstandigheden ontdekken die een betekenisvolle kwaliteit voedden, kan voelen alsof je iets diep persoonlijks van haar bestaan nadert.
 
 <br><br>
 
-Mensen met Essentie willen vaak niet alleen herkennen wat werkelijk wezenlijk is, maar verlangen er ook naar te ervaren waar dat wezenlijke uit voortkomt.
-
-Onder hun behoefte aan echtheid, betekenis en een herkenbare kern ligt een verlangen naar de oorsprong waaruit iets zichzelf heeft kunnen ontwikkelen.
-
-Dit kan zich uiten in een sterke behoefte om terug te keren naar wat oorspronkelijk betekenis gaf, maar ook in moeite om te aanvaarden dat wat wezenlijk is onderweg kan veranderen en niet volledig uit zijn oorsprong hoeft te verklaren.
+Het zoeken naar een oorsprong kan extra belangrijk worden wanneer iets wat je waardeert verandert of verdwijnt. Misschien hoop je dat terugkeer naar het begin de ooit ervaren betekenis herstelt of neem je aan dat één oorsprong alles verklaart wat het geworden is. De omstandigheden die een kwaliteit vandaag ondersteunen kunnen verschillen van haar beginvoorwaarden.
 
 <br><br>
 
+Binnen Soulkin is Bron de occulte Kin van Essentie. Ze vertegenwoordigt het diepere verlangen de voeding te herkennen waaruit betekenis zich heeft kunnen ontwikkelen. Je kunt de oorsprong van iets wezenlijks eren zonder de huidige betekenis er volledig afhankelijk van te maken. Begrijpen hoe het door veranderingen heen gedragen werd kan beschikbare vormen van steun onthullen, zelfs wanneer de oorspronkelijke omstandigheden niet terug te halen zijn.
 `
 
 };
+
+

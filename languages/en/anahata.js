@@ -3,1281 +3,1581 @@ const anahataPages_en = {
 imix: {
 
   1: `
-Source + Source
+<strong>Source + Source</strong><br>
+<em>Guide Kin: Source</em><br><br>
+
+You may feel close to others through the care that makes a beginning possible. Recognising a need before it is expressed or offering someone a place from which to start can bring a quiet sense of connection.
 
 <br><br>
 
-A source can itself originate from another source.
+It can be difficult to receive the same kind of care when you are accustomed to providing it. You may confuse being needed with being loved, or return to familiar sources of support long after your needs have changed.
 
-What appears somewhere as an origin therefore does not have to be the first origin.
+<br><br>
 
-You can recognize this when you trace something back to where it began and discover that this beginning also originated from somewhere else.
+With Source as your guide, consider where your own capacity to give comes from. Allowing yourself to be nourished can make your care a gift rather than an obligation.
 `,
 
   2: `
-Source + Energy
+<strong>Source + Energy</strong><br>
+<em>Guide Kin: Energy</em><br><br>
+
+Creating a welcoming beginning may come naturally to you, but your heart may become especially engaged when that beginning feels alive. A person's enthusiasm, curiosity or readiness to act can awaken your desire to support them.
 
 <br><br>
 
-A source can make energy available to what emerges from it.
+You may be tempted to provide more whenever someone responds positively, even when your own energy is declining. An enthusiastic beginning is not necessarily a sign that you must keep sustaining it alone.
 
-The energy does not have to originate from the source itself, but can be transferred or converted through it.
+<br><br>
 
-You can recognize this when what emerges from a source receives energy that can be used or converted elsewhere.
+Energy guides Source by inviting you to notice what gives life to your care and what exhausts it. A nourishing connection can grow when both people have room to contribute their vitality.
 `,
 
   3: `
-Source + Flow
+<strong>Source + Flow</strong><br>
+<em>Guide Kin: Flow</em><br><br>
+
+You may enjoy seeing something you have helped begin travel beyond its original setting. An idea shared with a friend, a gesture of kindness or a welcoming space can take on a life of its own.
 
 <br><br>
 
-What emerges from a source does not have to remain at that source.
+It may feel unsettling when the people or projects you nurtured develop in an unexpected direction. You might try to preserve the original connection rather than recognise that its form is changing.
 
-Flow can cause what originates somewhere to move, spread, or be passed on further.
+<br><br>
 
-You can recognize this when something has an identifiable origin but subsequently becomes present beyond it as well.
+Flow guides Source by reminding you that support does not need to remain attached to its point of origin. What you have given can continue to matter even when it moves beyond your presence.
 `,
 
   4: `
-Source + Structure
+<strong>Source + Structure</strong><br>
+<em>Guide Kin: Structure</em><br><br>
+
+You may show affection by establishing conditions in which someone feels supported: a dependable home, clear agreements or a place where new ideas can be explored without confusion.
 
 <br><br>
 
-A source does not automatically determine the structure of what emerges from it.
+Your desire to provide a secure beginning can become restrictive if you assume that everyone needs the same arrangement. The conditions that once helped someone grow may no longer fit their present needs.
 
-Structure arises from the relationships and arrangement of parts, while the source indicates where something originates.
+<br><br>
 
-You can recognize this when things emerging from the same source can nevertheless be structured differently.
+Structure guides Source through the question of how care is organised. Rather than deciding what others must become, you can build a framework that gives them stability and the freedom to develop.
 `,
 
   5: `
-Source + Manifestation
+<strong>Source + Manifestation</strong><br>
+<em>Guide Kin: Manifestation</em><br><br>
+
+You may feel particularly connected to others when care takes a tangible form. Helping someone find a place to live, providing resources or bringing a new idea into practice may feel more meaningful than expressing support in words alone.
 
 <br><br>
 
-What manifests does not necessarily make its source visible.
+When the result is not visible, you may wonder whether your contribution mattered. Yet another person's development may take forms you cannot immediately observe.
 
-A manifestation shows what is concretely present, while the source concerns what it originated from.
+<br><br>
 
-You can recognize this when you see what has emerged but cannot determine with certainty from that alone where it originated.
+Manifestation guides Source by inviting you to notice how nourishment becomes real without treating every outcome as proof of your worth. Small, concrete acts can express care while leaving the future open.
 `
 
-  },
+},
 
 ik: {
 
   1: `
-Information + Information
+<strong>Information + Information</strong><br>
+<em>Guide Kin: Information</em><br><br>
+
+You may feel close to someone when a conversation reveals something neither of you understood before. Exchanging observations and asking thoughtful questions can be a natural way for you to express interest.
 
 <br><br>
 
-Information can itself contain information about other information.
+The desire to understand may also lead you to keep collecting explanations when a person primarily needs to be heard. Repeating an account does not always make its meaning clearer.
 
-Information can therefore describe both something itself and what has previously been recorded, communicated, or inferred about it.
+<br><br>
 
-You can recognize this when new information is not directly about something, but about information that already existed about it.
+With Information as your guide, attend to the quality of what is exchanged rather than its quantity. Listening carefully, checking your understanding and sharing what you actually know can turn communication into a genuine meeting.
 `,
 
   2: `
-Information + Boundaries
+<strong>Information + Boundaries</strong><br>
+<em>Guide Kin: Boundaries</em><br><br>
+
+You may value the openness that allows people to tell you what they are experiencing. At the same time, you may discover that a meaningful conversation depends on knowing what is yours to ask and what belongs privately to another.
 
 <br><br>
 
-Information can be limited by the scope within which it is collected, recorded, or communicated.
+Curiosity can become intrusive even when motivated by care. You might assume that closeness requires complete disclosure, or hesitate to share your own needs because you fear burdening someone.
 
-What falls outside a boundary can exist without being observed, recorded, or communicated within that scope.
+<br><br>
 
-You can recognize this when the information available to you can change as you shift the boundaries of your research, conversation, or observation.
+Boundaries guide Information by protecting the conditions in which communication remains voluntary. Respecting a person's silence can sometimes strengthen trust more than obtaining an answer.
 `,
 
   3: `
-Information + Relationship
+<strong>Information + Relationship</strong><br>
+<em>Guide Kin: Relationship</em><br><br>
+
+You may experience communication as a way of tending to a lasting bond. Remembering someone's words, checking in about an earlier concern or noticing a change in their voice can make them feel recognised.
 
 <br><br>
 
-Information about separate things does not automatically describe the relationship between those things.
+A misunderstanding can become especially significant when the relationship matters to you. You might try to interpret every message as evidence of closeness or distance, even when it reflects unrelated circumstances.
 
-To describe a relationship, information is also needed about how one thing relates to another.
+<br><br>
 
-You can recognize this when you know a great deal about two people, events, or components, but still do not know what relationship exists between them.
+Relationship guides Information by placing communication within the history of a connection. An honest conversation can clarify what is present without requiring each individual message to carry the meaning of the whole bond.
 `,
 
   4: `
-Information + Consciousness
+<strong>Information + Consciousness</strong><br>
+<em>Guide Kin: Consciousness</em><br><br>
+
+You may be sensitive to the ways words and observations influence the feelings that arise between people. A conversation may help you recognise an assumption you were not previously aware of.
 
 <br><br>
 
-Information can be present without being consciously perceived.
+It can be tempting to believe that explaining a feeling is the same as experiencing it. You may analyse what someone said while overlooking your own response to hearing it.
 
-The fact that information is available therefore does not mean that it is part of what is consciously experienced at that moment.
+<br><br>
 
-You can recognize this when information was already available, but you only become aware of it later.
+Consciousness guides Information by bringing attention to what is happening within and around you as information is received. Noticing a reaction before interpreting it can make room for a more deliberate and compassionate response.
 `,
 
   5: `
-Information + Truth
+<strong>Information + Reflection</strong><br>
+<em>Guide Kin: Reflection</em><br><br>
+
+You may learn a great deal about yourself through the information others share with you. An unexpected observation or a different account of a familiar event can invite you to reconsider your initial understanding.
 
 <br><br>
 
-Information does not have to correspond with reality.
+Feedback may feel personal even when it concerns only a particular action. You might reject information that unsettles your self-image or accept another person's interpretation as a complete description of you.
 
-The fact that something is recorded or communicated as information does not make its content true.
+<br><br>
 
-You can recognize this when information seems convincing, but later turns out not to correspond with reality.
+Reflection guides Information by asking what you can learn from a message without making it your identity. You can consider its accuracy and significance while recognising that the person who shared it has a viewpoint of their own.
 `
 
-  },
+},
 
 akbal: {
 
-1: `
-Imagination + Imagination
+  1: `
+<strong>Imagination + Imagination</strong><br>
+<em>Guide Kin: Imagination</em><br><br>
+
+You may experience closeness through a shared inner world: stories, dreams, humour or possibilities that cannot yet be seen. Giving someone access to your imagination can feel like revealing a deeply personal part of yourself.
 
 <br><br>
 
-What arises in the imagination can itself become the starting point for further imagination.
+Shared fantasies can become so meaningful that ordinary differences feel disappointing. You may assume someone understands the same image in the same way, without discovering what it means to them.
 
-An inner representation can be expanded, changed, or reimagined without anything outside the imagination having to change first.
+<br><br>
 
-You can recognize this when one image or possibility in your mind gives rise to other images or possibilities.
+With Imagination as your guide, let the inner world become a place of invitation rather than expectation. People can enter your imagined possibilities freely, adding their own meanings without having to fulfil them.
 `,
 
-2: `
-Imagination + Interaction
+  2: `
+<strong>Imagination + Interaction</strong><br>
+<em>Guide Kin: Interaction</em><br><br>
+
+Your imagination may become especially vivid when you do something together with another person. A spontaneous game, creative experiment or shared project can reveal possibilities that neither of you would have envisioned alone.
 
 <br><br>
 
-During interaction, mutual influence can also change what is imagined.
+You might become attached to the result you pictured before the other person has had a chance to respond. Trying to direct every contribution can reduce the discovery that makes the exchange meaningful.
 
-What happens during an interaction can give rise to images or possibilities that had not been imagined before.
+<br><br>
 
-You can recognize this when an encounter or conversation leads you to imagine something different from what you had in mind before.
+Interaction guides Imagination by allowing the world to answer your ideas. When you make room for unexpected responses, the imagination you share can develop beyond what you originally intended.
 `,
 
-3: `
-Imagination + Expression
+  3: `
+<strong>Imagination + Expression</strong><br>
+<em>Guide Kin: Expression</em><br><br>
+
+You may find it easier to share your feelings through images, music, stories or gestures than through a literal explanation. Giving an inner experience a visible or audible form can help others encounter something of your world.
 
 <br><br>
 
-Not everything that arises in the imagination can be fully expressed.
+Sometimes the beauty of a creation can conceal the feeling that inspired it. You may hope someone will recognise an unspoken need through symbolism alone.
 
-When an inner representation is expressed, the expression does not have to contain every aspect of that representation.
+<br><br>
 
-You can recognize this when an image in your imagination is richer or more detailed than you can express through words, images, or actions.
+Expression guides Imagination by asking how an inner experience can become accessible without losing its richness. You can invite another person into your world while still speaking clearly about what you need from them.
 `,
 
-4: `
-Imagination + Perspective
+  4: `
+<strong>Imagination + Perspective</strong><br>
+<em>Guide Kin: Perspective</em><br><br>
+
+You may imagine what life is like from another person's position, even when their circumstances differ greatly from yours. This capacity can help you approach unfamiliar experiences with openness and compassion.
 
 <br><br>
 
-What you imagine can change when you consider the same thing from a different perspective.
+An imagined perspective can feel convincing without being accurate. You might believe you know what someone feels because you have imagined their situation vividly, overlooking what they actually tell you.
 
-A different point of view can bring forward aspects or possibilities that were not included in the earlier representation.
+<br><br>
 
-You can recognize this when you try to imagine a situation from a different position and notice that a different image becomes possible.
+Perspective guides Imagination by reminding you that an imagined view is one of many possible viewpoints. Curiosity about the other person's account can turn imaginative empathy into a more grounded connection.
 `,
 
-5: `
-Imagination + Coherence
+  5: `
+<strong>Imagination + Coherence</strong><br>
+<em>Guide Kin: Coherence</em><br><br>
+
+You may notice stories and themes that give apparently unrelated experiences a sense of connection. Sharing these patterns can make your inner world feel intelligible to someone else.
 
 <br><br>
 
-In the imagination, separate elements can be connected into a coherent whole.
+When the emotional meaning of a story becomes important, you may want every encounter to fit within it. Unexpected details can seem like disruptions rather than opportunities to reconsider the pattern.
 
-That coherence can exist within the representation without the same connection having to exist outside that representation.
+<br><br>
 
-You can recognize this when you mentally connect elements into a whole that does not yet exist in reality.
+Coherence guides Imagination by inviting you to distinguish what genuinely belongs together from what is connected through association. A shared story can be meaningful without having to explain every part of reality.
 `
 
-  },
+},
 
 kan: {
 
-1: `
-Potential + Potential
+  1: `
+<strong>Potential + Potential</strong><br>
+<em>Guide Kin: Potential</em><br><br>
+
+You may feel moved by the possibility of becoming something together: learning, exploring or building a life that neither person could fully describe at the beginning. Encouraging another's growth can be a form of affection.
 
 <br><br>
 
-One possibility can itself provide access to new possibilities.
+Yet a person's potential is not a promise about who they will become. You may invest in an imagined future instead of recognising the person who is present now.
 
-What becomes possible can create conditions that make other possibilities accessible which were not accessible before.
+<br><br>
 
-You can recognize this when one possibility becomes available and thereby brings possibilities within reach that were previously inaccessible.
+With Potential as your guide, distinguish a possibility from an expectation. Giving someone freedom to develop at their own pace allows hope to coexist with acceptance of who they already are.
 `,
 
-2: `
-Potential + Value
+  2: `
+<strong>Potential + Value</strong><br>
+<em>Guide Kin: Value</em><br><br>
+
+You may recognise worthwhile qualities in people before those qualities receive attention from others. A small sign of curiosity, kindness or talent can inspire you to encourage further development.
 
 <br><br>
 
-Not every possibility has the same value.
+If you become focused on what a person could achieve, they may feel that their present worth depends on fulfilling your expectation. You might also judge your own unfinished efforts too harshly.
 
-The value assigned to a possibility can differ depending on the context in which it is considered.
+<br><br>
 
-You can recognize this when several possibilities are open, but some have more meaning or importance than others.
+Value guides Potential by asking what deserves appreciation even before it develops further. Encouragement becomes more supportive when growth is welcomed, rather than required as the price of being valued.
 `,
 
-3: `
-Potential + Life Path
+  3: `
+<strong>Potential + Life Path</strong><br>
+<em>Guide Kin: Life Path</em><br><br>
+
+You may be drawn to the crossroads in another person's life, especially when they are discovering possible directions. Discussing what they might pursue can help them see options they had not considered.
 
 <br><br>
 
-Not every possibility becomes part of a life path.
+You may feel responsible for helping someone choose the path you believe suits them. Possibilities that seem promising from your position may not correspond to their own priorities or circumstances.
 
-Within a life path, an actual course becomes visible, while possibilities can also exist that never become part of that course.
+<br><br>
 
-You can recognize this when you look back at possibilities you had and see that not every possibility became part of the course of your life.
+Life Path guides Potential by placing opportunity within a person's actual journey. Helping someone explore a choice without deciding on their behalf allows the possibility to become part of a path that belongs to them.
 `,
 
-4: `
-Potential + Trace
+  4: `
+<strong>Potential + Trace</strong><br>
+<em>Guide Kin: Trace</em><br><br>
+
+You may find clues to future development in the impressions left by past experiences. A remembered interest, an unfinished project or a small success can reveal abilities that still have room to grow.
 
 <br><br>
 
-A possibility can be present without leaving a trace.
+A trace can also encourage you to imagine a future based on an outdated picture of someone. Past achievement or difficulty does not guarantee what will happen next.
 
-A trace can reveal what took place or was recorded, but does not have to contain all the possibilities that were present at the time.
+<br><br>
 
-You can recognize this when you can see afterward what happened, but cannot recover all the possibilities that existed beforehand.
+Trace guides Potential by offering history as evidence rather than destiny. You can honour what remains from earlier experiences and still give yourself and others the freedom to discover possibilities that were not visible before.
 `,
 
-5: `
-Potential + Essence
+  5: `
+<strong>Potential + Essence</strong><br>
+<em>Guide Kin: Essence</em><br><br>
+
+You may want to help people discover capacities that feel deeply consistent with who they are. Growth may seem most meaningful when it reveals something important rather than merely adding more achievements.
 
 <br><br>
 
-What is possible within something does not have to coincide with what it essentially is at that moment.
+The wish to find someone's authentic potential can become limiting if you believe there is only one possible way for them to develop. You might disregard a new interest because it does not fit an established image.
 
-Potential includes possibilities that do not yet have to be realized, while essence concerns what makes something essentially itself.
+<br><br>
 
-You can recognize this when you see possibilities within something that do not yet determine what it essentially is.
+Essence guides Potential by inviting you to notice enduring meaning without prescribing its form. What is fundamental can find expression in more than one possibility.
 `
 
-  },
+},
 
 chicchan: {
 
-1: `
-Energy + Energy
+  1: `
+<strong>Energy + Energy</strong><br>
+<em>Guide Kin: Energy</em><br><br>
+
+You may feel a strong connection when an encounter awakens enthusiasm, courage or a sense of aliveness in both people. Shared activity can become an important way of expressing affection.
 
 <br><br>
 
-Energy can be converted from one form into another.
+When intensity declines, you may wonder whether a connection has lost its meaning. You might keep seeking stimulation even when mutual enjoyment would benefit from rest or a quieter rhythm.
 
-During energy conversion, the form in which energy occurs changes, while the total energy within an isolated system remains conserved.
+<br><br>
 
-You can recognize this when kinetic energy is converted into thermal energy through friction.
+With Energy as your guide, recognise that vitality has different levels and forms. A relationship does not need to remain intensely stimulating to be alive; the possibility of recovering together can be as valuable as shared excitement.
 `,
 
-2: `
-Energy + Flow
+  2: `
+<strong>Energy + Flow</strong><br>
+<em>Guide Kin: Flow</em><br><br>
+
+You may notice how the energy between people changes during an encounter. There can be moments of excitement, quiet attention and renewed enthusiasm, each contributing something to the shared experience.
 
 <br><br>
 
-Energy can be transferred from one place to another through flow.
+Trying to maintain a preferred level of energy can interfere with the movement of the moment. You may push a conversation or activity forward when the other person needs a pause.
 
-When something flows, it can carry energy with it and release that energy elsewhere within or outside a system.
+<br><br>
 
-You can recognize this when flowing water transports thermal energy from one place to another.
+Flow guides Energy by inviting you to respond to changing rhythms rather than force intensity. Letting a connection breathe allows enthusiasm to arise again without either person feeling responsible for maintaining it constantly.
 `,
 
-3: `
-Energy + Structure
+  3: `
+<strong>Energy + Structure</strong><br>
+<em>Guide Kin: Structure</em><br><br>
+
+You may express care by applying your strength where it can be useful. A common goal, practical routine or clear arrangement can help you direct enthusiasm into something that supports another person.
 
 <br><br>
 
-The same amount of energy can contribute to different processes within different structures.
+Unclear expectations may lead you to use more energy than intended. Conversely, a rigid schedule may leave too little room for the spontaneous vitality that made the activity meaningful.
 
-The arrangement and connections of components can partly determine where and how energy is transferred or converted within a system.
+<br><br>
 
-You can recognize this when the same energy source is used or converted in different ways within differently structured systems.
+Structure guides Energy by helping you create channels for effort. Agreements that acknowledge everyone's capacity can make shared activity sustainable without turning affection into a series of demands.
 `,
 
-4: `
-Energy + Manifestation
+  4: `
+<strong>Energy + Manifestation</strong><br>
+<em>Guide Kin: Manifestation</em><br><br>
+
+You may find joy in the moment when enthusiasm becomes something two people can actually experience. Completing a project together or acting on a sincere intention can make a connection feel alive.
 
 <br><br>
 
-The presence of energy does not automatically determine which observable phenomenon accompanies it.
+You might judge the strength of a feeling through the size of its visible result. If your effort does not produce what you hoped for, it may seem as though your energy was wasted.
 
-The same amount of energy can be transferred or converted in different processes and can thereby be accompanied by different observable phenomena.
+<br><br>
 
-You can recognize this when energy in one situation is accompanied by observable motion and in another by an observable change in temperature.
+Manifestation guides Energy by showing how vitality takes form within real circumstances. Notice what your actions make possible, while recognising that even a modest outcome can embody meaningful effort.
 `,
 
-5: `
-Energy + Source
+  5: `
+<strong>Energy + Source</strong><br>
+<em>Guide Kin: Source</em><br><br>
+
+You may feel a need to understand what renews your strength and awakens your interest in other people. A familiar place, a supportive relationship or an activity that feels intrinsically nourishing can restore your willingness to engage.
 
 <br><br>
 
-The presence of energy does not automatically reveal the source from which it originated.
+You might rely on one person or one environment as though it were your only source of vitality. When it changes, you may struggle to recognise other ways of recovering.
 
-Energy can originate from different sources, so its presence alone does not necessarily make its origin identifiable.
+<br><br>
 
-You can recognize this when you can measure energy or observe its effects, but need to investigate separately where that energy came from.
+Source guides Energy by bringing attention to its nourishment. Understanding what supports your vitality can help you approach others from a place of willingness rather than depending on them to continually replenish you.
 `
 
-  },
+},
 
 cimi: {
 
-1: `
-Boundaries + Boundaries
+  1: `
+<strong>Boundaries + Boundaries</strong><br>
+<em>Guide Kin: Boundaries</em><br><br>
+
+You may experience care through respect for personal space, privacy and the freedom to make individual choices. A relationship in which your limits are recognised can feel particularly safe and meaningful.
 
 <br><br>
 
-A boundary can itself lie within other boundaries.
+The desire to protect a boundary may lead you to treat every approach as a possible intrusion. Alternatively, you may tolerate discomfort in order to avoid appearing distant.
 
-Different boundaries can thus form levels of demarcation without coinciding with one another.
+<br><br>
 
-You can recognize this when a bounded area itself lies within a larger bounded area.
+With Boundaries as your guide, examine which limits protect a genuine need and which might be open to negotiation. Clear, mutual consent can allow closeness to develop without requiring either person to surrender their independence.
 `,
 
-2: `
-Boundaries + Relationship
+  2: `
+<strong>Boundaries + Relationship</strong><br>
+<em>Guide Kin: Relationship</em><br><br>
+
+You may want relationships in which closeness and independence can coexist. Knowing that someone will respect your commitments, needs and personal space can strengthen your willingness to trust them.
 
 <br><br>
 
-A relationship can exist across a boundary.
+A developing bond may challenge limits that once felt straightforward. You could mistake a request for greater intimacy as a demand, or change a boundary merely to preserve a connection.
 
-A boundary distinguishes one thing from another, but does not necessarily exclude a relationship between them.
+<br><br>
 
-You can recognize this when two people, groups, or components are clearly distinguishable from one another and yet remain in relationship with each other.
+Relationship guides Boundaries by asking what supports both the bond and the individuals within it. Talking about limits as a shared concern can make them expressions of mutual care rather than obstacles to affection.
 `,
 
-3: `
-Boundaries + Consciousness
+  3: `
+<strong>Boundaries + Consciousness</strong><br>
+<em>Guide Kin: Consciousness</em><br><br>
+
+You may become aware of a boundary first through a feeling of tension, relief or unease. Noticing these responses can help you recognise when a situation calls for more space or a different kind of contact.
 
 <br><br>
 
-Not every boundary is consciously perceived.
+A feeling alone may not explain why a limit is needed. You might interpret familiar discomfort as evidence that another person has crossed a boundary when the situation requires further clarification.
 
-A boundary can exist without being consciously recognized as a boundary at that moment.
+<br><br>
 
-You can recognize this when you only later notice that a boundary already existed which you had not noticed before.
+Consciousness guides Boundaries by inviting you to observe your responses before defining the situation. Recognising your own needs and communicating them directly can help protect your space without making assumptions about another's intentions.
 `,
 
-4: `
-Boundaries + Truth
+  4: `
+<strong>Boundaries + Reflection</strong><br>
+<em>Guide Kin: Reflection</em><br><br>
+
+You may learn about your limits through the moments when an encounter leaves you unsettled or unexpectedly comfortable. Looking back can reveal needs you did not recognise at the time.
 
 <br><br>
 
-A boundary does not automatically change what is true.
+You might blame yourself for a boundary that was not respected, or interpret every uncomfortable reaction as evidence of a fault in someone else. Reflection need not replace accountability or direct communication.
 
-A boundary can determine what is considered separately without thereby determining what about it corresponds with reality.
+<br><br>
 
-You can recognize this when you investigate something within a particular boundary, but that boundary itself does not yet determine which conclusion is true.
+Reflection guides Boundaries by helping you understand the role your experiences play in how you protect your space. What you learn can inform clearer limits in the present without requiring you to relive the past.
 `,
 
-5: `
-Boundaries + Information
+  5: `
+<strong>Boundaries + Information</strong><br>
+<em>Guide Kin: Information</em><br><br>
+
+You may appreciate knowing where you stand with someone, especially when expectations are not obvious. Clear words about time, privacy or responsibility can make a connection easier to navigate.
 
 <br><br>
 
-A boundary can determine which information is included within a defined scope and which falls outside it.
+You may assume a limit is understood because it seems evident to you. Likewise, a poorly explained request can feel more restrictive than it was intended to be.
 
-Information within a defined scope therefore does not have to contain information about everything that lies outside it.
+<br><br>
 
-You can recognize this when you shift the boundary of what you are investigating and information that previously fell outside your consideration thereby comes within it.
+Information guides Boundaries by making the distinction between what has been communicated and what has merely been assumed. Articulating a need clearly gives others the opportunity to respond while preserving your right to establish necessary limits.
 `
 
-  },
+},
 
 manik: {
 
-1: `
-Interaction + Interaction
+  1: `
+<strong>Interaction + Interaction</strong><br>
+<em>Guide Kin: Interaction</em><br><br>
+
+You may discover closeness through what happens when two people actively respond to each other. Working, playing or solving a problem together can reveal a connection that would not emerge through conversation alone.
 
 <br><br>
 
-An interaction can itself give rise to further interactions.
+You may become so engaged in maintaining the exchange that a pause feels like rejection. Trying to elicit a response can also leave the other person with too little room to initiate something themselves.
 
-What changes through mutual influence can subsequently exert influence again on what it interacts with.
+<br><br>
 
-You can recognize this when an exchange triggers a response that then leads to a new exchange.
+With Interaction as your guide, allow the rhythm of contribution to be mutual. A meaningful exchange includes space for each person to act, receive, pause and respond in a way that is their own.
 `,
 
-2: `
-Interaction + Expression
+  2: `
+<strong>Interaction + Expression</strong><br>
+<em>Guide Kin: Expression</em><br><br>
+
+You may show affection through the lively exchange of humour, gestures or creative contributions. An expressive response can help bring warmth and personality to a practical shared activity.
 
 <br><br>
 
-Expression during an interaction can influence what subsequently happens between those involved.
+In the excitement of an exchange, you might respond with a joke or performance when someone hoped for a different reaction. You may also mistake the outward expression of enthusiasm for agreement.
 
-What is expressed can trigger a response, after which that response can itself become part of the interaction.
+<br><br>
 
-You can recognize this when words, gestures, or actions trigger a response in another person and thereby partly influence the further course of the exchange.
+Expression guides Interaction by making the quality of each person's contribution more visible. When your response communicates what you actually intend, the other person can participate without having to guess the meaning behind it.
 `,
 
-3: `
-Interaction + Perspective
+  3: `
+<strong>Interaction + Perspective</strong><br>
+<em>Guide Kin: Perspective</em><br><br>
+
+You may enjoy finding out how differently people approach the same task. Cooperation can bring you into contact with ways of working or responding that you would not have discovered on your own.
 
 <br><br>
 
-The same interaction can be experienced or described differently from different perspectives.
+You might expect someone to see the immediate situation from your position, forgetting that they have different responsibilities or information. A disagreement about method need not indicate a lack of care.
 
-A different point of view can reveal different aspects of an interaction without changing which interaction actually took place.
+<br><br>
 
-You can recognize this when two people participate in the same conversation but, from their own positions, describe what happened between them differently.
+Perspective guides Interaction by encouraging you to move between the viewpoints of those who participate. Asking what the activity looks like from the other person's position can help you adjust your contribution without losing your own.
 `,
 
-4: `
-Interaction + Coherence
+  4: `
+<strong>Interaction + Coherence</strong><br>
+<em>Guide Kin: Coherence</em><br><br>
+
+You may notice how the actions of several people combine to make a shared undertaking possible. Coordinating separate efforts can feel rewarding when everyone has a meaningful part to play.
 
 <br><br>
 
-Interaction does not automatically lead to coherence.
+In trying to bring contributions together, you may overlook a difference that cannot be resolved through coordination alone. Someone's need for independence may be as important as the shared purpose.
 
-Components can mutually influence one another without thereby forming an interconnected whole together.
+<br><br>
 
-You can recognize this when people, groups, or components respond to one another but do not thereby function as a coherent whole.
+Coherence guides Interaction by helping you distinguish productive connections from forced ones. A shared activity becomes more meaningful when different contributions can support each other without being made identical.
 `,
 
-5: `
-Interaction + Imagination
+  5: `
+<strong>Interaction + Imagination</strong><br>
+<em>Guide Kin: Imagination</em><br><br>
+
+You may bring inventive possibilities into your encounters with others. When a familiar exchange becomes repetitive, you may introduce a new game, approach or way of helping that opens unexpected possibilities.
 
 <br><br>
 
-An imagined interaction does not have to correspond with the interaction that actually takes place.
+You can also become absorbed in your imagined version of a response rather than noticing the response that actually occurs. Not everyone will recognise the same possibility or wish to pursue it.
 
-In the imagination, responses and mutual influence can be imagined without knowing how those involved will actually respond to one another.
+<br><br>
 
-You can recognize this when you mentally rehearse a conversation or encounter beforehand, but the actual interaction unfolds differently.
+Imagination guides Interaction by suggesting alternatives that can be tried rather than assumed. Exploring an idea together turns your creativity into an invitation and gives the other person a role in shaping what happens next.
 `
 
-  },
+},
 
 lamat: {
 
-1: `
-Value + Value
+  1: `
+<strong>Value + Value</strong><br>
+<em>Guide Kin: Value</em><br><br>
+
+You may feel connected when the things you and another person appreciate are recognised and respected. Sharing beauty, generosity or a meaningful achievement can make an experience feel especially rich.
 
 <br><br>
 
-Something of value can itself contribute to the value of something else.
+Differences in taste or priorities may become painful when they appear to reflect a difference in personal worth. You may seek agreement as reassurance that what matters to you is worthwhile.
 
-The value attributed to something can partly depend on the value of that with which it is connected.
+<br><br>
 
-You can recognize this when something becomes more important to you because it is connected to something you already value.
+With Value as your guide, explore why particular things are significant without requiring a common ranking. Mutual appreciation can include valuing each other precisely where your preferences differ.
 `,
 
-2: `
-Value + Life Path
+  2: `
+<strong>Value + Life Path</strong><br>
+<em>Guide Kin: Life Path</em><br><br>
+
+You may show affection by supporting the choices that reflect another person's genuine priorities. Understanding what they consider worthwhile can help you appreciate the direction they are taking even when it differs from yours.
 
 <br><br>
 
-The value of something that is part of a life path can change over the course of that path.
+You may be tempted to evaluate someone's decisions through the standards of success that matter to you. A departure from a familiar goal might seem like a loss of value rather than a change in direction.
 
-What happens along the way can later acquire a different meaning or importance because of the context it comes to occupy within the further course of that path.
+<br><br>
 
-You can recognize this when an event from your past later becomes more or less meaningful to you than it was at the time.
+Life Path guides Value by placing significance within the unfolding course of a person's life. What mattered in one period may take on a different meaning later, allowing respect to grow alongside change.
 `,
 
-3: `
-Value + Trace
+  3: `
+<strong>Value + Trace</strong><br>
+<em>Guide Kin: Trace</em><br><br>
+
+You may hold particular affection for objects, places or memories that carry the impression of a meaningful encounter. A small reminder may have greater significance to you than something conventionally considered valuable.
 
 <br><br>
 
-A trace does not have to have the same value as that from which it was left behind.
+The importance of a reminder can lead you to preserve it even when its presence keeps you tied to a painful interpretation. Others may not share the meaning you associate with the same trace.
 
-What remains can have a meaning or importance of its own alongside the value of that of which it forms a trace.
+<br><br>
 
-You can recognize this when an object, sign, or memory has value to you because it refers to something that is no longer present.
+Trace guides Value by asking what a lasting impression actually represents for you. You can appreciate the memory it carries while allowing its current value to become different from its original significance.
 `,
 
-4: `
-Value + Essence
+  4: `
+<strong>Value + Essence</strong><br>
+<em>Guide Kin: Essence</em><br><br>
+
+You may be drawn to the qualities in others that remain meaningful beyond achievement, popularity or appearance. Recognising someone's enduring character can be an important form of affection.
 
 <br><br>
 
-The value attributed to something does not have to coincide with what essentially makes it what it is.
+The desire to appreciate what is essential may make you dismiss a person's temporary interests or outward accomplishments too quickly. Those details can matter to them even when you see something deeper.
 
-Something can have great or little meaning or importance without that valuation determining what it essentially is.
+<br><br>
 
-You can recognize this when what something means to you changes, while the thing itself has not necessarily changed in essence.
+Essence guides Value by drawing attention to significance beneath comparison. Appreciation becomes more inclusive when you recognise both enduring qualities and the particular forms through which they are presently expressed.
 `,
 
-5: `
-Value + Potential
+  5: `
+<strong>Value + Potential</strong><br>
+<em>Guide Kin: Potential</em><br><br>
+
+You may be especially interested in the worth of things that have not yet been recognised or developed. Encouraging someone to explore an overlooked talent can become a meaningful way to express confidence in them.
 
 <br><br>
 
-The value attributed to something can partly depend on what is possible with it.
+You may nevertheless invest in a possibility because it would become valuable if realised, rather than because the person finds it meaningful. An unfinished effort can become a source of pressure.
 
-Possibilities that have not yet been realized can also have meaning or importance and contribute to the value attributed to it.
+<br><br>
 
-You can recognize this when you see value in something because of what is possible with it, even though that possibility has not yet become reality.
+Potential guides Value by inviting you to appreciate the space for development without demanding a return. A possibility can enrich a relationship simply by allowing curiosity and discovery to be shared.
 `
 
-  },
+},
 
 muluc: {
 
-1: `
-Flow + Flow
+  1: `
+<strong>Flow + Flow</strong><br>
+<em>Guide Kin: Flow</em><br><br>
+
+You may feel at home in relationships that develop through changing rhythms without requiring every moment to be planned. A conversation that moves naturally from laughter to silence can feel particularly intimate.
 
 <br><br>
 
-A flow can itself be part of a larger flow.
+Unexpected interruptions or periods of distance may make you worry that the connection is no longer moving. In trying to recover its previous rhythm, you may overlook a different rhythm that is emerging.
 
-A local flow can have its own course while at the same time being carried along by the movement of a larger whole.
+<br><br>
 
-You can recognize this when a local flow has its own direction or course while simultaneously being part of a larger flow.
+With Flow as your guide, allow the movement of a relationship to vary. Being receptive to change does not prevent you from making deliberate choices when a situation calls for them.
 `,
 
-2: `
-Flow + Structure
+  2: `
+<strong>Flow + Structure</strong><br>
+<em>Guide Kin: Structure</em><br><br>
+
+You may enjoy the natural development of a shared experience while appreciating the arrangements that make it possible. A familiar meeting place or mutually understood routine can give spontaneous contact somewhere to unfold.
 
 <br><br>
 
-The structure of a system can partly determine how a flow moves through it.
+When plans change, you might feel torn between protecting the rhythm you anticipated and respecting the agreed framework. Excessively rigid arrangements can leave little space for discoveries.
 
-The arrangement and connections of components can influence the routes along which something is passed on or moved.
+<br><br>
 
-You can recognize this when the same fluid follows a different flow pattern through channels that are structured differently.
+Structure guides Flow by giving movement a supportive setting. Creating dependable but adaptable agreements allows a connection to develop naturally without making either person responsible for guessing what happens next.
 `,
 
-3: `
-Flow + Manifestation
+  3: `
+<strong>Flow + Manifestation</strong><br>
+<em>Guide Kin: Manifestation</em><br><br>
+
+You may become especially aware of how a connection develops when it begins to influence everyday life. A conversation becomes a shared activity, a wish becomes an arrangement, or a changing feeling finds a concrete expression.
 
 <br><br>
 
-Not every flow is directly visible in what manifests.
+In the desire to see where things are going, you might press for a tangible result before the process has had time to develop. You may also mistake an absence of visible change for stagnation.
 
-What becomes concretely observable can show the effects of a flow without making its full course visible.
+<br><br>
 
-You can recognize this when an observable change turns out to be the result of something being moved or passed on, while its full course was not visible.
+Manifestation guides Flow by helping you notice the forms a process has already taken. Grounding your experience in what is actually happening allows movement to remain meaningful without requiring a predetermined destination.
 `,
 
-4: `
-Flow + Source
+  4: `
+<strong>Flow + Source</strong><br>
+<em>Guide Kin: Source</em><br><br>
+
+You may feel close to someone when returning to experiences that renew the natural movement between you. An unhurried conversation, familiar activity or shared place can restore the ease of a connection.
 
 <br><br>
 
-It is not always possible to determine from a flow where it originated.
+It may be tempting to recreate the exact circumstances in which a bond first developed. Yet what originally nourished it may not be what sustains its present rhythm.
 
-What is moved or passed on can continue to flow without its source being recognizable from that further course.
+<br><br>
 
-You can recognize this when you see something flowing or being passed on but cannot directly determine from that where it came from.
+Source guides Flow by inviting you to notice where movement receives its nourishment now. Returning to what genuinely supports a connection can renew it without requiring the past to repeat itself.
 `,
 
-5: `
-Flow + Energy
+  5: `
+<strong>Flow + Energy</strong><br>
+<em>Guide Kin: Energy</em><br><br>
+
+You may sense when the emotional atmosphere of an encounter is gathering momentum or becoming quieter. Your responsiveness can help you move naturally with the vitality present between people.
 
 <br><br>
 
-A flow can transfer energy without the flow and the energy being the same thing.
+You might continue adapting to a rhythm even when it drains your energy. Conversely, a sudden burst of enthusiasm could lead you to accelerate an experience that needs a gentler pace.
 
-What flows can carry energy with it, but the course of the flow alone does not determine how much energy is transferred.
+<br><br>
 
-You can recognize this when you see how water flows but need additional information to determine how much energy is being transported.
+Energy guides Flow by drawing attention to the strength available for participating in each moment. Attending to how both people are affected makes adaptation more considerate and protects the possibility of renewed engagement.
 `
 
-  },
+},
 
 oc: {
 
-1: `
-Relationship + Relationship
+  1: `
+<strong>Relationship + Relationship</strong><br>
+<em>Guide Kin: Relationship</em><br><br>
+
+You may find meaning in the continuity of a bond: the shared history, confidence and familiar presence that develop across many encounters. Showing someone that you remain available can be a natural expression of affection.
 
 <br><br>
 
-A relationship can itself be part of a larger network of relationships.
+A connection may become so central to your life that its preservation overshadows the needs of either person. You might feel responsible for maintaining the relationship even when mutual participation has diminished.
 
-An individual relationship can exist alongside other relationships that those involved have with each other or with others.
+<br><br>
 
-You can recognize this when your relationship with someone exists within a larger network of relationships in which both of you are also involved with others.
+With Relationship as your guide, notice how the bond is actually sustained by both people. Commitment can be expressed through honest participation rather than through an obligation to preserve every connection in its existing form.
 `,
 
-2: `
-Relationship + Consciousness
+  2: `
+<strong>Relationship + Consciousness</strong><br>
+<em>Guide Kin: Consciousness</em><br><br>
+
+You may become especially aware of yourself through the closeness of another person. Familiar patterns of affection, anxiety or expectation can come into view within a relationship that matters to you.
 
 <br><br>
 
-A relationship can exist without being consciously recognized.
+You may identify so strongly with your role in the bond that you overlook what you are experiencing independently of it. Observing the relationship too closely can also interfere with simply enjoying it.
 
-Aspects of an existing relationship can be present without being consciously perceived at that moment.
+<br><br>
 
-You can recognize this when you only later become aware of a relationship that already existed before you recognized it as such.
+Consciousness guides Relationship by making room for the direct awareness of each person's experience. Noticing what closeness brings up in you can support honest communication while allowing both people to remain more than the roles they occupy together.
 `,
 
-3: `
-Relationship + Truth
+  3: `
+<strong>Relationship + Reflection</strong><br>
+<em>Guide Kin: Reflection</em><br><br>
+
+You may learn about your own ways of trusting, caring and seeking recognition through the history you share with another person. A familiar disagreement or unexpected kindness may reveal a pattern you had not noticed.
 
 <br><br>
 
-The fact that two things are related does not automatically determine what is true about that relationship.
+It can be tempting to regard the other person as a mirror of your entire inner life. Their responses may remind you of earlier experiences without being caused by them.
 
-A relationship can genuinely exist without every description or interpretation of it corresponding with reality.
+<br><br>
 
-You can recognize this when a relationship clearly exists, but a particular explanation of it later turns out not to correspond with reality.
+Reflection guides Relationship by inviting you to examine what a bond reveals about your own participation. You can learn from the connection while recognising that the other person has experiences, intentions and needs independent of yours.
 `,
 
-4: `
-Relationship + Information
+  4: `
+<strong>Relationship + Information</strong><br>
+<em>Guide Kin: Information</em><br><br>
+
+You may nurture a lasting bond by remembering the details of another person's life and maintaining an ongoing exchange. Sharing news and asking how something developed can communicate that their experience matters to you.
 
 <br><br>
 
-Information about a relationship does not have to describe every aspect of that relationship.
+When communication becomes infrequent or ambiguous, you may fill the gaps with interpretations about the state of the relationship. A lack of information is not necessarily a change in affection.
 
-Information about a relationship between things can describe certain aspects of it without necessarily encompassing all of its aspects.
+<br><br>
 
-You can recognize this when you have a great deal of information about a relationship but still do not know every aspect of that relationship.
+Information guides Relationship through accurate, considerate communication. Checking an assumption and expressing what you need can clarify a connection more effectively than trying to infer its condition from incomplete signals.
 `,
 
-5: `
-Relationship + Boundaries
+  5: `
+<strong>Relationship + Boundaries</strong><br>
+<em>Guide Kin: Boundaries</em><br><br>
+
+You may feel especially secure in a lasting bond when you know that both people can express a limit without threatening the connection. Mutual respect can make closeness freely chosen.
 
 <br><br>
 
-A relationship does not have to end where a boundary exists.
+A wish to remain loyal may lead you to overlook the personal space someone requests or to agree to commitments that do not feel right for you. Neither demand nor self-sacrifice can guarantee intimacy.
 
-What is bounded separately within a relationship can remain distinct without the relationship between them thereby disappearing.
+<br><br>
 
-You can recognize this when two people, groups, or components are separately bounded, but their relationship does not disappear as a result.
+Boundaries guide Relationship by protecting the conditions that allow both people to participate willingly. A connection can remain meaningful when independence is treated as part of the bond rather than as evidence of its absence.
 `
 
-  },
+},
 
 chuen: {
 
-1: `
-Expression + Expression
+  1: `
+<strong>Expression + Expression</strong><br>
+<em>Guide Kin: Expression</em><br><br>
+
+You may experience affection through the many ways people reveal themselves: a spontaneous joke, a thoughtful message or a creative gesture can communicate something deeper than the form itself.
 
 <br><br>
 
-An expression can itself give rise to further expression.
+The wish to be understood can become a pressure to express every feeling immediately. You may also shape your expression around the reaction you desire, losing contact with what you originally wanted to convey.
 
-An existing expression can provide material or an occasion for something that is subsequently expressed in turn.
+<br><br>
 
-You can recognize this when a word, gesture, image, or action prompts someone to express something themselves.
+With Expression as your guide, let the form remain connected to the experience behind it. Honest self-expression can invite a response without making another person's approval its necessary conclusion.
 `,
 
-2: `
-Expression + Perspective
+  2: `
+<strong>Expression + Perspective</strong><br>
+<em>Guide Kin: Perspective</em><br><br>
+
+You may enjoy discovering how the same feeling or idea can be expressed differently depending on who receives it. An alternative image, story or explanation can create a meeting where the original words did not.
 
 <br><br>
 
-The same expression can be interpreted differently from different perspectives.
+In adjusting your expression to another person's viewpoint, you might begin to hide what actually matters to you. You may also assume that their interpretation is mistaken because it differs from your intention.
 
-A different point of view can bring out different aspects of what has been expressed without changing the original expression itself.
+<br><br>
 
-You can recognize this when two people perceive the same words, action, or image but, from their own perspectives, recognize something different in it.
+Perspective guides Expression by inviting you to consider both the place from which you communicate and the place from which another receives it. Understanding the difference can make communication more flexible without requiring you to abandon your own voice.
 `,
 
-3: `
-Expression + Coherence
+  3: `
+<strong>Expression + Coherence</strong><br>
+<em>Guide Kin: Coherence</em><br><br>
+
+You may feel a particular satisfaction when the different ways you express yourself appear to belong to a meaningful whole. What you say, create and do can together reveal a quality that is difficult to convey in one gesture.
 
 <br><br>
 
-Multiple expressions do not automatically form a coherent whole.
+You may feel uncomfortable when an expression seems inconsistent with the person you understand yourself to be. Yet conflicting emotions can belong to the same experience without invalidating each other.
 
-Separate expressions can exist alongside one another without being interconnected in such a way that together they form a single whole.
+<br><br>
 
-You can recognize this when words, images, or actions each express something but together do not yet form a clear whole.
+Coherence guides Expression by helping you recognise connections among the many forms your inner experience takes. Allowing complexity rather than enforcing uniformity can make your self-expression feel more genuine.
 `,
 
-4: `
-Expression + Imagination
+  4: `
+<strong>Expression + Imagination</strong><br>
+<em>Guide Kin: Imagination</em><br><br>
+
+You may be moved by opportunities to express feelings in unexpected ways. An image or invented story can give another person access to possibilities that ordinary language would struggle to describe.
 
 <br><br>
 
-It is not always possible to infer the complete underlying conception from an expression.
+The excitement of an imaginative form can lead you away from the original feeling. You might expect someone to interpret a symbol exactly as you do, without giving them a way to ask what it means.
 
-An expression can convey certain aspects of a conception without conveying that conception in every detail.
+<br><br>
 
-You can recognize this when you picture something in your mind but notice that your words, image, or action do not convey everything you had imagined.
+Imagination guides Expression by offering new forms for what you want to share. Creativity can deepen connection when it invites exploration while leaving room for direct communication about the experience itself.
 `,
 
-5: `
-Expression + Interaction
+  5: `
+<strong>Expression + Interaction</strong><br>
+<em>Guide Kin: Interaction</em><br><br>
+
+You may discover what you want to say through the response another person gives. A shared joke or conversation can develop into an expression that neither participant could have produced alone.
 
 <br><br>
 
-A response within an interaction can influence what is subsequently expressed.
+You might adapt so quickly to another person's reaction that your own intention becomes difficult to recognise. Alternatively, you may continue expressing something when the exchange would benefit from listening.
 
-Another person's response can provide a reason to expand, modify, or otherwise continue an expression.
+<br><br>
 
-You can recognize this when you say or do something and adapt your next expression to the response that follows.
+Interaction guides Expression by allowing communication to become a two-way process. Making room for a response enables you to develop your expression together without handing responsibility for your feelings to the other person.
 `
 
-  },
+},
 
 eb: {
 
-1: `
-Life Path + Life Path
+  1: `
+<strong>Life Path + Life Path</strong><br>
+<em>Guide Kin: Life Path</em><br><br>
+
+You may cherish the sense that two lives can travel alongside one another, sharing meaningful periods even as each follows its own direction. Reflecting on turning points together may bring renewed appreciation for a connection.
 
 <br><br>
 
-Two life paths can share part of their course without having completely the same course.
+You might expect shared history to guarantee a shared future. Changes in another person's direction can feel personal even when they arise from needs or circumstances unrelated to you.
 
-People can share events, places, or circumstances during part of their lives while their individual life paths remain different.
+<br><br>
 
-You can recognize this when someone is part of your life for a period of time, while your lives before and after that period each follow their own course.
+With Life Path as your guide, consider how two unfolding journeys can meet without becoming one predetermined course. Affection can support the present connection while allowing each person's future to remain open.
 `,
 
-2: `
-Life Path + Trace
+  2: `
+<strong>Life Path + Trace</strong><br>
+<em>Guide Kin: Trace</em><br><br>
+
+You may experience the meaning of your journey through what earlier encounters have left behind. A remembered conversation or experience can influence the direction you take long after the original situation has changed.
 
 <br><br>
 
-The traces of a life path do not have to represent its complete course.
+You may feel compelled to continue a course of life because of what you have already invested in it. A past commitment or mistake may appear to leave no room for a different future.
 
-What is preserved, recorded, or remains visible can make certain parts of a life path recognizable without containing its entire course.
+<br><br>
 
-You can recognize this when photographs, memories, or documents show something about your past but not everything you have experienced.
+Trace guides Life Path by offering the past as something from which to learn. Recognising its influence without allowing it to dictate every choice can help you carry meaningful experiences into new stages of life.
 `,
 
-3: `
-Life Path + Essence
+  3: `
+<strong>Life Path + Essence</strong><br>
+<em>Guide Kin: Essence</em><br><br>
+
+You may seek a direction in life that feels connected to what matters most to you. In a relationship, you may appreciate someone who recognises the qualities that remain recognisable through your many changes.
 
 <br><br>
 
-What someone experiences during a life path is not the same as what that person essentially is.
+An effort to remain true to yourself can become restrictive when you believe there is only one acceptable path. You might avoid an opportunity because it does not fit an old description of who you are.
 
-Events and circumstances can become part of a life's course without individually determining what essentially makes someone who they are.
+<br><br>
 
-You can recognize this when an event is an important part of your life story but does not by itself determine who you are.
+Essence guides Life Path by reminding you that enduring meaning can find new forms over time. Changes in direction need not represent a departure from what is fundamental to you.
 `,
 
-4: `
-Life Path + Potential
+  4: `
+<strong>Life Path + Potential</strong><br>
+<em>Guide Kin: Potential</em><br><br>
+
+You may find inspiration in encountering someone at a point where new directions are becoming possible. Exploring options together can awaken a sense of freedom and shared discovery.
 
 <br><br>
 
-Not all possibilities present within a life path have to become reality.
+You may feel overwhelmed by the number of paths that could be taken, particularly when a commitment appears to close other possibilities. Waiting for the perfect direction can prevent a meaningful next step.
 
-During an actual course, multiple possibilities can exist without all of those possibilities becoming part of what actually happens.
+<br><br>
 
-You can recognize this when you consider different possibilities, but your life path ultimately does not include every one of them.
+Potential guides Life Path by illuminating options without promising their outcome. You can choose a feasible next step while remaining receptive to the possibilities that become visible only as the journey unfolds.
 `,
 
-5: `
-Life Path + Value
+  5: `
+<strong>Life Path + Value</strong><br>
+<em>Guide Kin: Value</em><br><br>
+
+You may find meaning in the way your choices express what you genuinely appreciate. Sharing a course of life with others can feel especially rewarding when there is mutual respect for the things that matter.
 
 <br><br>
 
-Not everything that forms part of a life path has to have the same value.
+It is easy to borrow another person's measure of progress, particularly when their approval is important to you. A direction that appears successful may not feel worthwhile in your own experience.
 
-Events, choices, and periods within a life's course can be valued differently without thereby ceasing to be part of that course.
+<br><br>
 
-You can recognize this when some parts of your life story have great meaning for you, while other parts are less important to you.
+Value guides Life Path by inviting you to examine the significance of your commitments. Rather than measuring the journey by comparison, you can recognise how your choices reflect your actual priorities and leave room for those of others.
 `
 
-  },
+},
 
 ben: {
 
-1: `
-Structure + Structure
+  1: `
+<strong>Structure + Structure</strong><br>
+<em>Guide Kin: Structure</em><br><br>
+
+You may express affection by creating arrangements that people can depend on. Clear responsibilities, familiar places and shared routines may help you feel that a connection has a reliable foundation.
 
 <br><br>
 
-A structure can itself be part of a larger structure.
+A useful arrangement can become difficult when it is treated as an unchangeable condition of the bond. You may preserve a rule after its purpose has been lost, or feel anxious when an established pattern changes.
 
-Components that together form a particular arrangement can, as a whole, in turn form a component within another arrangement.
+<br><br>
 
-You can recognize this when separate components together form a unit that itself forms part of a larger constructed whole.
+With Structure as your guide, look at how the elements of a relationship are arranged and whom they serve. Stability can be cultivated through agreements that are reliable yet responsive to the needs of those involved.
 `,
 
-2: `
-Structure + Manifestation
+  2: `
+<strong>Structure + Manifestation</strong><br>
+<em>Guide Kin: Manifestation</em><br><br>
+
+You may appreciate seeing a shared arrangement become something concrete, such as a functioning household or an organised project. Bringing order into practice can be a tangible expression of care.
 
 <br><br>
 
-A structure does not have to be fully visible in what manifests.
+You may mistake the visible success of an arrangement for evidence that everyone within it is satisfied. A well-organised outcome can conceal needs that the structure does not accommodate.
 
-What is concretely observable can make certain aspects of a structure visible without fully representing that structure.
+<br><br>
 
-You can recognize this when you can identify something of the structure from what is visible but cannot infer every component or connection from it.
+Manifestation guides Structure by drawing attention to what an arrangement actually produces in people's lives. Observing its practical effects offers a reason to maintain what helps and revise what no longer serves its purpose.
 `,
 
-3: `
-Structure + Source
+  3: `
+<strong>Structure + Source</strong><br>
+<em>Guide Kin: Source</em><br><br>
+
+You may be attentive to the foundations that support a shared way of life. Understanding why an agreement or custom first developed can help you appreciate the needs it was intended to meet.
 
 <br><br>
 
-It is not always possible to determine from the structure of something where it originated.
+You might continue organising a connection around an earlier necessity even when that necessity has changed. Conversely, you may introduce a new structure without considering what it will need in order to survive.
 
-A particular structure can occur with different origins, so structure and source cannot necessarily be inferred from one another.
+<br><br>
 
-You can recognize this when you can examine the structure of something but need additional information to determine where it came from.
+Source guides Structure by bringing you back to the conditions that nourish an arrangement. Remembering its purpose can help you create a framework that supports people rather than asking them to maintain it for its own sake.
 `,
 
-4: `
-Structure + Energy
+  4: `
+<strong>Structure + Energy</strong><br>
+<em>Guide Kin: Energy</em><br><br>
+
+You may enjoy giving shape to the enthusiasm of a shared undertaking. A plan or fair distribution of responsibilities can make it possible for several people to contribute their strengths.
 
 <br><br>
 
-A structure can remain intact while the amount of energy transferred or converted within it changes.
+When an arrangement demands more effort than participants can offer, you might try to enforce its form rather than acknowledge exhaustion. Structure alone cannot supply the vitality needed to sustain it.
 
-The arrangement of components and the amount of energy transferred or converted within the system are different properties of that system.
+<br><br>
 
-You can recognize this when a system retains the same structure while at different times receiving, transferring, or converting different amounts of energy.
+Energy guides Structure by inviting you to consider the actual capacity behind an arrangement. Allowing for recovery, changing levels of enthusiasm and different strengths makes a framework more supportive and sustainable.
 `,
 
-5: `
-Structure + Flow
+  5: `
+<strong>Structure + Flow</strong><br>
+<em>Guide Kin: Flow</em><br><br>
+
+You may recognise value in a relationship that has both continuity and the ability to adapt. A dependable routine can provide an anchor from which new experiences develop.
 
 <br><br>
 
-Different flows can occur within the same structure.
+When the pace of life changes, you might find it difficult to let an established arrangement change with it. You may defend a form that interrupts the very activity it was meant to enable.
 
-What is moved or passed on within a structure can change without the arrangement and connections of its components necessarily changing as a result.
+<br><br>
 
-You can recognize this when the same network carries different flows at different times while its connections remain the same.
+Flow guides Structure by revealing where movement encounters resistance. Adjusting the arrangement to changing circumstances can preserve its underlying function without requiring every part to remain in the same position.
 `
 
-  },
+},
 
 ix: {
 
- 1: `
-Consciousness + Consciousness
+  1: `
+<strong>Consciousness + Consciousness</strong><br>
+<em>Guide Kin: Consciousness</em><br><br>
+
+You may value the quiet intimacy of being fully present with another person. Observing an experience as it happens can allow you to notice subtle changes in your own feelings and in the quality of attention between you.
 
 <br><br>
 
-What is consciously experienced can itself become an object of consciousness again.
+The effort to remain aware can become a form of distance if you monitor every reaction instead of living the moment. You might also assume that greater self-awareness gives you complete understanding of another person.
 
-You can be conscious of an experience, thought, or perception and additionally notice that you are conscious of it.
+<br><br>
 
-You can recognize this when you notice something and then notice that you are conscious of having noticed it.
+With Consciousness as your guide, let awareness include both observation and participation. A connection can reveal itself through ordinary presence without needing to be continually analysed.
 `,
 
-2: `
-Consciousness + Truth
+  2: `
+<strong>Consciousness + Reflection</strong><br>
+<em>Guide Kin: Reflection</em><br><br>
+
+You may become aware of aspects of yourself through the way an encounter affects you. A strong response can bring a previously unnoticed assumption or vulnerability into attention.
 
 <br><br>
 
-Consciously experiencing something does not make what is experienced true.
+You might interpret that awareness as proof that the outside situation has the meaning you recognise within yourself. The fact that something awakens a memory does not establish another person's motive.
 
-A conscious perception, memory, or interpretation can correspond with reality without this being guaranteed by its conscious presence alone.
+<br><br>
 
-You can recognize this when you consciously perceive or assume something but later discover that it was different from what you thought.
+Reflection guides Consciousness by inviting you to examine what your response reveals without reducing the encounter to that response. You can deepen self-awareness while remaining receptive to what exists independently of your interpretation.
 `,
 
-3: `
-Consciousness + Information
+  3: `
+<strong>Consciousness + Information</strong><br>
+<em>Guide Kin: Information</em><br><br>
+
+You may notice how understanding a fact or hearing another person's account changes your experience of a situation. Learning can deepen the quality of attention you bring to a connection.
 
 <br><br>
 
-What is consciously noticed does not have to include all available information.
+You may assume that because you are aware of a feeling, your interpretation of its cause is also accurate. A confident inner impression may require factual clarification.
 
-Information can be present or accessible without being part of what someone consciously notices at that moment.
+<br><br>
 
-You can recognize this when information was already present before you, but you only consciously notice it later.
+Information guides Consciousness by bringing observable details into dialogue with your awareness. Distinguishing what you notice from what you infer can help you stay present without mistaking subjective certainty for complete knowledge.
 `,
 
-4: `
-Consciousness + Boundaries
+  4: `
+<strong>Consciousness + Boundaries</strong><br>
+<em>Guide Kin: Boundaries</em><br><br>
+
+You may be sensitive to the way your awareness changes when you are close to someone. Their emotions and expectations can easily become part of what occupies your attention.
 
 <br><br>
 
-Becoming conscious of something does not mean that its boundaries are also fully recognized.
+Being receptive may make it difficult to distinguish what you are experiencing yourself from what you understand about another person. You might also withdraw in an effort to remain unaffected.
 
-You can consciously perceive something without recognizing precisely where it ends or where something else begins.
+<br><br>
 
-You can recognize this when you notice that something is present but cannot yet clearly indicate where its boundary lies.
+Boundaries guide Consciousness by preserving the distinction between two people's experiences. You can be present to someone's feelings without having to take ownership of them, making room for compassion alongside self-awareness.
 `,
 
-5: `
-Consciousness + Relationship
+  5: `
+<strong>Consciousness + Relationship</strong><br>
+<em>Guide Kin: Relationship</em><br><br>
+
+You may discover aspects of your awareness through the ongoing presence of someone you trust. A relationship can reveal how your thoughts, emotions and attention change over time.
 
 <br><br>
 
-Being conscious of separate things does not mean that their relationship is also consciously recognized.
+You may become so attentive to yourself within the connection that the other person feels observed rather than encountered. An insight into a pattern does not necessarily change it by itself.
 
-You can consciously perceive multiple things without noticing how they relate to one another.
+<br><br>
 
-You can recognize this when you were already conscious of two events or circumstances but only later notice how they relate to one another.
+Relationship guides Consciousness by encouraging awareness to enter the shared experience. Expressing what you notice, listening to the other person and making room for mutual adjustment can turn insight into a more considerate way of relating.
 `
 
-  },
+},
 
 men: {
 
-1: `
-Perspective + Perspective
+  1: `
+<strong>Perspective + Perspective</strong><br>
+<em>Guide Kin: Perspective</em><br><br>
+
+You may be drawn to connections in which different viewpoints can be explored freely. Considering how a shared experience appears from several positions can make an encounter intellectually and emotionally meaningful.
 
 <br><br>
 
-The same thing can be considered from multiple perspectives.
+You may continue stepping back to gain more perspective even when what is needed is direct participation. A broad interpretation may also obscure a detail that matters deeply to the person experiencing it.
 
-A change in point of view can make different aspects visible without the thing being considered itself having to change.
+<br><br>
 
-You can recognize this when you look at the same situation from a different position and thereby notice something that was not visible from your previous point of view.
+With Perspective as your guide, remember that no viewpoint provides the whole experience. Moving between distance and involvement can help you appreciate differences without deciding that one position alone reveals the complete meaning.
 `,
 
-2: `
-Perspective + Coherence
+  2: `
+<strong>Perspective + Coherence</strong><br>
+<em>Guide Kin: Coherence</em><br><br>
+
+You may find satisfaction in understanding how distinct experiences fit within a larger setting. When people disagree, you may notice connections between their viewpoints that each person has difficulty seeing.
 
 <br><br>
 
-From a single perspective, not all coherence between components has to be visible.
+The desire to reconcile perspectives can lead you to overlook genuinely incompatible accounts or to invent a connection that would make them fit. Understanding a difference does not require resolving it.
 
-A point of view can make certain connections between components visible without thereby revealing every existing connection.
+<br><br>
 
-You can recognize this when, from a different point of view, you notice a connection between components that you had not seen from the previous point of view.
+Coherence guides Perspective by asking which relationships between viewpoints are supported and which remain uncertain. A broader understanding can make room for several positions without insisting that they all form a single explanation.
 `,
 
-3: `
-Perspective + Imagination
+  3: `
+<strong>Perspective + Imagination</strong><br>
+<em>Guide Kin: Imagination</em><br><br>
+
+You may use imagination to look beyond the viewpoint immediately available to you. Imagining alternative circumstances can help you approach a person's actions with curiosity rather than immediate judgement.
 
 <br><br>
 
-From different perspectives, different possibilities can become imaginable.
+A vivid imagined explanation can become so compelling that you stop asking whether it matches the situation. You might fill in another person's viewpoint with details from your own experience.
 
-A different point of view can give rise to imagining possibilities that were not previously present in the conception.
+<br><br>
 
-You can recognize this when you look at a situation from a different position and can thereby imagine a different possible course.
+Imagination guides Perspective by opening alternatives rather than establishing conclusions. Treating imagined viewpoints as possibilities to explore can make your understanding of another person both more generous and more accurate.
 `,
 
-4: `
-Perspective + Interaction
+  4: `
+<strong>Perspective + Interaction</strong><br>
+<em>Guide Kin: Interaction</em><br><br>
+
+You may enjoy discovering new viewpoints through direct encounters with people whose habits, skills or circumstances differ from yours. Shared activity can make an otherwise abstract difference understandable.
 
 <br><br>
 
-A perspective can change through what happens during an interaction.
+You might believe that observing from a distance offers enough insight into what another person experiences. At other times, your participation may be so shaped by your initial viewpoint that you overlook the feedback you receive.
 
-The response or input of another person can give rise to considering the same thing from a different point of view.
+<br><br>
 
-You can recognize this when, after a conversation or encounter, you look at something from a different point of view than you did before.
+Interaction guides Perspective by allowing actual responses to revise how you understand a situation. Participating, listening and adjusting can reveal aspects of a person's position that cannot be seen from observation alone.
 `,
 
-5: `
-Perspective + Expression
+  5: `
+<strong>Perspective + Expression</strong><br>
+<em>Guide Kin: Expression</em><br><br>
+
+You may appreciate the ways people reveal their viewpoints through their language, creativity and personal style. Their expression may give you access to a perspective you had not considered.
 
 <br><br>
 
-From different perspectives, the same thing can be expressed in different ways.
+You may focus on analysing what an expression indicates without recognising that the person simply wants to share an experience. Likewise, leaving your own viewpoint unexpressed can create unnecessary distance.
 
-The point of view from which something is considered can influence which aspects of it come forward in an expression.
+<br><br>
 
-You can recognize this when two people describe the same event but emphasize different aspects of it from their different points of view.
+Expression guides Perspective by inviting viewpoints into a communicable form. Sharing how something appears to you and asking how it appears to someone else can turn differences in perception into opportunities for connection.
 `
 
-  },
+},
 
 cib: {
 
-1: `
-Trace + Trace
+  1: `
+<strong>Trace + Trace</strong><br>
+<em>Guide Kin: Trace</em><br><br>
+
+You may experience a strong connection to the impressions that accumulate through repeated encounters. Familiar gestures, remembered conversations and small shared traditions can make a bond meaningful long after individual moments have passed.
 
 <br><br>
 
-An existing trace can itself become part of what later remains as a trace.
+You might interpret a present encounter exclusively through what earlier ones left behind. A trace of past harm or happiness may influence your expectations without fully explaining what is happening now.
 
-What has remained of something can later be copied, described, or incorporated into something that is itself preserved.
+<br><br>
 
-You can recognize this when an old text, image, or find is copied or described and that copy or description is later preserved in turn.
+With Trace as your guide, consider how the impressions you carry relate to the impressions you are currently creating. Acknowledging what remains allows you to honour a shared history without requiring it to determine the next encounter.
 `,
 
-2: `
-Trace + Essence
+  2: `
+<strong>Trace + Essence</strong><br>
+<em>Guide Kin: Essence</em><br><br>
+
+You may search the memories of a person or relationship for qualities that remain recognisable even as circumstances change. A seemingly small recollection can carry the feeling of something deeply meaningful.
 
 <br><br>
 
-A trace does not have to contain everything that was essential to that from which it remained.
+You may confuse one memorable impression with the essence of the person who left it. Someone can have qualities that were never visible in the experiences you shared, and their life may continue to change.
 
-What is preserved can make certain characteristics recognizable without thereby fully representing what essentially made the original what it was.
+<br><br>
 
-You can recognize this when a photograph, text, or memory preserves something of someone or something but does not necessarily fully represent what that person or thing essentially was.
+Essence guides Trace by inviting you to distinguish an enduring significance from the particular memory through which you recognise it. You can cherish what remains without making a trace the complete definition of another person.
 `,
 
-3: `
-Trace + Potential
+  3: `
+<strong>Trace + Potential</strong><br>
+<em>Guide Kin: Potential</em><br><br>
+
+You may be reminded of unexplored possibilities by the things earlier encounters have left behind. An abandoned idea or a remembered act of courage may invite you to consider a new way of connecting or creating.
 
 <br><br>
 
-It is not necessarily possible to infer from a trace all the possibilities that were present before it arose.
+You might expect an earlier possibility to remain available simply because its impression is strong. Circumstances and people may have developed in a different direction since the original encounter.
 
-What remains of what actually happened does not have to contain traces of possibilities that were not realized.
+<br><br>
 
-You can recognize this when a choice that was made has been recorded, while the record itself does not automatically reveal what other choices were possible at that moment.
+Potential guides Trace by asking what can truly grow from what remains now. Rather than attempting to restore the past, you can learn from its influence and explore possibilities that fit the present.
 `,
 
-4: `
-Trace + Value
+  4: `
+<strong>Trace + Value</strong><br>
+<em>Guide Kin: Value</em><br><br>
+
+You may attach meaning to what people leave in your life, whether a skill you learned, an object they gave you or a change in how you understand yourself. These traces can help you appreciate the contributions that shaped your experience.
 
 <br><br>
 
-The fact that something has been preserved as a trace does not automatically determine what value it has.
+Keeping a reminder may sometimes feel like an obligation to the person or experience associated with it. You might preserve something despite no longer finding meaning in it.
 
-The same trace can be valued differently in different contexts without the trace itself changing as a result.
+<br><br>
 
-You can recognize this when a single preserved sentence, photograph, or object has more value to you than a much larger amount of other preserved material.
+Value guides Trace by inviting you to consider what an impression is worth to you today. The significance of an encounter need not depend on retaining every trace it left, and appreciation can exist alongside release.
 `,
 
-5: `
-Trace + Life Path
+  5: `
+<strong>Trace + Life Path</strong><br>
+<em>Guide Kin: Life Path</em><br><br>
+
+You may understand your own development through the lasting effects of people you have met and decisions you have made. Recognising these influences can bring a sense of continuity between different periods of your life.
 
 <br><br>
 
-A trace from an earlier moment can later become part of a life path again.
+You may assume that a noticeable impression must continue to direct your journey. Some experiences remain meaningful even when the path they once suggested is no longer appropriate.
 
-What has been preserved can be encountered or used again at a later moment and thereby become part of a new event within that life's course.
+<br><br>
 
-You can recognize this when you find an old letter or photograph again years later and that rediscovery itself becomes part of the further course of your life.
+Life Path guides Trace by placing what remains within the wider course of your life. You can acknowledge the consequences and gifts of earlier encounters while choosing how they inform the direction you take next.
 `
 
-  },
+},
 
 caban: {
 
-1: `
-Manifestation + Manifestation
+  1: `
+<strong>Manifestation + Manifestation</strong><br>
+<em>Guide Kin: Manifestation</em><br><br>
+
+You may feel affection particularly clearly when it takes concrete form. A visit, a shared undertaking or an offered act of assistance can communicate care in a way that feels directly recognisable.
 
 <br><br>
 
-The same thing can manifest in more than one way.
+You may expect every sincere intention to produce visible evidence, or compare the significance of connections through their tangible results. Some forms of care become apparent only over time.
 
-One concrete appearance does not exclude the possibility that the same thing can also become visible or noticeable in another concrete form.
+<br><br>
 
-You can recognize this when the same phenomenon manifests differently at different times or under different circumstances.
+With Manifestation as your guide, pay attention to the actual experiences your actions create. Recognising concrete contributions can deepen appreciation without requiring every feeling to prove itself through an observable achievement.
 `,
 
-2: `
-Manifestation + Source
+  2: `
+<strong>Manifestation + Source</strong><br>
+<em>Guide Kin: Source</em><br><br>
+
+You may appreciate discovering what makes a visible result possible. A shared meal, a completed project or a moment of comfort may lead you to recognise the quiet care and resources that helped bring it about.
 
 <br><br>
 
-It is not always possible to determine from a manifestation where it originated.
+You might focus so strongly on an outcome that you overlook the person who supported its beginning. Alternatively, you may attribute a manifestation to one familiar source when several circumstances contributed to it.
 
-The same kind of concrete appearance can arise from different sources without the appearance itself directly revealing which source preceded it.
+<br><br>
 
-You can recognize this when you observe something concrete but cannot determine from that appearance alone what it originated from.
+Source guides Manifestation by drawing attention to the nourishment behind what has taken form. Recognising those foundations can help you express gratitude and sustain the conditions from which meaningful contributions arise.
 `,
 
-3: `
-Manifestation + Energy
+  3: `
+<strong>Manifestation + Energy</strong><br>
+<em>Guide Kin: Energy</em><br><br>
+
+You may enjoy bringing intentions into practice through active participation. A tangible contribution can feel especially meaningful when it carries the vitality and enthusiasm of those involved.
 
 <br><br>
 
-What manifests does not automatically fully reveal what energy is present or being transferred.
+The wish to make something happen may lead you to continue exerting yourself after your capacity has declined. You might also judge a person's care by the visible amount of effort they can offer.
 
-The same kind of concrete appearance can occur under different energetic conditions without the difference being directly apparent from the appearance itself.
+<br><br>
 
-You can recognize this when a phenomenon is observable but measurements are needed to determine how much energy is present or being transferred.
+Energy guides Manifestation by asking what strength is actually available to bring something into being. Respecting everyone's capacity allows realised intentions to express care without depending on exhaustion or pressure.
 `,
 
-4: `
-Manifestation + Flow
+  4: `
+<strong>Manifestation + Flow</strong><br>
+<em>Guide Kin: Flow</em><br><br>
+
+You may recognise the gradual way a connection comes into visible form. Repeated conversations, changes in routine or moments of spontaneous cooperation can build into something meaningful without being planned in advance.
 
 <br><br>
 
-A manifestation does not have to make the full course of a flow visible.
+You might try to hold on to the form an experience has taken, even when the process that produced it is changing. A particular outcome does not guarantee that the same form will continue to fit.
 
-A momentary appearance can be part of an ongoing flow without that entire course being visible in the appearance.
+<br><br>
 
-You can recognize this when you see one moment of a flow but do not necessarily know from that alone how it proceeded before or how it continues afterward.
+Flow guides Manifestation by reminding you that tangible reality is also in motion. Appreciating what has become present while allowing it to develop further can make a shared experience feel less constrained.
 `,
 
-5: `
-Manifestation + Structure
+  5: `
+<strong>Manifestation + Structure</strong><br>
+<em>Guide Kin: Structure</em><br><br>
+
+You may express affection by turning an intention into something reliable. Organising a meeting, preparing resources or clarifying responsibility can give care a practical form.
 
 <br><br>
 
-What manifests concretely can be part of a larger structure.
+A wish to achieve a visible result may lead you to overlook the arrangement needed to sustain it. You may create something meaningful that becomes difficult to maintain because the responsibilities were never shared.
 
-An observable appearance can form one component within an arrangement without itself encompassing the complete structure.
+<br><br>
 
-You can recognize this when something that is concretely present forms one component of a larger structured whole.
+Structure guides Manifestation by supporting the conditions in which a realised intention can continue to function. A thoughtful framework allows practical care to be experienced repeatedly without requiring one person to hold everything together.
 `
 
-  },
+},
 
 etznab: {
 
-1: `
-Truth + Truth
+  1: `
+<strong>Reflection + Reflection</strong><br>
+<em>Guide Kin: Reflection</em><br><br>
+
+You may feel especially connected to experiences that reveal something previously unnoticed about yourself. Another person's presence can invite you to recognise the ways you respond, expect, protect or offer affection.
 
 <br><br>
 
-Multiple true statements can be true at the same time without saying the same thing.
+It can be tempting to view every encounter as a message about your inner life. Searching for yourself in everything may prevent you from noticing who another person actually is.
 
-The fact that one statement is true does not exclude another non-contradictory statement from also being true.
+<br><br>
 
-You can recognize this when two different statements about the same thing are both correct, but each describes something different about it.
+With Reflection as your guide, consider your reactions while also recognising the independence of the situation that evoked them. Acknowledging both what you bring and what others bring can create a more honest form of understanding.
 `,
 
-2: `
-Truth + Information
+  2: `
+<strong>Reflection + Information</strong><br>
+<em>Guide Kin: Information</em><br><br>
+
+You may wish to understand why certain encounters affect you so strongly. Learning what actually happened or hearing another person's account can change how you interpret your own response.
 
 <br><br>
 
-What is true does not have to be fully present in the available information.
+You may draw a conclusion from a familiar feeling before establishing whether the circumstances support it. An uncomfortable conversation can awaken an old association without sharing its original cause.
 
-Available information can be correct without encompassing everything that is true about something.
+<br><br>
 
-You can recognize this when new information becomes available about something that was already true before that information became available.
+Information guides Reflection by offering details against which an interpretation can be considered. Clarifying events and checking assumptions can help you learn from your response without treating emotional resonance as proof of what another person intended.
 `,
 
-3: `
-Truth + Boundaries
+  3: `
+<strong>Reflection + Boundaries</strong><br>
+<em>Guide Kin: Boundaries</em><br><br>
+
+You may notice that different encounters awaken different parts of your inner experience. Sometimes looking at what happened helps you recognise a need for greater space, clearer consent or a limit you had not previously expressed.
 
 <br><br>
 
-A true statement can be valid only within certain boundaries.
+Self-examination can become excessive if you use it to excuse harmful behaviour or assume responsibility for everything that occurs. Understanding your response does not remove another person's responsibility for their actions.
 
-What is true under certain conditions does not have to be true outside those conditions as well.
+<br><br>
 
-You can recognize this when a statement is correct within the conditions to which it applies, but cannot automatically be applied to other conditions.
+Boundaries guide Reflection by distinguishing your experience from what belongs to someone else. Recognising where your responsibility begins and ends can make self-understanding supportive rather than self-blaming.
 `,
 
-4: `
-Truth + Relationship
+  4: `
+<strong>Reflection + Relationship</strong><br>
+<em>Guide Kin: Relationship</em><br><br>
+
+You may find that your closest relationships reveal aspects of yourself that are less visible in other settings. Shared history can make both familiar and unexpected responses especially meaningful.
 
 <br><br>
 
-The fact that something is true about separate things does not mean that their relationship to each other has thereby been established.
+A relationship may remind you of an earlier bond, leading you to respond to similarities rather than the person before you. You might seek confirmation of a familiar pattern without noticing how the relationship has changed.
 
-True statements about separate elements can exist without it automatically following how those elements relate to one another.
+<br><br>
 
-You can recognize this when you know several facts, but from those facts alone cannot yet determine whether or how they are connected.
+Relationship guides Reflection by grounding self-understanding in mutual experience over time. Speaking about what you notice and listening to the other person's account can help both of you recognise the present connection on its own terms.
 `,
 
-5: `
-Truth + Consciousness
+  5: `
+<strong>Reflection + Consciousness</strong><br>
+<em>Guide Kin: Consciousness</em><br><br>
+
+You may become curious about the moment in which an encounter begins to feel personally significant. Observing how a thought, memory or emotion develops can help you recognise what your response reveals about you.
 
 <br><br>
 
-Something can be true without anyone being conscious of it.
+You may become so occupied with examining the meaning of your reaction that you lose contact with the feeling itself. Reflection does not require every experience to be interpreted immediately.
 
-What is actually the case does not have to be consciously known in order to be true.
+<br><br>
 
-You can recognize this when you discover something that was already the case before you became conscious of it.
+Consciousness guides Reflection by inviting you to remain present before drawing conclusions. Giving yourself time to notice an experience as it unfolds can make later understanding more thoughtful and less dependent on an automatic interpretation.
 `
 
-  },
+},
 
 cauac: {
 
-1: `
-Coherence + Coherence
+  1: `
+<strong>Coherence + Coherence</strong><br>
+<em>Guide Kin: Coherence</em><br><br>
+
+You may find meaning in the ways distinct aspects of a shared life support one another. A conversation, an action and a change of circumstance can together reveal a pattern that gives a connection depth.
 
 <br><br>
 
-Separate forms of coherence can themselves be part of a larger coherence.
+You might become attached to an interpretation that makes everything appear connected. When an experience does not fit, you may feel pressure to incorporate it rather than allow it to remain uncertain.
 
-Components that are connected within separate wholes can also have connections with components of other wholes.
+<br><br>
 
-You can recognize this when coherence exists within different groups and connections between those groups are also present.
+With Coherence as your guide, explore which connections can be recognised without forcing agreement among all details. A meaningful whole can include independent parts, unresolved questions and changes in understanding.
 `,
 
-2: `
-Coherence + Imagination
+  2: `
+<strong>Coherence + Imagination</strong><br>
+<em>Guide Kin: Imagination</em><br><br>
+
+You may enjoy discovering possible connections between experiences that initially seem unrelated. Imagining a larger pattern can help you approach a complicated situation with new curiosity.
 
 <br><br>
 
-An existing coherence does not have to include all the connections you can imagine.
+You may also create a compelling explanation that links events more closely than the evidence allows. A story may have emotional significance even when it does not accurately describe how those events are connected.
 
-Connections between components can be imagined without those connections thereby actually being present within the whole.
+<br><br>
 
-You can recognize this when you can imagine a connection between things without thereby already knowing whether that connection actually exists.
+Imagination guides Coherence by generating possibilities that can be examined rather than conclusions that must be defended. Creative exploration can make complex experiences understandable while preserving space for facts that challenge the pattern.
 `,
 
-3: `
-Coherence + Interaction
+  3: `
+<strong>Coherence + Interaction</strong><br>
+<em>Guide Kin: Interaction</em><br><br>
+
+You may notice how a relationship is shaped by the ongoing responses of both people rather than by individual intentions alone. Seeing how actions influence each other can help you recognise patterns of cooperation or difficulty.
 
 <br><br>
 
-Coherence between components does not require those components to interact directly with each other.
+You may try to explain a shared problem through a model that leaves out one person's actual experience. A pattern observed from outside cannot fully replace the contributions of those living it.
 
-Components can be connected within the same whole without a direct interaction taking place between those components themselves.
+<br><br>
 
-You can recognize this when two components are connected within the same whole but do not directly interact with each other.
+Interaction guides Coherence by allowing the relationship between parts to become visible through actual exchange. Listening, responding and observing what changes can help you understand a shared pattern without assuming it is fixed.
 `,
 
-4: `
-Coherence + Expression
+  4: `
+<strong>Coherence + Expression</strong><br>
+<em>Guide Kin: Expression</em><br><br>
+
+You may feel drawn to communicating how different aspects of a complicated experience belong together. Finding words or images for a pattern can help another person understand what you have been trying to convey.
 
 <br><br>
 
-Not all coherence within a whole has to come forward in an expression.
+The wish to present a coherent account may cause you to leave out details that do not fit neatly. Feelings may be mixed, and an honest expression does not have to explain every one of them.
 
-An expression can represent certain connections between components without thereby expressing all the existing coherence.
+<br><br>
 
-You can recognize this when you describe a coherent whole and mention some of the connections within it while others do not appear in the description.
+Expression guides Coherence by bringing connections into a form that others can consider and question. Sharing a pattern as your present understanding rather than an unquestionable conclusion allows it to develop through conversation.
 `,
 
-5: `
-Coherence + Perspective
+  5: `
+<strong>Coherence + Perspective</strong><br>
+<em>Guide Kin: Perspective</em><br><br>
+
+You may see how separate parts of an experience become connected when viewed from a particular scale. Changing your position can reveal an order that was difficult to recognise up close.
 
 <br><br>
 
-The same coherence can be considered differently from different perspectives.
+You may assume that a broad pattern explains what individual participants experience, overlooking details that do not fit the larger picture. Different scales can reveal different relationships.
 
-Which connections within a coherence are considered can vary depending on the chosen point of view, while the connections themselves can remain the same.
+<br><br>
 
-You can recognize this when two people view the same coherent whole from different positions and do not necessarily notice the same connections within it.
+Perspective guides Coherence by reminding you to examine a meaningful whole from more than one position. Moving between local details and the wider context can support a pattern that remains open to correction rather than dependent on a single viewpoint.
 `
 
-  },
+},
 
 ahau: {
 
-1: `
-Essence + Essence
+  1: `
+<strong>Essence + Essence</strong><br>
+<em>Guide Kin: Essence</em><br><br>
+
+You may feel a deep appreciation for what remains significant in a connection beyond its changing forms. The quiet recognition of another person's presence may matter more to you than what they accomplish or provide.
 
 <br><br>
 
-No single characteristic has to fully determine what essentially makes something what it is.
+The wish to recognise what is essential can lead you to hold on to a fixed idea of yourself or someone else. No single description needs to represent every way a person may exist or develop.
 
-Multiple characteristics can be essential together without any one of them individually representing the complete essence.
+<br><br>
 
-You can recognize this when several characteristics are essential to something, while none of them individually represents what the whole essentially is.
+With Essence as your guide, allow fundamental significance to reveal itself through different experiences. Appreciating what matters deeply does not require a connection to remain unchanged.
 `,
 
-2: `
-Essence + Potential
+  2: `
+<strong>Essence + Potential</strong><br>
+<em>Guide Kin: Potential</em><br><br>
+
+You may sense that the important qualities of a person can unfold in ways not yet visible. Encouraging those possibilities can feel like honouring something that already matters about them.
 
 <br><br>
 
-What something essentially is does not necessarily coincide with everything it could become or do.
+You may assume that a particular future must express someone's true nature, or that a possibility is meaningful only if it reveals an enduring quality. People can also explore interests without making them defining characteristics.
 
-Something can have multiple possibilities without each possibility individually determining what it essentially is.
+<br><br>
 
-You can recognize this when something has multiple possibilities, while what it essentially is does not coincide with all of those possibilities.
+Potential guides Essence by opening space for development without predetermining its form. Recognising what is fundamental can coexist with curiosity about the surprising ways it might be expressed.
 `,
 
-3: `
-Essence + Value
+  3: `
+<strong>Essence + Value</strong><br>
+<em>Guide Kin: Value</em><br><br>
+
+You may be especially moved by recognition that reaches beyond outward achievement. A person's quiet presence, sincerity or distinctive quality can be meaningful to you even when it receives little recognition elsewhere.
 
 <br><br>
 
-What something essentially is does not automatically determine the value assigned to it.
+You might expect others to assign the same value to what feels essential to you. Differences in appreciation can become painful when they are interpreted as denial of a deeper significance.
 
-An essential characteristic can have different value in different contexts without thereby ceasing to be essential.
+<br><br>
 
-You can recognize this when the same essential characteristic is valued differently in different situations.
+Value guides Essence by inviting you to distinguish what matters fundamentally from the way it is valued in different circumstances. You can honour your deepest priorities without requiring everyone else to experience them in the same way.
 `,
 
-4: `
-Essence + Life Path
+  4: `
+<strong>Essence + Life Path</strong><br>
+<em>Guide Kin: Life Path</em><br><br>
+
+You may appreciate the continuity of a person's character through the various stages of life. Recognising what remains meaningful as their circumstances change can deepen your sense of connection.
 
 <br><br>
 
-What essentially makes something what it is does not have to change with every change in its life path.
+You might expect someone to preserve an earlier expression of their essence throughout their life. A new direction may then appear inconsistent with who you believed them to be.
 
-A course of life can include different events and changes while certain essential characteristics remain.
+<br><br>
 
-You can recognize this when someone's circumstances and course of life change considerably while certain essential characteristics of that person remain recognizable.
+Life Path guides Essence by showing that enduring significance can take new forms as a journey unfolds. Allowing yourself and others to change can be a way of recognising what matters rather than abandoning it.
 `,
 
-5: `
-Essence + Trace
+  5: `
+<strong>Essence + Trace</strong><br>
+<em>Guide Kin: Trace</em><br><br>
+
+You may find that a small memory or lasting impression reveals something deeply meaningful about a past encounter. What remains can help you recognise why a connection mattered beyond its visible circumstances.
 
 <br><br>
 
-Not everything that is essential has to leave a lasting trace.
+You may search for evidence that something significant existed, wondering whether its meaning was real if few traces remain. Yet not every essential quality becomes a lasting record, and a trace alone cannot contain the whole experience.
 
-The fact that an essential characteristic can no longer be recognized in a trace later does not mean that it was not essential before.
+<br><br>
 
-You can recognize this when something that was essentially present earlier can no longer be found in a recognizable trace later.
+Trace guides Essence by offering glimpses of what once became recognisable. You can appreciate those impressions without demanding that they capture everything that mattered, allowing the significance of an experience to remain even when its visible form has disappeared.
 `
 
-  }
+}
 
 };

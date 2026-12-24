@@ -1,301 +1,303 @@
 const muladharaPages_en = {
 
 1: `
-Source secretly longs for Essence.
+<strong>Source + Essence</strong><br>
+<em>Occult Kin: Essence</em><br><br>
+
+You may be drawn to moments in which something begins to exist: an idea becomes possible, someone receives the support they need, or a new direction opens. Beneath the satisfaction of initiating or nourishing something, however, there may be a deeper wish for what you bring forth to possess a meaning of its own. You may want to recognise something genuine in the things you help create, rather than simply being responsible for their beginning.
 
 <br><br>
 
-People with Source often want not only to bring something new into being, but also hope that what they bring forth will gain real meaning and become itself.
-
-Beneath their drive to initiate ideas, possibilities or developments lies a desire to create something essential that reaches beyond its initial beginning.
-
-This can express itself as a strong need to bring forth something authentic and meaningful, but also as disappointment when what they begin ultimately takes on a different form or meaning than they originally envisioned.
+This wish can make it difficult to let go when something develops differently from what you originally envisioned. You may wonder whether your contribution was worthwhile if its eventual significance is not recognisable to you. You might also search for an exceptional purpose in a beginning that is meaningful in a quieter way.
 
 <br><br>
 
+Within Soulkin, Essence is the Occult Kin of Source. It represents the deeper significance that may be sought through acts of creation and nourishment. You do not need to determine in advance what something will ultimately mean. By allowing it to develop its own character, you may discover that what makes a beginning worthwhile is not how closely its outcome resembles your intention.
 `,
 
 2: `
-Information secretly longs for Coherence.
+<strong>Information + Coherence</strong><br>
+<em>Occult Kin: Coherence</em><br><br>
+
+You may enjoy discovering a new fact, hearing another person's account or finding language for an observation that previously escaped you. Yet the satisfaction of acquiring information may be accompanied by a deeper longing to understand how the separate things you know belong together. What touches you most may be the moment when scattered details become part of a meaningful whole.
 
 <br><br>
 
-People with Information often want not only to know and understand, but also seek to see how separate pieces of information are connected.
-
-Beneath their need to recognize patterns, gather knowledge and share insights lies a desire to turn separate information into an understandable whole.
-
-This can express itself as a strong need to discover connections and find meaning, but also as difficulty letting something go while it is still unclear how all the parts fit together.
+An unanswered question can remain present in your mind long after a conversation or investigation ends. You may continue looking for additional information because you cannot yet see how the parts fit, or feel drawn towards an explanation that seems to resolve everything. The emotional relief of discovering a pattern does not, by itself, make that pattern reliable.
 
 <br><br>
 
+Within Soulkin, Coherence is the Occult Kin of Information. It symbolises the underlying desire to recognise the relationships between things that can be observed, learned and communicated. You may find greater security in an understanding that remains open to new information than in one that requires every detail to agree. Sometimes knowing where a connection is still uncertain is itself a meaningful part of understanding.
 `,
 
 3: `
-Imagination secretly longs for Truth.
+<strong>Imagination + Reflection</strong><br>
+<em>Occult Kin: Reflection</em><br><br>
+
+You may find freedom in the inner world of images, stories and possibilities that extends beyond what is immediately visible. Beneath this creative openness there may also be a wish to discover what your imagination reveals about your own experience. A dream, fictional scene or unexpected association may become meaningful because it gives a previously unrecognised feeling a form you can encounter.
 
 <br><br>
 
-People with Imagination often want not only to form new images, ideas and meanings, but also long for their inner world to connect with reality.
-
-Beneath their rich inner experience lies a need to feel that what they imagine, sense or create corresponds in some way with what is real.
-
-This can express itself as a strong need to test their ideas against reality, but also as doubt when their inner representation and reality do not correspond.
+This can make an imagined possibility feel intensely personal. You might search for its confirmation outside yourself, or become disappointed when circumstances do not resemble what you inwardly pictured. An image can reflect something important about your hopes, fears or memories without accurately describing another person or predicting what will happen.
 
 <br><br>
 
+Within Soulkin, Reflection is the Occult Kin of Imagination. It represents the possibility of meeting aspects of yourself through the inner forms you create. Rather than requiring the world to confirm your imagination, you can ask what an image helps you notice within your own experience. That distinction allows imagination to remain both expressive and exploratory, without losing its connection to lived reality.
 `,
 
 4: `
-Potential secretly longs for Manifestation.
+<strong>Potential + Manifestation</strong><br>
+<em>Occult Kin: Manifestation</em><br><br>
+
+You may feel naturally drawn to things that are still developing. An ability that has yet to emerge, an unfinished idea or the beginning of a new undertaking can awaken your curiosity. Beneath that attraction to possibility there may be a more private desire to experience what you have recognised becoming real, to see a capacity acquire a form you can encounter and share.
 
 <br><br>
 
-People with Potential often want not only to see possibilities, but also long to eventually see them reflected in reality.
-
-Beneath their sense of what could emerge lies a need to experience possibilities taking on a visible form.
-
-This can express itself as a strong need to see growth and development become real, but also as disappointment when possibilities remain present without ever finding expression.
+When possibilities remain unrealised, you may feel a particular kind of disappointment even if nothing concrete has been lost. You might invest in the promise of something long after its conditions have changed, or feel that an experience is incomplete until it produces a visible result. Not every possibility is a responsibility, and not every meaningful development needs to be brought to completion.
 
 <br><br>
 
+Within Soulkin, Manifestation is the Occult Kin of Potential. It symbolises the wish for what exists in possibility to become present within shared reality. Taking a small, feasible step can help you discover which possibilities are ready to develop. You can also recognise the value of what you have learned without requiring every possibility you encounter to become something tangible.
 `,
 
 5: `
-Energy secretly longs for Trace.
+<strong>Energy + Trace</strong><br>
+<em>Occult Kin: Trace</em><br><br>
+
+You may experience a sense of aliveness when you act, respond or set something in motion. Beneath that vitality there may be a desire for your efforts to matter beyond the moment in which you make them. You may find particular satisfaction in recognising that an encounter or contribution has left an impression which continues to exist after your immediate energy has been spent.
 
 <br><br>
 
-People with Energy often want not only to create movement and change, but also long for their efforts to leave something behind.
-
-Beneath their natural drive and need for movement lies a desire to experience that what they set in motion leaves a lasting impression.
-
-This can express itself as a strong need to have a noticeable impact, but also as frustration when much energy is invested without anything remaining noticeably different afterward.
+If nothing appears to have changed following a period of intense effort, you may feel unusually frustrated. You might expend more strength in pursuit of a lasting effect, or underestimate quieter contributions because their consequences cannot immediately be seen. Rest can then start to feel like an interruption of meaning, rather than a necessary part of sustainable activity.
 
 <br><br>
 
+Within Soulkin, Trace is the Occult Kin of Energy. It represents what may remain after the movement itself has passed. You cannot always know how your actions will be remembered or what effects they will have in another person's life. By noticing the difference between meaningful participation and the need to leave a permanent mark, you can act with vitality without making your worth dependent on the duration of your impact.
 `,
 
 6: `
-Boundaries secretly long for Perspective.
+<strong>Boundaries + Perspective</strong><br>
+<em>Occult Kin: Perspective</em><br><br>
+
+You may be especially sensitive to the distinction between what belongs within a situation and what lies outside it. Yet behind the need for clear limits there may also be a curiosity about the larger world beyond them. Once you understand where one space ends and another begins, you may want to see how the separation looks from a different position.
 
 <br><br>
 
-People with Boundaries often want not only to recognize where something ends, but also long to understand what may exist beyond that boundary.
-
-Beneath their need for clear boundaries lies a desire to view situations from a broader perspective.
-
-This can express itself as a strong need to look beyond what currently seems limited, but also as uncertainty when another perspective calls familiar boundaries into question.
+A familiar boundary can make you feel secure, while the possibility of seeing beyond it can feel equally important. You may find yourself alternating between protecting your own space and wanting to understand circumstances that challenge your established understanding. A broader viewpoint can bring insight, but it does not automatically make a personal limit unnecessary.
 
 <br><br>
 
+Within Soulkin, Perspective is the Occult Kin of Boundaries. It represents the deeper wish to understand the context in which distinctions have meaning. You can examine a boundary from another viewpoint without relinquishing your right to maintain it. Recognising that a limit can be understood in several ways may help you combine clarity about your needs with openness towards experiences that differ from your own.
 `,
 
 7: `
-Interaction secretly longs for Consciousness.
+<strong>Interaction + Consciousness</strong><br>
+<em>Occult Kin: Consciousness</em><br><br>
+
+You may learn about the world through direct contact, practical activity and the responses that arise when you participate. Beneath the enjoyment of exchange there may be a quieter desire to become aware of what those encounters actually bring about within you. An interaction can feel particularly meaningful when it reveals a feeling, a tendency or a way of responding that you had not noticed before.
 
 <br><br>
 
-People with Interaction often want not only to experience exchange, but also long to become aware of what happens within that interaction.
-
-Beneath their need for contact, exchange and mutual influence lies a desire to experience what encounters bring about in themselves and others.
-
-This can express itself as a strong need for meaningful interaction, but also as unease when much exchange takes place without it becoming clear what it actually brings about.
+If you remain active without having time to recognise what an experience means, you may feel that something is missing despite the amount of contact taking place. You might seek another encounter in the hope of gaining clarity, or expect another person's response to explain your own internal state. Constant participation does not necessarily reveal everything that is happening within you.
 
 <br><br>
 
+Within Soulkin, Consciousness is the Occult Kin of Interaction. It symbolises the deeper awareness that may develop through mutual influence. Allowing yourself time to notice what changes in your attention, emotions and understanding can make an encounter meaningful beyond its immediate result. You can value both the action itself and the awareness that emerges from participating in it.
 `,
+
 8: `
-Value secretly longs for Structure.
+<strong>Value + Structure</strong><br>
+<em>Occult Kin: Structure</em><br><br>
+
+You may have a strong appreciation for qualities that are easily overlooked: a beautiful detail, an act of care or something created with dedication. Beneath that appreciation there may be a wish to give what you value a dependable place in your life. You may want meaningful things to be supported not only by intention, but also by the way you organise your surroundings, commitments and time.
 
 <br><br>
 
-People with Value often want not only to recognize what is meaningful, but also long for what they value to have a clear and lasting place.
-
-Beneath their sense of meaning, quality and importance lies a need for a form in which value can be preserved and supported.
-
-This can express itself as a strong need to give meaningful things a solid place in their lives, but also as difficulty when existing structures no longer support what is truly valuable to them.
+You may find it particularly difficult when a routine or responsibility leaves little room for what truly matters to you. At the same time, you might preserve an arrangement because it once expressed an important value, even after it has ceased to do so. The form through which you honour something can become more important than the significance it was meant to serve.
 
 <br><br>
 
+Within Soulkin, Structure is the Occult Kin of Value. It represents the underlying desire to give significance a sustainable setting. Considering how your priorities are supported by your actual choices can help you distinguish what you appreciate from the particular arrangements you have created around it. A structure can change while the value it serves remains meaningful.
 `,
 
 9: `
-Flow secretly longs for Life Path.
+<strong>Flow + Life Path</strong><br>
+<em>Occult Kin: Life Path</em><br><br>
+
+You may be sensitive to the movement of experience: the way feelings develop, circumstances change and one moment opens into another. Beneath your ability to adapt to this movement there may be a wish to recognise how it contributes to the larger course of your life. You may feel especially fulfilled when an experience that once seemed temporary comes to have significance within your ongoing journey.
 
 <br><br>
 
-People with Flow often want not only to move with what is developing, but also long for all that movement to lead somewhere.
-
-Beneath their natural ability to let feelings, ideas and developments flow lies a need to experience that what passes is part of a larger journey.
-
-This can express itself as a strong need to experience meaning in the path they travel, but also as uncertainty when life keeps changing without it becoming clear where that movement is taking them.
+Periods of change can become unsettling when you cannot recognise where they are taking you. You might try to find a destination for every developing situation, or continue adapting to circumstances while hoping that a clear direction will eventually become apparent. Movement does not necessarily require a predetermined goal, but remaining in motion is not a substitute for making a choice.
 
 <br><br>
 
+Within Soulkin, Life Path is the Occult Kin of Flow. It represents the deeper desire for changing experiences to become part of a meaningful personal journey. You can allow life to unfold while noticing where your participation is giving it direction. Meaning can emerge through the choices you make along the way rather than requiring you to know in advance where the whole movement will lead.
 `,
 
 10: `
-Relationship secretly longs for Expression.
+<strong>Relationship + Expression</strong><br>
+<em>Occult Kin: Expression</em><br><br>
+
+You may experience meaning in sustained connection, mutual trust and the feeling that you have a place in another person's life. Beneath this appreciation of bonds there may be a more intimate wish for the connection to become recognisable through words, gestures, shared experiences or other forms of expression. You may want what is felt between people to be something that can also be openly encountered.
 
 <br><br>
 
-People with Relationship often want not only to experience connection, but also long for that connection to be expressed.
-
-Beneath their need for trust, involvement and closeness lies a desire to experience that what exists between people also becomes visible, tangible or shareable.
-
-This can express itself as a strong need to express connection and see it reflected in return, but also as uncertainty when a relationship exists without it being clear what it means to the other person.
+When affection is rarely expressed, you may begin to question whether the relationship means as much to the other person as it does to you. You might search for signs in silence or expect someone to communicate in the same manner that feels natural to you. Different forms of expression need not indicate different levels of care, although your own need for communication remains worth acknowledging.
 
 <br><br>
 
+Within Soulkin, Expression is the Occult Kin of Relationship. It symbolises the desire for a bond to acquire a form through which its meaning can be shared. By recognising how you wish to give and receive affection, you can express your needs more directly. An honest exchange can help a relationship become more visible without demanding continuous reassurance of its existence.
 `,
 
 11: `
-Expression secretly longs for Relationship.
+<strong>Expression + Relationship</strong><br>
+<em>Occult Kin: Relationship</em><br><br>
+
+You may feel a strong impulse to give form to what lives within you, whether through language, humour, music, images or everyday actions. Beneath the satisfaction of expressing yourself there may be a desire for that expression to reach another person and create a genuine connection. What matters may not be the reception of your work alone, but the feeling that someone has encountered something meaningful of you through it.
 
 <br><br>
 
-People with Expression often want not only to make visible what lives within them, but also long for their expression to create genuine connection.
-
-Beneath their need to bring ideas, feelings and experiences outward lies a desire to reach someone or something through what they express.
-
-This can express itself as a strong need to share themselves and experience connection through doing so, but also as disappointment when what they express finds no connection or remains unanswered.
+When what you share goes unanswered or is understood differently from what you intended, you may feel more isolated than the situation initially suggests. You might change the way you present yourself in order to secure closeness, or withdraw your expression because its reception felt disappointing. An incomplete meeting does not necessarily diminish the meaning of what you expressed.
 
 <br><br>
 
+Within Soulkin, Relationship is the Occult Kin of Expression. It represents the deeper wish for what becomes outwardly visible to participate in an ongoing human connection. You can share something of yourself without requiring it to guarantee intimacy. Allowing another person to respond freely helps distinguish authentic expression from the pressure to secure a bond through it.
 `,
 
 12: `
-Life Path secretly longs for Flow.
+<strong>Life Path + Flow</strong><br>
+<em>Occult Kin: Flow</em><br><br>
+
+You may be attentive to the course of your life and the ways choices, commitments and encounters shape the person you are becoming. Beneath that desire for meaningful direction there may be a longing for your journey to remain alive, responsive and open to change. You may not only want to arrive somewhere, but also to feel that you can move naturally with the experiences along the way.
 
 <br><br>
 
-People with Life Path often want not only to follow a path and develop along the way, but also long for that path to remain open to movement and change.
-
-Beneath their need to connect experiences into an ongoing journey lies a desire to move with whatever life brings along the way.
-
-This can express itself as a strong need to allow their path to develop freely, but also as unease when circumstances block their progress or life begins to flow differently from what they expected.
+When a plan becomes difficult to follow, you may feel torn between protecting the direction you have chosen and responding to what life is presently making possible. A commitment can become a source of tension when you mistake any adjustment for failure. Yet following the movement of circumstances without making deliberate choices can also leave you feeling disconnected from your own direction.
 
 <br><br>
 
+Within Soulkin, Flow is the Occult Kin of Life Path. It represents the deeper desire for movement within the course that your life takes. You can remain connected to meaningful commitments while allowing the way you fulfil them to change. A journey may retain its significance even when its pace, form or intermediate destinations differ from what you originally imagined.
 `,
 
 13: `
-Structure secretly longs for Value.
+<strong>Structure + Value</strong><br>
+<em>Occult Kin: Value</em><br><br>
+
+You may naturally notice what helps a system function: reliable arrangements, clear responsibilities and the organisation of different contributions. Beneath the satisfaction of creating order there may be a desire to know that what you maintain has genuine significance. A structure can feel particularly rewarding when its stability gives something meaningful the opportunity to endure.
 
 <br><br>
 
-People with Structure often want not only to create order and coherence, but also long for what they build to be truly meaningful.
-
-Beneath their need for organization, stability and a solid foundation lies a desire to support something that has value for themselves or others.
-
-This can express itself as a strong need to devote time and attention to what is truly meaningful, but also as doubt when a structure functions well while it is no longer clear what purpose it actually serves.
+You may become uneasy when an arrangement works well but no longer seems to support what matters to you. You might continue maintaining it because dismantling it feels wasteful, or search for greater efficiency when the deeper question concerns its purpose. Something can be well organised without being worth preserving in its existing form.
 
 <br><br>
 
+Within Soulkin, Value is the Occult Kin of Structure. It symbolises the underlying significance that may be sought through organisation and stability. By examining whom a structure serves and what it makes possible, you can distinguish an effective arrangement from a meaningful one. This can allow you to devote your capacity for building and maintaining frameworks to what you genuinely consider worthwhile.
 `,
 
 14: `
-Consciousness secretly longs for Interaction.
+<strong>Consciousness + Interaction</strong><br>
+<em>Occult Kin: Interaction</em><br><br>
+
+You may be sensitive to your own awareness and the ways attention, thought and feeling shape experience. Beneath this ability to notice there may also be a desire for something to happen through your presence, for the world to respond to you and for your understanding to be touched by what exists beyond yourself. Awareness may feel especially meaningful when it becomes part of a living exchange.
 
 <br><br>
 
-People with Consciousness often want not only to perceive what is present within themselves and their surroundings, but also long to interact with it.
-
-Beneath their need for awareness and experience lies a desire to be influenced by contact with people, ideas and circumstances, while also having an influence themselves.
-
-This can express itself as a strong need for experiences that bring their consciousness into contact with something beyond themselves, but also as a sense of separation when they perceive a great deal without truly participating in what they experience.
+If you spend much of your time observing or reflecting, you may sometimes feel distant from what you understand. You might wait for greater clarity before becoming involved, even when participation could reveal something observation alone cannot provide. Conversely, an encounter can be so absorbing that you temporarily lose sight of what you are experiencing within it.
 
 <br><br>
 
+Within Soulkin, Interaction is the Occult Kin of Consciousness. It represents the deeper wish for awareness to meet experience through mutual action and response. You do not need to understand an encounter completely before taking part in it. Moving between awareness and participation can allow understanding to grow through actual contact, while remaining attentive to your own experience and that of others.
 `,
+
 15: `
-Perspective secretly longs for Boundaries.
+<strong>Perspective + Boundaries</strong><br>
+<em>Occult Kin: Boundaries</em><br><br>
+
+You may enjoy moving between different viewpoints and seeing how a change of position transforms the meaning of what you observe. Beneath this openness to a wider view there may be a wish for clarity about where a particular perspective begins, ends and becomes relevant. You may seek a frame that helps you distinguish what matters in the present situation from everything that could potentially be considered.
 
 <br><br>
 
-People with Perspective often want not only to look from different points of view, but also long to know within what boundaries their view gains meaning.
-
-Beneath their need to look further and see the larger whole lies a desire for boundaries that make clear which part of that whole is relevant at that moment.
-
-This can express itself as a strong need to direct their view within a clear frame, but also as unease when there are so many possible perspectives that no clear boundary emerges.
+When many viewpoints appear equally possible, you may find it difficult to decide where to direct your attention. You might continue broadening the context instead of recognising the specific question that needs an answer. At other times, you may wish for a firm conclusion simply because the range of possible interpretations has become overwhelming.
 
 <br><br>
 
+Within Soulkin, Boundaries is the Occult Kin of Perspective. It symbolises the deeper desire for a position from which the wider world becomes meaningfully distinguishable. Setting an appropriate scope does not require you to deny other viewpoints. By recognising the limits of a particular view, you can use its insights without expecting it to account for every aspect of experience.
 `,
 
 16: `
-Trace secretly longs for Energy.
+<strong>Trace + Energy</strong><br>
+<em>Occult Kin: Energy</em><br><br>
+
+You may find meaning in the impressions that remain after an experience has ended: a remembered encounter, a skill acquired over time or the consequence of an action. Beneath your attention to what remains there may be a desire for it to become active again. You may hope that what has been preserved can inspire movement in the present rather than existing only as a record of what once happened.
 
 <br><br>
 
-People with Trace often want not only to preserve what experiences have left behind, but also long for what comes from the past to create movement again.
-
-Beneath their attention to memories, experiences and lasting impressions lies a desire for these not only to be preserved, but also to influence what emerges next.
-
-This can express itself as a strong need to build on previous experiences, but also as frustration when what they have learned or left behind no longer sets anything new in motion.
+A past experience can become frustrating when you cannot find a way to carry its significance forward. You may hold on to a reminder while longing for the vitality originally associated with it, or try to recreate a moment whose conditions no longer exist. The continuing meaning of a memory does not necessarily require its original intensity to return.
 
 <br><br>
 
+Within Soulkin, Energy is the Occult Kin of Trace. It symbolises the desire for what remains to become a source of renewed activity. You can ask what an impression invites you to do or understand today, rather than attempting to make the past alive in precisely the same way. A trace can contribute to new experiences without losing the significance of the experience from which it originated.
 `,
 
 17: `
-Manifestation secretly longs for Potential.
+<strong>Manifestation + Potential</strong><br>
+<em>Occult Kin: Potential</em><br><br>
+
+You may feel drawn to what has acquired a recognisable place in reality, particularly the moment when an intention becomes something that can actually be experienced. Beneath the satisfaction of realisation there may be a desire to discover what remains possible within what already exists. An outcome may feel most meaningful to you when it becomes a starting point for further development rather than merely the completion of a process.
 
 <br><br>
 
-People with Manifestation often want not only to see what has become reality, but also long to experience what possibilities still lie hidden within it.
-
-Beneath their attention to what is visibly and concretely present lies a desire for what could still emerge from it.
-
-This can express itself as a strong need to keep seeing new possibilities in what already exists, but also as dissatisfaction when reality seems to contain fewer possibilities than they had hoped.
+After bringing something into form, you may quickly begin looking for what it could become next. The actual result can feel limited when compared with the many possibilities it previously contained, and you might overlook its present worth because you are already imagining improvements. Not every realised form needs continuous expansion in order to be meaningful.
 
 <br><br>
 
+Within Soulkin, Potential is the Occult Kin of Manifestation. It symbolises the deeper wish to encounter the capacity for development within shared reality. You can appreciate something for what it has become while remaining curious about what it makes possible. Allowing a result its own period of existence can help you recognise new opportunities without making further growth a condition of satisfaction.
 `,
 
 18: `
-Truth secretly longs for Imagination.
+<strong>Reflection + Imagination</strong><br>
+<em>Occult Kin: Imagination</em><br><br>
+
+You may be attentive to what an encounter allows you to recognise about yourself, especially the ways your reactions reveal assumptions, memories or expectations. Beneath this search for understanding there may be a desire to imagine other ways of experiencing and responding. You may find particular meaning when an insight opens a possibility that was not visible within your previous interpretation.
 
 <br><br>
 
-People with Truth often want not only to see what corresponds with reality, but also long to imagine what could become possible from within that reality.
-
-Beneath their need for authenticity and correspondence lies a desire to look beyond what is presently real.
-
-This can express itself as a strong need to form new images and possibilities from reality, but also as difficulty when imagination asks them to make room for something that has not yet been confirmed by reality.
+Reflection can become restrictive when you repeatedly return to the same explanation of yourself. You might regard a familiar reaction as evidence of an unchangeable identity, or imagine a completely different version of yourself in order to escape what you have recognised. Neither an established self-image nor an imagined alternative has to represent the whole of who you are.
 
 <br><br>
 
+Within Soulkin, Imagination is the Occult Kin of Reflection. It represents the deeper wish for self-understanding to open new possibilities rather than merely confirm existing patterns. You can explore alternative ways of interpreting and responding to an experience while remaining attentive to what actually occurred. An imagined possibility may help you develop a more flexible understanding of yourself without requiring you to deny the reality from which it arose.
 `,
 
 19: `
-Coherence secretly longs for Information.
+<strong>Coherence + Information</strong><br>
+<em>Occult Kin: Information</em><br><br>
+
+You may naturally recognise connections that make a complicated situation intelligible. Beneath the satisfaction of discovering how parts belong together there may be a longing for specific observations, facts or communication that reveal the nature of those relationships. You may want more than the feeling that something fits; you may want to understand what the connection actually rests upon.
 
 <br><br>
 
-People with Coherence often want not only to experience that different parts are connected, but also long for it to become visible how that connection is structured.
-
-Beneath their need for coherence and interconnectedness lies a desire for information that makes the relationships within the whole recognizable.
-
-This can express itself as a strong need to know what is happening within a larger whole, but also as uncertainty when they experience coherence without enough information to see what it is based on.
+When an overall pattern seems convincing but individual details remain unclear, you may feel a tension between your understanding and the information available to you. You might seek only the evidence that supports the pattern, or feel unsettled whenever one observation does not appear to belong. Information that contradicts an interpretation can be just as useful as information that confirms it.
 
 <br><br>
 
+Within Soulkin, Information is the Occult Kin of Coherence. It symbolises the underlying wish to make meaningful relationships recognisable through what can be observed, communicated and examined. You can allow new details to reshape your understanding without regarding uncertainty as a loss of meaning. A coherent picture becomes more trustworthy when its relationships can be questioned as well as appreciated.
 `,
 
 20: `
-Essence secretly longs for Source.
+<strong>Essence + Source</strong><br>
+<em>Occult Kin: Source</em><br><br>
+
+You may be drawn to the significance that remains recognisable through the changing forms of people, experiences and ideas. Beneath this attention to what is essential there may be a desire to understand where that significance first received what it needed to develop. Discovering the circumstances that nourished a meaningful quality can feel like approaching something deeply personal about its existence.
 
 <br><br>
 
-People with Essence often want not only to recognize what is truly essential, but also long to experience where that essence comes from.
-
-Beneath their need for authenticity, meaning and a recognizable core lies a desire for the source from which something has been able to develop into itself.
-
-This can express itself as a strong need to return to what originally gave something meaning, but also as difficulty accepting that what is essential can change along the way and does not have to be fully explained by its origin.
+The search for an origin may become especially important when something you value changes or disappears from view. You might hope that returning to its beginning will restore the sense of meaning you once experienced, or assume that a single origin explains everything it has become. The conditions that sustain a quality today can differ from the circumstances in which it first emerged.
 
 <br><br>
 
+Within Soulkin, Source is the Occult Kin of Essence. It represents the deeper longing to recognise the nourishment from which significance has been able to develop. You can honour the origins of something essential without requiring its present meaning to depend entirely on them. Understanding how it has been sustained through change may reveal forms of support that remain available even when the original conditions cannot be recovered.
 `
 
 };
