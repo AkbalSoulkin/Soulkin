@@ -3261,6 +3261,10 @@ window.updateSoulkinCube?.(
   dayOffset - ROOT_OFFSET
 );
 
+window.updateSoulkinCycles?.(
+  dayOffset - ROOT_OFFSET
+);
+
 // Planetary cycle
 const planetDays =
   dayOffset - PLANET_ANCHOR_DAY;
