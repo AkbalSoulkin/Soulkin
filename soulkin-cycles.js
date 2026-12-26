@@ -510,7 +510,7 @@
   position: absolute;
 
   right:70px;
-  top: 160px;
+  top: 80px;
   width: 540px;
 
   z-index: 950;
@@ -1467,5 +1467,630 @@
 
     mount();
   }
+
+})();
+
+
+(() => {
+  "use strict";
+  const api=window.SoulkinCycles;
+  if(!api?.oracle || api.searchTools) return;
+  const root=daysFromCivil(-17264374702,11,14);
+  const base=root-daysFromCivil(1982,8,22);
+  const zero=daysFromCivil(0,1,1)-root;
+  const one=daysFromCivil(1,1,1)-root;
+  const mod=(a,b)=>((a%b)+b)%b;
+  function gcd(a,b){while(b)[a,b]=[b,a%b];return a}
+  const lcm=(a,b)=>a/gcd(a,b)*b;
+  const P=["01","11","10","00"];
+  const W=["0001","0011","0010","0000","01","0111","0110","0100","0101","11",
+    "1110","1100","1101","1111","10","1000","1001","1011","1010","00"];
+  const names=["Imix","Ik","Akbal","Kan","Chicchan","Cimi","Manik","Lamat","Muluc","Oc",
+    "Chuen","Eb","Ben","Ix","Men","Cib","Caban","Etznab","Cauac","Ahau"];
+  const colors={"00":"#ffe500","01":"#ed3434","10":"#3159d7","11":"#fff"};
+  const fields=["kin","tone","g","color","h1","h2"];
+  const periods={kin:260n,tone:13n,g:9n,color:4n,h1:64n};
+  const info=q=>({tone:(q-1)%13+1,sign:names[(q-1)%20],code:W[(q-1)%20]});
+  const daily=t=>{
+    const d=api.oracle.daily(t);
+    return {...d,tone:(d.kin-1)%13+1,color:P[(d.kin-1)%4]};
+  };
+
+  // ===== EXACT SEARCH =====
+
+  function floorSum(n,m,a,b){
+    let s=0n;
+    for(;;){
+      if(a>=m){s+=(n-1n)*n*(a/m)/2n;a%=m}
+      if(b>=m){s+=n*(b/m);b%=m}
+      const y=a*n+b;
+      if(y<m)return s;
+      n=y/m;b=y%m;[m,a]=[a,m];
+    }
+  }
+
+  function count(n,m,a,b,lo,hi){
+    a=mod(a,m);b=mod(b,m);
+    return floorSum(n,m,a,b+m-lo)-floorSum(n,m,a,b+m-hi);
+  }
+
+  function classes(t,locks){
+    const value=daily(t);
+    if(t<1n || fields.some(k=>locks[k]&&value[k]===null)) return null;
+    let step=1n;
+    for(const k of fields)if(locks[k]&&periods[k])step=lcm(step,periods[k]);
+    const min=locks.h1?37n:locks.h2?10n:1n;
+
+    if(!locks.h2)return {step,anchors:[mod(t,step)],min};
+
+    // Hex 2 compares its actual visible code.
+    const period=lcm(step,468n),anchors=[];
+
+    for(let i=0n;i<period/step;i++){
+      const a=t+i*step;
+      if(daily(a).h2===value.h2)anchors.push(mod(a,period));
+    }
+
+    return {step:period,anchors,min};
+  }
+
+  function side(t,step,a,C,lo,hi,dir,min){
+    let first=dir>0n?t+mod(a-t,step):t-mod(t-a,step);
+    if(first===t)first+=dir*step;
+    if(dir<0n&&first<min)return null;
+    if(dir>0n&&first<min)first+=((min-first+step-1n)/step)*step;
+
+    let N=C/gcd(C,step);
+
+    if(dir<0n){
+      const max=(first-min)/step+1n;
+      if(max<N)N=max;
+    }
+
+    if(N<=0n||!count(N,C,dir*step,first,lo,hi))return null;
+
+    let l=1n,h=N;
+
+    while(l<h){
+      const m=(l+h)/2n;
+      if(count(m,C,dir*step,first,lo,hi)>0n)h=m;
+      else l=m+1n;
+    }
+
+    return first+dir*step*(l-1n);
+  }
+
+  function bounds(row,kin){
+    if(!Number.isInteger(row)||row<0||row>=api.levels.length-1||
+       !Number.isInteger(kin)||kin<1||kin>260)return null;
+
+    const u=api.levels[row][1],c=api.levels[row+1][1];
+
+    if(u!==20n*c)return null;
+
+    return {
+      C:26n*u,
+      lo:2n*c*BigInt(kin-1),
+      hi:2n*c*BigInt(kin)
+    };
+  }
+
+  function reachable(row,kin,s){
+    const b=bounds(row,kin);
+    if(!b||!s)return false;
+    const g=gcd(b.C,s.step);
+    return s.anchors.some(a=>b.lo+mod(a-b.lo,g)<b.hi);
+  }
+
+  function solve(t,row,kin,s){
+    const b=bounds(row,kin);
+
+    if(!b||!s)return {previous:null,next:null};
+
+    let previous=null,next=null;
+
+    for(const a of s.anchors){
+      for(const dir of [-1n,1n]){
+        let x=side(t,s.step,a,b.C,b.lo,b.hi,dir,s.min);
+
+        // Skip year zero, which the date picker rejects.
+        if(x!==null&&x>=zero&&x<one)
+          x=side(dir<0n?zero:one-1n,s.step,a,b.C,b.lo,b.hi,dir,s.min);
+
+        if(x===null)continue;
+
+        if(dir<0n&&(previous===null||x>previous))previous=x;
+        if(dir>0n&&(next===null||x<next))next=x;
+      }
+    }
+
+    return {previous,next};
+  }
+
+  // ===== 4 × 5 × 4 MATRIX =====
+
+  function matrix(anchor,r,c,z){
+    return anchor+mod(
+      2340n*BigInt(r)+
+      7488n*BigInt(c)+
+      9360n*BigInt(z),
+      37440n
+    );
+  }
+
+  const uinal=t=>Number(mod(t/36n,260n))+1;
+
+  api.searchTools={classes,reachable,solve,matrix,daily,uinal};
+
+  // ===== TRANSLATIONS =====
+
+  const words={
+    en:["Oracle","Search","Matrix","Daily Kin","Tone","G","Color","Hex 1","Hex 2","Scale Kin","Reachable","Previous","Next","No matching date","Not unfolded","Select a larger layer","Layer","Use date","Reference","Same day","Hexagrams not yet unfolded"],
+    nl:["Orakel","Zoeken","Matrix","Dag-Kin","Toon","G-lus","Kleur","Hex 1","Hex 2","Schaal-Kin","Bereikbaar","Vorige","Volgende","Geen passende datum","Nog niet ontvouwd","Selecteer een grotere laag","Laag","Gebruik datum","Referentie","Huidige dag","Hexagrammen nog niet ontvouwd"],
+    jp:["オラクル","検索","マトリックス","日キン","トーン","G","色","卦 1","卦 2","尺度キン","到達可能","前へ","次へ","該当する日付なし","未展開","上位層を選択","層","日付を使用","基準","現在の日","六十四卦は未展開"],
+    ru:["Оракул","Поиск","Матрица","Кин дня","Тон","G","Цвет","Гекс. 1","Гекс. 2","Кин масштаба","Доступно","Назад","Вперёд","Нет подходящей даты","Не раскрыто","Выберите больший слой","Слой","Текущая дата","Отсчёт","Текущий день","Гексаграммы ещё не раскрыты"],
+    tr:["Kehanet","Ara","Matris","Günlük Kin","Ton","G","Renk","Heks. 1","Heks. 2","Ölçek Kin","Ulaşılabilir","Önceki","Sonraki","Uygun tarih yok","Henüz açılmadı","Daha büyük bir katman seç","Katman","Tarihi kullan","Referans","Bugünkü konum","Heksagramlar henüz açılmadı"]
+  };
+
+  const id=x=>document.getElementById(x);
+  const lex=()=>words[id("languageSelect")?.value]||words.en;
+
+  const el=(tag,cls,text)=>{
+    const n=document.createElement(tag);
+    if(cls)n.className=cls;
+    if(text!==undefined)n.textContent=text;
+    return n;
+  };
+
+  const btn=(text,action)=>{
+    const b=el("button","",text);
+    b.type="button";
+    b.onclick=action;
+    return b;
+  };
+
+  const opt=(value,text)=>{
+    const o=el("option","",text);
+    o.value=String(value);
+    return o;
+  };
+
+  function date(){
+    if(typeof dayOffset==="number"&&Number.isSafeInteger(dayOffset))
+      return BigInt(dayOffset)-base;
+
+    return daysFromCivil(
+      +id("yearInput").value,
+      +id("monthInput").value,
+      +id("dayInput").value
+    )-root;
+  }
+
+  function fmt(t){
+    if(t===null)return "—";
+    const d=civilFromDays(root+t);
+    return `${d.day}/${d.month}/${d.year}`;
+  }
+
+  function jump(t){
+    if(t===null)return;
+
+    const d=civilFromDays(root+t);
+    if(!d.year)return;
+
+    id("dayInput").value=d.day;
+    id("monthInput").value=d.month;
+    id("yearInput").value=d.year;
+    goToDate();
+  }
+
+  function mount(){
+
+    const panel=id("soulkinCyclesPanel"),
+          detail=panel?.querySelector(".sc-detail"),
+          oracle=id("soulkinCycleOracle");
+
+    if(!detail||!oracle||id("soulkinCycleTools"))return;
+
+    const style=el("style");
+
+    style.textContent=`
+#soulkinCyclesPanel[data-scs-mode="search"] #soulkinCycleOracle,
+#soulkinCyclesPanel[data-scs-mode="matrix"] #soulkinCycleOracle{
+  display:none!important
+}
+
+#soulkinCycleTools{
+  font:13px Arial,sans-serif;
+  margin-top:8px
+}
+
+#soulkinCycleTools[hidden],
+#soulkinCycleTools [hidden]{
+  display:none!important
+}
+
+#soulkinCycleTools select,
+#soulkinCycleTools button{
+  font:13px Arial,sans-serif;
+  cursor:pointer;
+  background:#fff9;
+  border:1px solid #807263;
+  border-radius:3px;
+  padding:4px 6px
+}
+
+#soulkinCycleTools .scs-bar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:6px;
+  margin-bottom:6px
+}
+
+#soulkinCycleTools .scs-view{
+  border-top:1px solid #807263;
+  padding-top:8px
+}
+
+#soulkinCycleTools .scs-locks{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:5px;
+  margin-bottom:8px
+}
+
+#soulkinCycleTools label{
+  display:flex;
+  align-items:center;
+  gap:3px;
+  white-space:nowrap;
+  min-width:0;
+  font-size:12px
+}
+
+#soulkinCycleTools label input{
+  margin:0;
+  accent-color:#28794a
+}
+
+#soulkinCycleTools select.scs-target{
+  max-width:100%;
+  flex:1
+}
+
+#soulkinCycleTools .scs-buttons{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:5px;
+  margin-top:6px
+}
+
+#soulkinCycleTools .scs-buttons button{
+  min-width:0;
+  overflow-wrap:anywhere
+}
+
+#soulkinCycleTools button:disabled{
+  opacity:.45;
+  cursor:default
+}
+
+#soulkinCycleTools .scs-grid{
+  display:grid;
+  grid-template-columns:61px repeat(5,minmax(0,1fr));
+  gap:3px;
+  align-items:center;
+  text-align:center;
+  font-size:11px
+}
+
+#soulkinCycleTools .scs-grid button{
+  min-height:37px;
+  padding:2px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  line-height:1.05;
+  border:1px solid #292929
+}
+
+#soulkinCycleTools .scs-grid button strong{
+  font-size:13px
+}
+
+#soulkinCycleTools .scs-grid button[aria-current="true"]{
+  outline:2px solid #111;
+  outline-offset:1px;
+  box-shadow:0 0 5px white
+}
+
+#soulkinCycleTools .scs-status{
+  font-size:12px;
+  margin:5px 0
+}
+`;
+
+    document.head.append(style);
+
+    const tools=el("section");
+    tools.id="soulkinCycleTools";
+
+    const bar=el("div","scs-bar"),
+          modeSelect=el("select"),
+          heading=el("strong");
+
+    bar.append(heading,modeSelect);
+
+    const view=el("div","scs-view");
+    tools.append(bar,view);
+
+    panel.insertBefore(tools,oracle);
+
+    let mode="oracle",row=-1,target=1,anchor=null,z=0;
+
+    const locks={
+      kin:true,
+      tone:false,
+      g:true,
+      color:false,
+      h1:true,
+      h2:true
+    };
+
+    modeSelect.onchange=()=>{
+      mode=modeSelect.value;
+
+      if(mode==="matrix"&&anchor===null){
+        anchor=date();
+        z=0;
+      }
+
+      render(false);
+    };
+
+    // ===== SEARCH VIEW =====
+
+    function renderSearch(t,l){
+
+      if(row<0||row>=api.levels.length-1){
+        view.append(el("div","",l[15]));
+        return;
+      }
+
+      const d=daily(t),lockBox=el("div","scs-locks");
+
+      fields.forEach((f,i)=>{
+        const label=el("label"),input=el("input");
+
+        input.type="checkbox";
+        input.checked=!!locks[f];
+
+        input.onchange=()=>{
+          locks[f]=input.checked;
+          render(false);
+        };
+
+        label.append(
+          input,
+          el("span","",l[i+3]+" "+(d[f]??"—"))
+        );
+
+        lockBox.append(label);
+      });
+
+      view.append(lockBox);
+
+      const s=classes(t,locks),
+            selector=el("select","scs-target");
+
+      let available=0;
+
+      for(let q=1;q<=260;q++){
+
+        const ok=reachable(row,q,s),k=info(q);
+
+        if(ok)available++;
+
+        selector.append(opt(
+          q,
+          (ok?"✓ ":"· ")+q+" · "+k.tone+" "+k.sign
+        ));
+      }
+
+      selector.value=String(target);
+      selector.setAttribute("aria-label",l[9]);
+
+      selector.onchange=()=>{
+        target=+selector.value;
+        render(false);
+      };
+
+      const line=el("div","scs-bar");
+
+      line.append(
+        selector,
+        el("span","",l[10]+": "+available+"/260")
+      );
+
+      view.append(line);
+
+      const result=solve(t,row,target,s);
+
+      if(!s)
+        view.append(el("div","scs-status",l[14]));
+      else if(result.previous===null&&result.next===null)
+        view.append(el("div","scs-status",l[13]));
+
+      const nav=el("div","scs-buttons");
+
+      for(const [label,x] of [
+        [l[11],result.previous],
+        [l[12],result.next]
+      ]){
+
+        const b=btn(label+" · "+fmt(x),()=>jump(x));
+        b.disabled=x===null;
+        nav.append(b);
+      }
+
+      view.append(nav);
+    }
+
+    // ===== MATRIX VIEW =====
+
+    function renderMatrix(t,l,sync){
+
+      if(anchor===null)anchor=t;
+
+      if(anchor<37n){
+
+        view.append(
+          btn(l[17],()=>{
+            anchor=t;
+            z=0;
+            render(false);
+          }),
+          el("div","scs-status",l[20])
+        );
+
+        return;
+      }
+
+      if(sync){
+
+        for(let layer=0;layer<4;layer++)
+          for(let r=0;r<4;r++)
+            for(let c=0;c<5;c++)
+
+              if(mod(t-matrix(anchor,r,c,layer),37440n)===0n)
+                z=layer;
+      }
+
+      const top=el("div","scs-bar"),
+            select=el("select");
+
+      for(let layer=0;layer<4;layer++)
+        select.append(opt(layer,l[16]+" "+(layer+1)));
+
+      select.value=String(z);
+
+      select.onchange=()=>{
+        z=+select.value;
+        render(false);
+      };
+
+      top.append(
+        el("span","",l[18]+": "+fmt(anchor)),
+        select,
+        btn(l[17],()=>{
+          anchor=t;
+          z=0;
+          render(false);
+        })
+      );
+
+      const grid=el("div","scs-grid");
+
+      grid.append(el("span","","Hex 1"));
+
+      for(let c=0;c<5;c++)
+        grid.append(
+          el("span","",l[3]+" "+daily(matrix(anchor,0,c,z)).kin)
+        );
+
+      for(let r=0;r<4;r++){
+
+        grid.append(
+          el("span","",daily(matrix(anchor,r,0,z)).h1)
+        );
+
+        for(let c=0;c<5;c++){
+
+          const x=matrix(anchor,r,c,z),
+                q=uinal(x),
+                k=info(q),
+                b=btn("",()=>jump(x));
+
+          b.append(
+            el("strong","",String(q)),
+            el("span","",k.sign)
+          );
+
+          const color=k.code.slice(-2);
+
+          b.style.background=colors[color];
+          b.style.color=color==="01"||color==="10"?"#fff":"#111";
+
+          b.title=fmt(x)+" · "+k.tone+" "+k.sign+" · "+k.code;
+
+          b.setAttribute("aria-label",b.title);
+
+          if(mod(t-x,37440n)===0n)
+            b.setAttribute("aria-current","true");
+
+          b.disabled=x>=zero&&x<one;
+
+          grid.append(b);
+        }
+      }
+
+      view.append(top,grid);
+    }
+
+    // ===== UPDATE =====
+
+    function render(sync=true){
+
+      const t=date(),l=lex(),
+            header=detail.querySelector("strong")?.textContent||"";
+
+      const r=api.levels.findIndex(
+        ([name])=>header.startsWith(name+" · ")
+      );
+
+      if(r!==row){
+
+        row=r;
+
+        if(row>=0&&row<api.levels.length-1)
+          target=api.oracle.targetFor(t,row,"current")?.q+1||1;
+      }
+
+      tools.hidden=t<0n||row<0;
+
+      panel.dataset.scsMode=mode;
+      view.hidden=mode==="oracle";
+
+      if(tools.hidden)return;
+
+      heading.textContent=
+        mode==="search"&&row<api.levels.length-1
+          ?api.levels[row][0]+" → "+api.levels[row+1][0]
+          :mode==="matrix"?"Tun → Uinal · 4 × 5 × 4":"";
+
+      modeSelect.replaceChildren(
+        opt("oracle",l[0]),
+        opt("search",l[1]),
+        opt("matrix",l[2])
+      );
+
+      modeSelect.value=mode;
+      view.replaceChildren();
+
+      if(mode==="search")renderSearch(t,l);
+      if(mode==="matrix")renderMatrix(t,l,sync);
+    }
+
+    new MutationObserver(()=>render(true))
+      .observe(detail,{childList:true});
+
+    render(true);
+  }
+
+  if(document.readyState==="loading")
+    document.addEventListener("DOMContentLoaded",mount,{once:true});
+  else mount();
 
 })();
