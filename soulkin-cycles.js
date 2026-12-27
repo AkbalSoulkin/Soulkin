@@ -2094,3 +2094,762 @@
   else mount();
 
 })();
+
+
+(() => {
+  "use strict";
+
+  const api=window.SoulkinCycles,
+        S=api?.searchTools;
+
+  if(!S||S.hierarchy)return;
+
+  const PERIOD=37440n;
+  const mod=(a,b)=>((a%b)+b)%b;
+
+  const root=daysFromCivil(-17264374702,11,14);
+  const base=root-daysFromCivil(1982,8,22);
+
+  const P=["01","11","10","00"];
+
+  const colors={
+    "01":"#ed3434",
+    "11":"#fff",
+    "10":"#3159d7",
+    "00":"#ffe500"
+  };
+
+  const names=[
+    "Imix","Ik","Akbal","Kan","Chicchan",
+    "Cimi","Manik","Lamat","Muluc","Oc",
+    "Chuen","Eb","Ben","Ix","Men",
+    "Cib","Caban","Etznab","Cauac","Ahau"
+  ];
+
+  // ===== EXACT HIERARCHY =====
+
+  function state(t){
+
+    t=BigInt(t);
+
+    if(t<0n)return null;
+
+    const r=Number(mod(t,PERIOD));
+
+    return {
+      start:t-BigInt(r),
+      a:Math.floor(r/2880),
+      b:Math.floor(r/720)%4,
+      c:Math.floor(r/36)%20,
+      d:r%36
+    };
+  }
+
+  function phaseTones(a){
+
+    return Array.from(
+      {length:5},
+      (_,k)=>(8*a+Math.floor(13*k/5))%13+1
+    ).sort((x,y)=>x-y);
+
+  }
+
+  function scaleKins(a,b){
+
+    return Array.from(
+      {length:5},
+      (_,k)=>4*a+b+1+52*k
+    );
+
+  }
+
+  function compose(start,a,b,c,d){
+
+    return start+BigInt(
+      2880*a+
+      720*b+
+      36*c+
+      d
+    );
+
+  }
+
+  S.hierarchy={
+    state,
+    phaseTones,
+    scaleKins,
+    compose
+  };
+
+  // ===== TRANSLATIONS =====
+
+  const words={
+
+    en:[
+      "Hierarchy","Phase","Tones","Group",
+      "Scale Kin","Uinal","Color / G",
+      "Previous cycle","Next cycle",
+      "Nearest matching date",
+      "Hexagrams not yet unfolded","Cycle"
+    ],
+
+    nl:[
+      "Hiërarchie","Fase","Tonen","Groep",
+      "Schaal-Kin","Uinal","Kleur / G",
+      "Vorige cyclus","Volgende cyclus",
+      "Dichtstbijzijnde overeenkomst",
+      "Hexagrammen nog niet ontvouwd","Cyclus"
+    ],
+
+    jp:[
+      "階層","位相","トーン","グループ",
+      "尺度キン","ウィナル","色 / G",
+      "前の周期","次の周期",
+      "最も近い該当日",
+      "六十四卦は未展開","周期"
+    ],
+
+    ru:[
+      "Иерархия","Фаза","Тоны","Группа",
+      "Кин масштаба","Уиналь","Цвет / G",
+      "Предыдущий цикл","Следующий цикл",
+      "Ближайшая совпадающая дата",
+      "Гексаграммы ещё не раскрыты","Цикл"
+    ],
+
+    tr:[
+      "Hiyerarşi","Faz","Tonlar","Grup",
+      "Ölçek Kin","Uinal","Renk / G",
+      "Önceki döngü","Sonraki döngü",
+      "En yakın eşleşen tarih",
+      "Heksagramlar henüz açılmadı","Döngü"
+    ]
+
+  };
+
+  const id=x=>document.getElementById(x);
+
+  const lex=()=>
+    words[id("languageSelect")?.value]||words.en;
+
+  const el=(tag,cls,text)=>{
+
+    const n=document.createElement(tag);
+
+    if(cls)n.className=cls;
+    if(text!==undefined)n.textContent=text;
+
+    return n;
+
+  };
+
+  const fmt=t=>{
+
+    const d=civilFromDays(root+t);
+
+    return `${d.day}/${d.month}/${d.year}`;
+
+  };
+
+  function date(){
+
+    if(typeof dayOffset==="number"&&
+       Number.isSafeInteger(dayOffset))
+
+      return BigInt(dayOffset)-base;
+
+    return daysFromCivil(
+      +id("yearInput").value,
+      +id("monthInput").value,
+      +id("dayInput").value
+    )-root;
+
+  }
+
+  function valid(t){
+
+    return t!==null&&
+      t>=37n&&
+      civilFromDays(root+t).year!==0;
+
+  }
+
+  function jump(t){
+
+    if(!valid(t))return;
+
+    const d=civilFromDays(root+t);
+
+    id("dayInput").value=d.day;
+    id("monthInput").value=d.month;
+    id("yearInput").value=d.year;
+
+    goToDate();
+
+  }
+
+  function mount(){
+
+    const panel=id("soulkinCyclesPanel");
+
+    const tools=id("soulkinCycleTools");
+
+    const detail=panel?.querySelector(".sc-detail");
+
+    const menu=tools
+      ?.querySelector(".scs-bar")
+      ?.querySelector("select");
+
+    if(!panel||!detail||!menu||
+       id("soulkinHierarchy"))return;
+
+    // ===== STYLING =====
+
+    const style=el("style");
+
+    style.textContent=`
+
+#soulkinCyclesPanel[data-sch-active="true"] #soulkinCycleOracle,
+#soulkinCyclesPanel[data-sch-active="true"] #soulkinCycleTools .scs-view,
+#soulkinCyclesPanel[data-sch-active="true"] #soulkinCycleTools > .scs-bar > strong{
+  display:none!important
+}
+
+#soulkinCyclesPanel[data-sch-active="true"]{
+  max-height:910px;
+  overflow-y:auto
+}
+
+#soulkinHierarchy[hidden]{
+  display:none!important
+}
+
+#soulkinHierarchy{
+  border-top:1px solid #807263;
+  padding-top:6px;
+  max-height:335px;
+  overflow-y:auto;
+  font:12px Arial,sans-serif
+}
+
+#soulkinHierarchy .sch-line{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:4px;
+  margin:4px 0
+}
+
+#soulkinHierarchy .sch-grid{
+  display:grid;
+  grid-template-columns:
+    repeat(var(--cols),minmax(0,1fr));
+  gap:3px;
+  margin:3px 0
+}
+
+#soulkinHierarchy .sch-grid button{
+  min-width:0;
+  padding:2px;
+  min-height:23px;
+  border:1px solid #54483d;
+  border-radius:2px;
+  line-height:1.04;
+  font-size:12px;
+  cursor:pointer
+}
+
+#soulkinHierarchy button[aria-current="true"]{
+  outline:2px solid #161616;
+  outline-offset:1px;
+  box-shadow:0 0 4px #fff;
+  font-weight:bold
+}
+
+#soulkinHierarchy button:disabled{
+  opacity:.42;
+  cursor:default
+}
+
+#soulkinHierarchy .sch-small{
+  font-size:10px;
+  display:block
+}
+
+#soulkinHierarchy .sch-g{
+  display:grid;
+  grid-template-columns:
+    35px repeat(9,minmax(0,1fr));
+  gap:3px;
+  align-items:center;
+  text-align:center;
+  margin:3px 0
+}
+
+#soulkinHierarchy .sch-g button{
+  font-size:11px;
+  padding:2px;
+  min-height:19px;
+  border:1px solid #54483d;
+  border-radius:2px;
+  cursor:pointer
+}
+
+#soulkinHierarchy .sch-nav{
+  display:flex;
+  align-items:center;
+  gap:4px;
+  margin-top:3px
+}
+
+#soulkinHierarchy .sch-nav button{
+  padding:1px 5px
+}
+
+#soulkinHierarchy .sch-readout{
+  font-family:monospace;
+  font-size:11px;
+  overflow-wrap:anywhere
+}
+
+`;
+
+    document.head.append(style);
+
+    const view=el("section");
+
+    view.id="soulkinHierarchy";
+    view.hidden=true;
+
+    tools.append(view);
+
+    let active=false;
+
+    const tone=q=>(q-1)%13+1;
+    const sign=q=>names[(q-1)%20];
+    const color=q=>P[(q-1)%4];
+
+    function button(label,x,current,col,sub){
+
+      const b=el("button","",String(label));
+
+      b.type="button";
+
+      if(sub!==undefined)
+
+        b.append(
+          el("span","sch-small",String(sub))
+        );
+
+      if(col){
+
+        b.style.background=colors[col];
+
+        b.style.color=
+          col==="01"||col==="10"?"#fff":"#111";
+
+      }
+
+      if(current)
+        b.setAttribute("aria-current","true");
+
+      b.disabled=!valid(x);
+
+      if(x!==null){
+
+        b.title=fmt(x);
+
+        b.setAttribute(
+          "aria-label",
+          String(label)+" · "+fmt(x)
+        );
+
+      }
+
+      b.onclick=()=>jump(x);
+
+      return b;
+
+    }
+
+    function grid(n){
+
+      const g=el("div","sch-grid");
+
+      g.style.setProperty("--cols",String(n));
+
+      return g;
+
+    }
+
+    function line(label,readout){
+
+      const div=el("div","sch-line");
+
+      div.append(
+        el("strong","",label),
+        el("span","",readout)
+      );
+
+      view.append(div);
+
+      return div;
+
+    }
+
+    function nearest(t,q){
+
+      if(api.oracle.targetFor(t,6,"current")?.q===q-1)
+        return t;
+
+      const match=S.solve(
+        t,
+        6,
+        q,
+        S.classes(t,{
+          kin:true,
+          g:true,
+          h1:true
+        })
+      );
+
+      if(match.previous===null)return match.next;
+      if(match.next===null)return match.previous;
+
+      return t-match.previous<=match.next-t
+        ?match.previous
+        :match.next;
+
+    }
+
+    // ===== RENDER HIERARCHY =====
+
+    function render(){
+
+      view.replaceChildren();
+
+      if(!active)return;
+
+      const t=date(),
+            l=lex(),
+            s=state(t);
+
+      if(!s||t<37n){
+
+        view.append(el("div","",l[10]));
+
+        return;
+
+      }
+
+      const {start,a,b,c,d}=s;
+
+      const at=(aa=a,bb=b,cc=c,dd=d)=>
+        compose(start,aa,bb,cc,dd);
+
+      const q=api.oracle.targetFor(
+        t,6,"current"
+      )?.q+1;
+
+      const phases=phaseTones(a);
+
+      // ===== 13 PHASES =====
+
+      line(
+        "Baktun → Katun · 100/260",
+        l[2]+": "+phases.join(" · ")
+      );
+
+      const phaseGrid=grid(13);
+
+      for(let aa=0;aa<13;aa++)
+
+        phaseGrid.append(
+          button(
+            aa+1,
+            at(aa),
+            aa===a,
+            null
+          )
+        );
+
+      view.append(phaseGrid);
+
+      // ===== FOUR GROUPS =====
+
+      line(
+        "Katun → Tun · 5/260",
+        l[1]+" "+(a+1)+" · "+
+        l[3]+" "+(b+1)+"/4"
+      );
+
+      const groups=grid(4);
+
+      for(let bb=0;bb<4;bb++){
+
+        const first=4*a+bb+1;
+
+        groups.append(
+          button(
+            bb+1,
+            at(a,bb),
+            bb===b,
+            color(first),
+            l[2]+" "+tone(first)
+          )
+        );
+
+      }
+
+      view.append(groups);
+
+      // ===== FIVE SCALE KIN =====
+
+      const kins=grid(5);
+
+      for(const kin of scaleKins(a,b)){
+
+        const x=nearest(t,kin);
+
+        const cell=button(
+          kin,
+          x,
+          kin===q,
+          color(kin),
+          sign(kin)
+        );
+
+        if(x!==null)
+          cell.title=l[9]+": "+fmt(x);
+
+        kins.append(cell);
+
+      }
+
+      view.append(kins);
+
+      // ===== TWENTY UINAL KIN =====
+
+      line(
+        "Tun → Uinal · 1/260",
+        l[4]+" "+S.uinal(t)
+      );
+
+      const uinals=grid(10);
+
+      for(let cc=0;cc<20;cc++){
+
+        const x=at(a,b,cc),
+              kin=S.uinal(x);
+
+        const cell=button(
+          kin,
+          x,
+          cc===c,
+          color(kin)
+        );
+
+        cell.title=sign(kin)+" · "+fmt(x);
+
+        uinals.append(cell);
+
+      }
+
+      view.append(uinals);
+
+      // ===== 36 COLOR / G COMBINATIONS =====
+
+      const current=S.daily(t),
+            pairs=new Map();
+
+      for(let dd=0;dd<36;dd++){
+
+        const x=at(a,b,c,dd);
+
+        const value=S.daily(x+PERIOD);
+
+        pairs.set(
+          value.color+"/"+value.g,
+          x
+        );
+
+      }
+
+      line(
+        l[6],
+        l[1]+" "+(d+1)+"/36"
+      );
+
+      const gg=el("div","sch-g");
+
+      gg.append(el("span"));
+
+      for(let g=1;g<=9;g++)
+
+        gg.append(
+          el("span","","G"+g)
+        );
+
+      for(const col of P){
+
+        gg.append(el("span","",col));
+
+        for(let g=1;g<=9;g++){
+
+          const x=pairs.get(col+"/"+g);
+
+          const cell=button(
+            "·",
+            x,
+            x===t,
+            col
+          );
+
+          cell.title=
+            col+" · G"+g+" · "+fmt(x);
+
+          cell.setAttribute(
+            "aria-label",
+            cell.title
+          );
+
+          gg.append(cell);
+
+        }
+
+      }
+
+      view.append(gg);
+
+      view.append(
+
+        el(
+          "div",
+          "sch-readout",
+          "Kin "+current.kin+
+          " · G"+current.g+
+          " · "+current.h1+
+          " / "+current.h2
+        )
+
+      );
+
+      // ===== CYCLE NAVIGATION =====
+
+      const nav=el("div","sch-nav");
+
+      const prev=button(
+        "◀",
+        t-PERIOD,
+        false,
+        null
+      );
+
+      const next=button(
+        "▶",
+        t+PERIOD,
+        false,
+        null
+      );
+
+      prev.setAttribute("aria-label",l[7]);
+      next.setAttribute("aria-label",l[8]);
+
+      nav.append(
+
+        prev,
+
+        el(
+          "span",
+          "",
+          l[11]+": "+
+          fmt(start)+" – "+
+          fmt(start+PERIOD-1n)
+        ),
+
+        next
+
+      );
+
+      view.append(nav);
+
+    }
+
+    // ===== EXISTING MENU INTEGRATION =====
+
+    function syncMenu(){
+
+      const l=lex();
+
+      let option=Array.from(menu.options)
+        .find(o=>o.value==="hierarchy");
+
+      if(!option){
+
+        option=el("option");
+        option.value="hierarchy";
+
+        menu.append(option);
+
+      }
+
+      if(option.textContent!==l[0])
+        option.textContent=l[0];
+
+      if(active)
+        menu.value="hierarchy";
+
+    }
+
+    menu.addEventListener("change",event=>{
+
+      if(menu.value==="hierarchy"){
+
+        event.stopImmediatePropagation();
+
+        active=true;
+
+        panel.dataset.schActive="true";
+
+        view.hidden=false;
+
+        render();
+
+      }else if(active){
+
+        active=false;
+
+        panel.dataset.schActive="false";
+
+        view.hidden=true;
+
+      }
+
+    },true);
+
+    new MutationObserver(syncMenu)
+      .observe(menu,{childList:true});
+
+    new MutationObserver(()=>{
+
+      syncMenu();
+
+      if(active)render();
+
+    }).observe(detail,{childList:true});
+
+    syncMenu();
+
+  }
+
+  if(document.readyState==="loading")
+
+    document.addEventListener(
+      "DOMContentLoaded",
+      mount,
+      {once:true}
+    );
+
+  else mount();
+
+})();
