@@ -723,7 +723,7 @@
 
     if (languageButton?.parentElement === menu) {
 
-      languageButton.after(toggle);
+      languageButton.before(toggle);
 
     } else {
 

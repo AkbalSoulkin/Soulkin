@@ -423,7 +423,7 @@ body,
     position:fixed;
 
     top:900px;
-    right:260px;
+    right:660px;
     bottom:
       calc(18px + env(safe-area-inset-bottom));
 
@@ -839,4 +839,73 @@ body,
   box-shadow:
     0 0 8px white,
     0 0 16px white;
+}
+
+/* ===== ECLIPSE LAYOUT ===== */
+
+#soulkinEclipsePanel:not([hidden]){
+  display: grid;
+
+  grid-template-columns: 300px minmax(0, 1fr);
+
+  grid-template-areas:
+    "tools tools"
+    "chart info"
+    "matrix matrix"
+    "note note"
+    "footer footer";
+
+  gap: 8px;
+  height: auto;
+  overflow-x: hidden;
+  align-items: start;
+}
+
+#soulkinEclipsePanel > .se-tools{
+  grid-area: tools;
+}
+
+#soulkinEclipsePanel > .se-chart{
+  grid-area: chart;
+  position: relative;
+  width: 100%;
+  max-width: none !important;
+  margin: 0 !important;
+}
+
+/* SVG onafhankelijk van het hoofdmechanisme */
+
+#soulkinEclipsePanel .se-chart > svg{
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1;
+
+  margin: 0 !important;
+}
+
+#soulkinEclipsePanel > .se-info{
+  grid-area: info;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#soulkinEclipsePanel .se-info .se-nav{
+  flex-direction: column;
+}
+
+#soulkinEclipsePanel > .se-matrix{
+  grid-area: matrix;
+}
+
+#soulkinEclipsePanel > .se-note{
+  grid-area: note;
+}
+
+#soulkinEclipsePanel > .se-footer{
+  grid-area: footer;
 }
