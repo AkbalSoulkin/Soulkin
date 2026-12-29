@@ -68,12 +68,23 @@
   let current=null, filter="both", open=false, panel, toggle, toolbar, chart, info, matrix, note, footer;
   function getState(offset) {
     if(!Number.isSafeInteger(offset))return null;
-    const d=offset-anchor(), i=mod(d,64), kin=mod(d,260);
+    const d=offset-anchor(), i=mod(d,64);
+    // 10/11 through 14/11: the actual tone/seal landings of the original mechanism.
+    // 23/2 is d=0, so 10/11 is d=-105 and 14/11 is d=-101.
+    const stage=d+105;
+    const formation=d<0;
+    const earlyKins=[259,104,209,54,159]; // 1-based: 260,105,210,55,160
+    const revealOrder=[0,2,4,1,3];      // red, blue, green, white, yellow
+    const kin=stage>=0&&stage<5?earlyKins[stage]:mod(d,260);
+    const castle=stage===0?0:Math.floor(kin/52);
+    const revealed=formation?revealOrder.slice(0,Math.max(0,Math.min(5,stage+1))):[0,1,2,3,4];
+    const marker=stage===0?0:kin+.5;
     const code=bits[i%4]+bits[Math.floor(i/4)%4]+bits[Math.floor(i/16)];
     const range=offset>=minDay&&offset<=maxDay;
     const cycleStart=offset-kin;
     const center=mod(35.437628+(offset-reference)*drift,260/3);
-    return {offset,d,kin,castle:Math.floor(kin/52),upper:Math.floor(i/16),code,range,cycleStart,
+    return {offset,d,kin,castle,upper:formation?null:Math.floor(i/16),
+      code:formation?null:code,range,cycleStart,stage,formation,revealed,marker,
       centers:range?[0,1,2].map(j=>center+j*260/3):[]};
   }
   function fmt(offset) {
@@ -118,13 +129,18 @@
     chart.replaceChildren();
     const svg=svgEl("svg",{viewBox:"0 0 360 360",role:"group","aria-label":lex()[7]});
     chart.append(svg);
-    circle(svg,[180,180],145,{fill:"none",stroke:"#403b32","stroke-width":32});
+    if(s.revealed.length===5)
+      circle(svg,[180,180],145,{fill:"none",stroke:"#403b32","stroke-width":32});
     for(let i=0;i<5;i++){
+      if(!s.revealed.includes(i))continue;
+      if(s.revealed.length<5)
+        svg.append(svgEl("path",{d:arc(i*52+.2,(i+1)*52-.2,145),fill:"none",stroke:"#403b32","stroke-width":32}));
       svg.append(svgEl("path",{d:arc(i*52+.2,(i+1)*52-.2,145),fill:"none",stroke:castleColors[i],"stroke-width":29}));
       const p=xy(i*52+26,145);
       svg.append(svgEl("text",{x:p[0],y:p[1],fill:i===2?"#fff":"#111","font-size":15,"font-weight":"bold","text-anchor":"middle","dominant-baseline":"central"},i+1));
     }
     for(let k=0;k<260;k+=13){
+      if(!s.revealed.includes(Math.floor(k/52)))continue;
       const p=xy(k,161),q=xy(k,k%52===0?169:165);
       svg.append(svgEl("line",{x1:p[0],y1:p[1],x2:q[0],y2:q[1],stroke:"#36332c","stroke-width":k%52===0?2:1}));
     }
@@ -145,7 +161,7 @@
         dot.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();jump(e.day);}});
       }
     }
-    const p=xy(s.kin+.5,145);
+    const p=xy(s.marker,145);
     circle(svg,p,11,{fill:"none",stroke:"#fff","stroke-width":6,"pointer-events":"none"});
     circle(svg,p,11,{fill:"none",stroke:"#171717","stroke-width":3,"pointer-events":"none"});
     svg.append(svgEl("text",{x:180,y:170,"text-anchor":"middle","font-size":24,"font-weight":"bold",fill:"#171717"},"Kin "+(s.kin+1)));
@@ -161,13 +177,21 @@
     matrix.replaceChildren();
     const grid=el("div","se-grid");
     grid.append(el("span","",lex()[5]));
-    for(let q=0;q<4;q++)grid.append(el("span","se-bit",bits[q]));
+    for(let q=0;q<4;q++){
+      const header=el("span","se-bit",bits[q]);
+      if(s.formation)header.style.visibility="hidden";
+      grid.append(header);
+    }
     for(let c=0;c<5;c++){
-      const n=el("span","se-castle",String(c+1));n.style.background=castleColors[c];n.style.color=c===2?"white":"#111";grid.append(n);
+      const n=el("span","se-castle",String(c+1));n.style.background=castleColors[c];n.style.color=c===2?"white":"#111";
+      if(!s.revealed.includes(c))n.style.visibility="hidden";
+      if(s.formation&&c===s.castle)n.classList.add("se-current");
+      grid.append(n);
       for(let q=0;q<4;q++){
         const cell=el("span","se-cell",c===s.castle&&q===s.upper?"●":"");
         cell.style.background=colors[q];cell.style.color=q===2?"white":"#111";
         cell.title=lex()[5]+" "+(c+1)+" · "+bits[q];
+        if(s.formation)cell.style.visibility="hidden";
         if(c===s.castle&&q===s.upper)cell.classList.add("se-current");
         grid.append(cell);
       }
@@ -184,10 +208,14 @@
     }));
     info.replaceChildren();note.replaceChildren();footer.replaceChildren();
     chart.replaceChildren();matrix.replaceChildren();
-    if(!s||s.d<0){info.append(el("p","",l[16]));return;}
+    if(!s||s.stage<0){info.append(el("p","",l[16]));return;}
     const list=filtered();
     drawRing(s,list);drawMatrix(s);
-    info.append(el("strong","",fmt(s.offset)),el("span","se-code",l[6]+" · "+s.code));
+    info.append(el("strong","",fmt(s.offset)));
+    // Before 23/2, only the castles exist in this view. Do not invent
+    // a system hexagram or extrapolate eclipse data to this era.
+    if(s.formation)return;
+    info.append(el("span","se-code",l[6]+" · "+s.code));
     if(!s.range){
       info.append(el("div","se-status",l[9]));
     }else{
@@ -230,7 +258,7 @@
     const css=el("style");css.textContent=`
 #eclipseButton{font:inherit;text-align:left;background:transparent;color:inherit;margin-bottom:8px;white-space:nowrap}
 #eclipseButton[aria-pressed="true"]{background:#fff;box-shadow:0 0 8px white}
-#soulkinEclipsePanel{--eclipse-right:80px;--eclipse-top:160px;--eclipse-width:540px;position:absolute;right:var(--eclipse-right);top:var(--eclipse-top);width:var(--eclipse-width);max-height:880px;overflow:auto;z-index:950;box-sizing:border-box;padding:12px;background:rgba(255,249,230,.9);border:1px solid #584b3d;border-radius:4px;color:#161616;font:16px Arial,sans-serif;text-align:left}
+#soulkinEclipsePanel{--eclipse-right:80px;--eclipse-top:150px;--eclipse-width:540px;position:absolute;right:var(--eclipse-right);top:var(--eclipse-top);width:var(--eclipse-width);max-height:880px;overflow:auto;z-index:950;box-sizing:border-box;padding:12px;background:rgba(255,249,230,.9);border:1px solid #584b3d;border-radius:4px;color:#161616;font:16px Arial,sans-serif;text-align:left}
 #soulkinEclipsePanel[hidden]{display:none!important}
 #soulkinEclipsePanel *{box-sizing:border-box}
 #soulkinEclipsePanel button{font:inherit;color:inherit;cursor:pointer;background:#fff9;border:1px solid #807263;border-radius:3px;padding:5px 8px}
