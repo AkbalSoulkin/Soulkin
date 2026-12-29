@@ -21,6 +21,8 @@
  * Mean synodic month 29.530589 d. All offsets are rounded from the
  * reference event, not chained from previously matched dates.
  * Eclipse-cycle reference: https://webspace.science.uu.nl/~gent0113/eclipse/eclipsecycles_cycles.htm
+ * Echo: exact matches of selected Soulkin phase values, irrespective of
+ * whether the selected date itself contains an eclipse. No date tolerance.
  * Matches use TT catalog days, not local eclipse visibility. Gamma sign is
  * a geometric north/south indicator, not proof of an exact mirrored path.
  */
@@ -136,6 +138,24 @@
   };
   mirrorWords.ja=mirrorWords.jp;
   const mirrorLex=()=>mirrorWords[byId("languageSelect")?.value] || mirrorWords.en;
+  const echoWords={
+    en:{title:"Echo",criteria:["Same Kin","Same Kin + G","Same Kin + Hexagram","Same G + Hexagram","Full match"],all:"All dates",reference:"Reference date",match:"Exact matches",empty:"No matching eclipses in this direction.",page:"Page",prev:"Previous page",next:"Next page",
+      help:"Exact Soulkin state matches in the catalog; not a new astronomical prediction. The reference date is excluded. Gamma signs are compared only for eclipses of the same kind."},
+    nl:{title:"Echo",criteria:["Zelfde kin","Zelfde kin + G","Zelfde kin + hexagram","Zelfde G + hexagram","Volledige match"],all:"Alle datums",reference:"Referentiedatum",match:"Exacte matches",empty:"Geen overeenkomende eclipsen in deze richting.",page:"Pagina",prev:"Vorige pagina",next:"Volgende pagina",
+      help:"Exacte overeenkomsten van Soulkin-posities in de catalogus; geen nieuwe astronomische voorspelling. De referentiedatum telt niet mee. Gamma-tekens worden alleen bij eclipsen van dezelfde soort vergeleken."},
+    tr:{title:"Yankı",criteria:["Aynı Kin","Aynı Kin + G","Aynı Kin + heksagram","Aynı G + heksagram","Tam eşleşme"],all:"Tüm tarihler",reference:"Referans tarih",match:"Tam eşleşmeler",empty:"Bu yönde eşleşen tutulma yok.",page:"Sayfa",prev:"Önceki sayfa",next:"Sonraki sayfa",
+      help:"Katalogdaki Soulkin konumlarının tam eşleşmeleri; yeni bir astronomik öngörü değildir. Referans tarihi hariçtir. Gama işaretleri yalnızca aynı tür tutulmalar için karşılaştırılır."},
+    jp:{title:"エコー",criteria:["同じKin","同じKin＋G","同じKin＋六十四卦","同じG＋六十四卦","完全一致"],all:"全日付",reference:"基準日",match:"完全一致の件数",empty:"この方向には一致する食がありません。",page:"ページ",prev:"前のページ",next:"次のページ",
+      help:"カタログ内のSoulkinの位置が完全に一致する食を表示します。新たな天文予測ではなく、基準日自体は除外されます。ガンマ符号は同じ種類の食の場合のみ比較します。"},
+    ru:{title:"Эхо",criteria:["Тот же кин","Тот же кин + G","Тот же кин + гексаграмма","Тот же G + гексаграмма","Полное совпадение"],all:"Все даты",reference:"Опорная дата",match:"Точные совпадения",empty:"Нет совпадающих затмений в этом направлении.",page:"Страница",prev:"Предыдущая страница",next:"Следующая страница",
+      help:"Точные совпадения состояний Soulkin в каталоге, а не новый астрономический прогноз. Опорная дата исключена. Знаки гаммы сравниваются только для затмений одного вида."}
+  };
+  echoWords.ja=echoWords.jp;
+  const echoLex=()=>echoWords[byId("languageSelect")?.value] || echoWords.en;
+  const echoPeriods=Object.freeze({kin:260,kinG:2340,kinHex:4160,gHex:576,full:37440});
+  const echoKeys=Object.keys(echoPeriods);
+  const echoIndexes=new Map();
+  const echoPageSize=7;
   const synodicMonth=29.530589;
   const seriesPeriods=Object.freeze({
     saros:{period:6585.321,tolerance:2,rows:9},
@@ -166,6 +186,7 @@
     LOWER_HEXAGRAM_START_DAY : -6305684100820;
   let current=null, filter="both", open=false, panel, toggle, toolbar, chart, info, matrix, note, footer;
   let mode="eclipse", mirrorVariant="mirror", direction=1, relationAnchor=null, relationJump=null, modebar, seriesPanel;
+  let echoCriterion="full",echoDirection=0,echoAnchor=null,echoPage=0;
   function getState(offset) {
     if(!Number.isSafeInteger(offset))return null;
     const d=offset-anchor(), i=mod(d,64);
@@ -259,6 +280,43 @@
   function getSeries(offset,mode="mirror",dir=1,kind="both"){
     if(!Number.isSafeInteger(offset)||!inCatalog(offset)||!eventLists[kind])return [];
     return matchSeries(nearestEvent(offset,eventLists[kind]),mode,dir);
+  }
+  // For a fixed Soulkin origin, equality of the three phase components is
+  // equivalent to equality of day offsets modulo their least common multiple.
+  // Build lazy indexes over real catalog events, never synthesize an eclipse.
+  function echoIndex(period){
+    if(!echoIndexes.has(period)){
+      const index=new Map();
+      for(const event of events){
+        const key=mod(event.day,period);
+        if(!index.has(key))index.set(key,[]);
+        index.get(key).push(event);
+      }
+      echoIndexes.set(period,index);
+    }
+    return echoIndexes.get(period);
+  }
+  function exactEvent(day,kind){
+    const list=eventLists[kind];
+    const event=list[lowerBound(list,day)];
+    return event?.day===day?event:null;
+  }
+  function getEchoes(offset,criterion="full",kind="both",dir=0){
+    if(!Number.isSafeInteger(offset)||!Object.hasOwn(echoPeriods,criterion)||
+       !Object.hasOwn(eventLists,kind)||![-1,0,1].includes(dir))return [];
+    const reference=getState(offset);
+    if(!reference||reference.formation)return [];
+    const period=echoPeriods[criterion];
+    const candidates=echoIndex(period).get(mod(offset,period))||[];
+    return candidates.filter(e=>e.day!==offset&&(kind==="both"||e.kind===kind)&&
+      (dir===0||(dir<0?e.day<offset:e.day>offset)))
+      .map(e=>{
+        const state=getState(e.day),ref=exactEvent(offset,e.kind);
+        const gammaRelation=!ref||ref.gamma===null||e.gamma===null?null:
+          ref.gamma===0||e.gamma===0?"zero":ref.gamma*e.gamma<0?"opposite":"same";
+        return {event:{...e},delta:e.day-offset,kin:state.kin+1,castle:state.castle,
+          night:mod(e.day+8,9)+1,code:state.code,gammaRelation};
+      }).sort((a,b)=>Math.abs(a.delta)-Math.abs(b.delta)||a.event.day-b.event.day);
   }
   function jumpSeries(offset){
     relationJump=offset;
@@ -423,6 +481,88 @@
     if(seriesMode==="tritos")note.append(el("div","",m.groupNote));
     note.append(el("div","",r.legend),el("div","",r.matchNote),el("div","",(mode==="saros"?"* "+r.sarosUnknown+". ":"")+r.sourceUnknown));
   }
+  function drawEcho(s){
+    const l=lex(),r=relLex(),w=echoLex();
+    if(echoAnchor===null)echoAnchor=s.offset;
+    const ref=getState(echoAnchor);
+    if(!ref||ref.formation)return;
+    const head=el("div","se-reference");
+    head.append(el("strong","",w.reference+": "+fmt(echoAnchor)));
+    head.append(el("span","","Kin "+(ref.kin+1)+" · G"+(mod(echoAnchor+8,9)+1)+" · "+ref.code));
+    const exact=exactEvent(echoAnchor,"both");
+    head.append(el("span","se-reference-detail",
+      exact?label(exact)+" · "+(exact.source==="nasa"?"NASA":"SE"):ref.range?l[12]:l[9]));
+    if(s.offset!==echoAnchor)head.append(el("span","se-reference-detail",r.selected+": "+fmt(s.offset)));
+    seriesPanel.append(head);
+
+    const opts=el("div","se-echo-options");
+    const select=el("select","se-echo-criterion");
+    select.setAttribute("aria-label",w.match);
+    for(const [i,key] of echoKeys.entries()){
+      const option=el("option","",w.criteria[i]);option.value=key;select.append(option);
+    }
+    select.value=echoCriterion;
+    select.onchange=()=>{echoCriterion=select.value;echoPage=0;render();};
+    const use=btn("se-echo-reference",r.use,()=>{echoAnchor=s.offset;echoPage=0;render();});
+    opts.append(select,use);
+    seriesPanel.append(opts);
+    const directions=el("div","se-echo-directions");
+    for(const [v,title] of [[-1,"‹ "+r.past],[0,w.all],[1,r.future+" ›"]]){
+      const b=btn("se-echo-direction",title,()=>{echoDirection=v;echoPage=0;render();});
+      b.setAttribute("aria-pressed",String(echoDirection===v));directions.append(b);
+    }
+    seriesPanel.append(directions);
+    const rows=getEchoes(echoAnchor,echoCriterion,filter,echoDirection);
+    const numPages=Math.max(1,Math.ceil(rows.length/echoPageSize));
+    echoPage=Math.max(0,Math.min(echoPage,numPages-1));
+    const first=echoPage*echoPageSize;
+    const count=el("div","se-period",w.match+": "+rows.length+(rows.length?" · "+(first+1)+"–"+Math.min(first+echoPageSize,rows.length):""));
+    count.setAttribute("aria-live","polite");seriesPanel.append(count);
+    if(!rows.length){
+      seriesPanel.append(el("div","se-echo-empty",w.empty));
+      note.append(el("div","",w.help));return;
+    }
+    const table=el("table","se-series-table se-echo-table"),thead=el("thead"),tr=el("tr");
+    for(const text of [r.date,r.days,"Kin / G",r.hex,"γ"])tr.append(el("th","",text));
+    thead.append(tr);table.append(thead);
+    const body=el("tbody");
+    for(const row of rows.slice(first,first+echoPageSize)){
+      const e=row.event,tr=el("tr","se-series-row se-echo-row");
+      tr.setAttribute("data-day",String(e.day));
+      if(s.offset===e.day)tr.classList.add("se-series-selected");
+      const date=el("td","se-series-date");
+      const b=btn("se-series-jump",fmt(e.day),()=>jumpSeries(e.day));
+      b.title=label(e)+" · "+sourceLabel(e);
+      date.append(b,el("small","",label(e)+" · "+(e.source==="nasa"?"NASA":"SE")));
+      tr.append(date,el("td","se-series-delta",row.delta>0?"+"+row.delta:String(row.delta)));
+      const kin=el("td","se-series-kin"),badge=el("span","se-kin-badge",String(row.kin));
+      badge.style.background=castleColors[row.castle];badge.style.color=row.castle===2?"#fff":"#161616";
+      kin.append(badge,el("small","se-series-night","G"+row.night));tr.append(kin);
+      const hex=el("td","se-series-hex"),pairs=el("span","se-pair-row");
+      for(const pair of row.code.match(/../g)||[]){
+        const color=bits.indexOf(pair),tile=el("span","se-pair",pair);
+        tile.style.background=colors[color];tile.style.color=color===2?"#fff":"#161616";pairs.append(tile);
+      }
+      hex.append(pairs);tr.append(hex);
+      const gamma=el("td","se-series-gamma",e.gamma===null?"—":(e.gamma>0?"+":"")+e.gamma.toFixed(4));
+      if(row.gammaRelation){
+        const mark=el("small","se-gamma-mark",row.gammaRelation==="opposite"?"↕":row.gammaRelation==="same"?"=":"0");
+        mark.title=r[row.gammaRelation];gamma.append(mark);gamma.title=r[row.gammaRelation];
+      }else if(e.gamma===null)gamma.title=r.unknown;
+      tr.append(gamma);body.append(tr);
+    }
+    table.append(body);seriesPanel.append(table);
+    if(numPages>1){
+      const pagination=el("div","se-echo-pagination");
+      const prev=btn("se-echo-prev","‹",()=>{echoPage--;render();});
+      const next=btn("se-echo-next","›",()=>{echoPage++;render();});
+      prev.disabled=echoPage===0;next.disabled=echoPage===numPages-1;
+      prev.setAttribute("aria-label",w.prev);next.setAttribute("aria-label",w.next);
+      pagination.append(prev,el("span","",w.page+" "+(echoPage+1)+" / "+numPages),next);
+      seriesPanel.append(pagination);
+    }
+    note.append(el("div","",w.help),el("div","",r.legend),el("div","",r.sourceUnknown));
+  }
   function appendCredits(){
     footer.append(el("span","",sourceLex()[2]),el("span","","NASA GSFC · Fred Espenak & Jean Meeus"),el("span","","Swiss Ephemeris · Astrodienst · JPL DE441"));
     if(mode==="mirror"){
@@ -438,22 +578,24 @@
     const l=lex();toggle.textContent=l[0];
     if(!open)return;
     const s=getState(current);
-    if(s?.formation){mode="eclipse";relationAnchor=null;}
-    modebar.replaceChildren(...["eclipse","saros","mirror"].map((k,i)=>{
-      const b=btn("se-mode",relLex().modes[i],()=>{
-        if(mode==="eclipse")relationAnchor=null;
+    if(s?.formation){mode="eclipse";relationAnchor=null;echoAnchor=null;echoPage=0;}
+    modebar.replaceChildren(...["eclipse","saros","mirror","echo"].map((k,i)=>{
+      const b=btn("se-mode",k==="echo"?echoLex().title:relLex().modes[i],()=>{
+        if(mode==="eclipse"||mode==="echo"||k==="echo")relationAnchor=null;
+        if(k==="echo"&&mode!=="echo"){echoAnchor=s.offset;echoPage=0;}
         mode=k;render();
       });
       b.setAttribute("aria-pressed",String(mode===k));b.disabled=k!=="eclipse"&&(!s||s.formation);
       return b;
     }));
     toolbar.replaceChildren(...["both","solar","lunar"].map((k,i)=>{
-      const b=btn("se-filter",l[i+1],()=>{if(filter!==k)relationAnchor=null;filter=k;render();});b.setAttribute("aria-pressed",String(k===filter));return b;
+      const b=btn("se-filter",l[i+1],()=>{if(filter!==k){relationAnchor=null;echoPage=0;}filter=k;render();});b.setAttribute("aria-pressed",String(k===filter));return b;
     }));
     info.replaceChildren();note.replaceChildren();footer.replaceChildren();
     chart.replaceChildren();matrix.replaceChildren();seriesPanel.replaceChildren();
     if(!s||s.stage<0){info.append(el("p","",l[16]));return;}
     const list=filtered();
+    if(mode==="echo"){drawEcho(s);appendCredits();return;}
     if(mode!=="eclipse"){drawSeries(s,list);appendCredits();return;}
     drawRing(s,list);drawMatrix(s);
     info.append(el("strong","",fmt(s.offset)));
@@ -482,7 +624,7 @@
   }
   function update(offset=readOffset()){
     if(!Number.isSafeInteger(offset))return;
-    if(offset!==current&&offset!==relationJump)relationAnchor=null;
+    if(offset!==current&&offset!==relationJump){relationAnchor=null;echoAnchor=null;echoPage=0;}
     current=offset;render();
   }
   function setVisible(visible){
@@ -497,7 +639,7 @@
       window.setSoulkinCubeVisible?.(false);
     }
     open=visible;panel.hidden=!open;toggle.setAttribute("aria-pressed",String(open));
-    if(open){const d=readOffset();if(Number.isSafeInteger(d)){if(d!==current)relationAnchor=null;current=d;}render();}
+    if(open){const d=readOffset();if(Number.isSafeInteger(d)){if(d!==current){relationAnchor=null;echoAnchor=null;echoPage=0;}current=d;}render();}
     return open;
   }
   function mount(){
@@ -515,7 +657,13 @@
 #soulkinEclipsePanel button:disabled{opacity:.5;cursor:default}
 #soulkinEclipsePanel .se-tools{display:flex;gap:6px}
 #soulkinEclipsePanel .se-modes{display:flex;gap:6px;margin-bottom:8px}
-#soulkinEclipsePanel .se-modes button{flex:1}
+#soulkinEclipsePanel .se-modes button{flex:1;min-width:0;white-space:normal;overflow-wrap:anywhere;padding:5px 3px}
+#soulkinEclipsePanel .se-echo-options,#soulkinEclipsePanel .se-echo-directions,#soulkinEclipsePanel .se-echo-pagination{display:flex;gap:6px;align-items:center;margin-top:6px}
+#soulkinEclipsePanel .se-echo-options select{flex:1;min-width:0;max-width:100%;font:13px Arial,sans-serif;color:inherit;background:#fff9;border:1px solid #807263;border-radius:3px;padding:5px 4px}
+#soulkinEclipsePanel .se-echo-options button,#soulkinEclipsePanel .se-echo-directions button{flex:1;min-width:0;font-size:13px;line-height:1.2;padding:5px 3px;white-space:normal;overflow-wrap:anywhere}
+#soulkinEclipsePanel .se-echo-empty{padding:10px 0;font-size:14px}
+#soulkinEclipsePanel .se-echo-pagination{justify-content:space-between;font-size:13px}
+#soulkinEclipsePanel .se-echo-pagination button{min-width:50px;padding:3px 8px}
 #soulkinEclipsePanel .se-series:empty{display:none}
 #soulkinEclipsePanel .se-mirror-variants{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
 #soulkinEclipsePanel .se-mirror-variants button{font-size:13px;line-height:1.2;padding:4px 3px;white-space:normal;overflow-wrap:anywhere;min-width:0}
@@ -538,6 +686,12 @@
 #soulkinEclipsePanel .se-series-table th:nth-child(5){width:23%}
 #soulkinEclipsePanel .se-series-table th:nth-child(6){width:16%}
 #soulkinEclipsePanel .se-series-table td{padding:4px 2px;border-top:1px solid #c8bfa9;vertical-align:middle}
+#soulkinEclipsePanel .se-echo-table th:nth-child(1){width:34%}
+#soulkinEclipsePanel .se-echo-table th:nth-child(2){width:19%}
+#soulkinEclipsePanel .se-echo-table th:nth-child(3){width:11%}
+#soulkinEclipsePanel .se-echo-table th:nth-child(4){width:21%}
+#soulkinEclipsePanel .se-echo-table th:nth-child(5){width:15%}
+#soulkinEclipsePanel .se-echo-table .se-series-delta,#soulkinEclipsePanel .se-echo-table .se-series-gamma{font-size:11px;overflow-wrap:anywhere}
 #soulkinEclipsePanel .se-series-row:nth-child(even){background:#fff8}
 #soulkinEclipsePanel .se-series-row.se-series-selected{background:#fff;box-shadow:inset 0 0 0 2px #5b5140}
 #soulkinEclipsePanel .se-series-date small{display:block;color:#544b3e;font-size:10px;overflow-wrap:anywhere;line-height:1.25;margin-top:3px}
@@ -580,7 +734,7 @@
     byId("languageSelect")?.addEventListener("change",render);
     update();
   }
-  window.SoulkinEclipse={getState,update,setVisible,getSeries,getEvents:()=>events.map(({day,kind,type,source})=>({day,kind,type,source}))};
+  window.SoulkinEclipse={getState,update,setVisible,getSeries,getEchoes,getEvents:()=>events.map(({day,kind,type,source})=>({day,kind,type,source}))};
   window.updateSoulkinEclipse=update;
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount,{once:true});else mount();
 })();
