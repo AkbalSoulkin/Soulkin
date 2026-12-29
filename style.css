@@ -909,3 +909,96 @@ body,
 #soulkinEclipsePanel > .se-footer{
   grid-area: footer;
 }
+
+/* ===== ECLIPSE LAYOUT FIX ===== */
+
+#app #soulkinEclipsePanel:not([hidden]) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 6px;
+    overflow-x: hidden;
+}
+
+#app #soulkinEclipsePanel > div {
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    order: 0 !important;
+}
+
+#app #soulkinEclipsePanel > div:empty {
+    display: none !important;
+}
+
+/* Mode boven filter */
+
+#app #soulkinEclipsePanel > .se-modes {
+    order: -2 !important;
+    margin-bottom: 0;
+}
+
+#app #soulkinEclipsePanel > .se-tools {
+    order: -1 !important;
+}
+
+/* Volledige breedte voor Saros en Mirror */
+
+#app #soulkinEclipsePanel .se-series {
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+}
+
+#soulkinEclipsePanel .se-reference {
+    margin: 4px 0 8px;
+}
+
+#soulkinEclipsePanel .se-series-controls {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 5px;
+}
+
+#soulkinEclipsePanel .se-series-controls button {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Tabel */
+
+#soulkinEclipsePanel .se-series-table {
+    width: 100% !important;
+    table-layout: fixed;
+    font-size: 13px;
+}
+
+#soulkinEclipsePanel .se-series-table th {
+    font-size: 12px;
+    overflow-wrap: normal;
+    word-break: normal;
+}
+
+#soulkinEclipsePanel .se-series-table td {
+    padding: 4px 2px;
+}
+
+#soulkinEclipsePanel .se-pair-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2px;
+}
+
+#soulkinEclipsePanel .se-pair {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+}
+
+/* Oorspronkelijke eclips-cirkel */
+
+#app #soulkinEclipsePanel > .se-chart {
+    max-width: 390px;
+    margin: 0 auto;
+}
