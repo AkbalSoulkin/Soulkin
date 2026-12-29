@@ -540,9 +540,14 @@ function goToDate(){
   const year =
     Number(document.getElementById("yearInput").value);
 
-  if(!day || !month || !year){
-    return;
-  }
+  if(
+  !day ||
+  !month ||
+  !Number.isSafeInteger(year) ||
+  document.getElementById("yearInput").value.trim() === ""
+){
+  return;
+}
 
 const targetDays =
   daysFromCivil(year, month, day);
