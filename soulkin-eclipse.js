@@ -16,6 +16,11 @@
  * Full research metadata and 6 model-only overlap candidates remain in the separate JSON.
  * Saros: mean period 6585.321 days; same Saros series where identifiers exist.
  * Mirror: 11960 days (46 Tzolkin rounds; Dresden Codex interval).
+ * Mirror subcycles: Triple Tritos (135 synodic months per step, 3986.629515 d)
+ * and Inex (358 synodic months, 10571.950862 d).
+ * Mean synodic month 29.530589 d. All offsets are rounded from the
+ * reference event, not chained from previously matched dates.
+ * Eclipse-cycle reference: https://webspace.science.uu.nl/~gent0113/eclipse/eclipsecycles_cycles.htm
  * Matches use TT catalog days, not local eclipse visibility. Gamma sign is
  * a geometric north/south indicator, not proof of an exact mirrored path.
  */
@@ -112,6 +117,32 @@
       matchNote:"Без совпадения показана расчётная дата, а не прогноз затмения.",sourceUnknown:"SE = Swiss Ephemeris; нет данных гаммы и Сароса."}
   };
   relationWords.ja=relationWords.jp;
+  const mirrorWords={
+    en:{variants:["Full cycle","Triple Tritos","Inex"],tritos:"3 × 135 lunar months · 3,986.630 days per step · two full Mirror rounds · ±1 day",
+      inex:"358 lunar months · 10,571.951 days · opposite lunar nodes · ±1 day",
+      boundary:"End of a Triple Tritos group (three steps)",groupNote:"Highlighted rows mark every third step. Gamma signs are compared with the reference eclipse, not the preceding row."},
+    nl:{variants:["Volledige cyclus","Triple Tritos","Inex"],tritos:"3 × 135 maanmaanden · 3.986,630 dagen per stap · twee volledige Spiegel-ronden · ±1 dag",
+      inex:"358 maanmaanden · 10.571,951 dagen · tegengestelde maanknopen · ±1 dag",
+      boundary:"Einde van een Triple Tritos-groep (drie stappen)",groupNote:"Gemarkeerde rijen tonen iedere derde stap. Gamma-tekens worden vergeleken met de referentie-eclips, niet met de vorige rij."},
+    tr:{variants:["Tam döngü","Üçlü Tritos","Inex"],tritos:"3 × 135 kameri ay · adım başına 3.986,630 gün · iki tam Ayna döngüsü · ±1 gün",
+      inex:"358 kameri ay · 10.571,951 gün · karşıt Ay düğümleri · ±1 gün",
+      boundary:"Üçlü Tritos grubunun sonu (üç adım)",groupNote:"İşaretli satırlar her üçüncü adımı gösterir. Gama işaretleri önceki satırla değil, referans tutulmayla karşılaştırılır."},
+    jp:{variants:["全周期","トリプル・トリトス","イネックス"],tritos:"3 × 135朔望月 · 1ステップ3,986.630日 · ミラー2周期 · ±1日",
+      inex:"358朔望月 · 10,571.951日 · 反対側の月の交点 · ±1日",
+      boundary:"トリプル・トリトスの区切り（3ステップ）",groupNote:"強調した行は3ステップごとの区切りです。ガンマの符号は直前の行ではなく、基準の食と比較します。"},
+    ru:{variants:["Полный цикл","Тройной тритос","Инекс"],tritos:"3 × 135 лунных месяцев · 3 986,630 дня на шаг · два полных цикла зеркала · ±1 день",
+      inex:"358 лунных месяцев · 10 571,951 дня · противоположные лунные узлы · ±1 день",
+      boundary:"Конец группы тройного тритоса (три шага)",groupNote:"Выделена каждая третья строка. Знаки гаммы сравниваются с опорным затмением, а не с предыдущей строкой."}
+  };
+  mirrorWords.ja=mirrorWords.jp;
+  const mirrorLex=()=>mirrorWords[byId("languageSelect")?.value] || mirrorWords.en;
+  const synodicMonth=29.530589;
+  const seriesPeriods=Object.freeze({
+    saros:{period:6585.321,tolerance:2,rows:9},
+    mirror:{period:11960,tolerance:1,rows:9},
+    tritos:{period:135*synodicMonth,tolerance:1,rows:7},
+    inex:{period:358*synodicMonth,tolerance:1,rows:9}
+  });
   const relLex=()=>relationWords[byId("languageSelect")?.value] || relationWords.en;
   const byId = id=>document.getElementById(id);
   const lex = ()=>words[byId("languageSelect")?.value] || words.en;
@@ -134,7 +165,7 @@
   const anchor=()=>typeof LOWER_HEXAGRAM_START_DAY==="number" ?
     LOWER_HEXAGRAM_START_DAY : -6305684100820;
   let current=null, filter="both", open=false, panel, toggle, toolbar, chart, info, matrix, note, footer;
-  let mode="eclipse", direction=1, relationAnchor=null, relationJump=null, modebar, seriesPanel;
+  let mode="eclipse", mirrorVariant="mirror", direction=1, relationAnchor=null, relationJump=null, modebar, seriesPanel;
   function getState(offset) {
     if(!Number.isSafeInteger(offset))return null;
     const d=offset-anchor(), i=mod(d,64);
@@ -201,11 +232,10 @@
   }
   function inCatalog(day){return day>=minDay&&day<=maxDay;}
   function matchSeries(ref,mode,dir){
-    if(!ref||!["mirror","saros"].includes(mode))return [];
-    const period=mode==="mirror"?11960:6585.321;
-    const tolerance=mode==="mirror"?1:2;
+    if(!ref||!Object.hasOwn(seriesPeriods,mode))return [];
+    const {period,tolerance,rows}=seriesPeriods[mode];
     const list=eventLists[ref.kind];
-    return Array.from({length:9},(_,i)=>{
+    return Array.from({length:rows},(_,i)=>{
       const step=i*(dir<0?-1:1);
       const expected=ref.day+Math.round(period*step);
       const outside=!inCatalog(expected);
@@ -222,7 +252,8 @@
         ref.gamma===0||event.gamma===0?"zero":ref.gamma*event.gamma<0?"opposite":"same";
       return {step,expected,outside,event:event?{...event}:null,delta:event?event.day-expected:null,
         kin:state.kin+1,castle:state.castle,code:state.code,night:mod((event?event.day:expected)+8,9)+1,
-        gammaRelation,sarosVerified:mode==="saros"&&!!event&&ref.saros!==null&&event.saros===ref.saros};
+        gammaRelation,sarosVerified:mode==="saros"&&!!event&&ref.saros!==null&&event.saros===ref.saros,
+        mirrorBoundary:mode==="tritos"&&i>0&&i%3===0};
     });
   }
   function getSeries(offset,mode="mirror",dir=1,kind="both"){
@@ -319,7 +350,18 @@
     matrix.append(grid);
   }
   function drawSeries(s,list){
-    const l=lex(), r=relLex();
+    const l=lex(), r=relLex(), m=mirrorLex();
+    const seriesMode=mode==="mirror"?mirrorVariant:mode;
+    if(mode==="mirror"){
+      const variants=el("div","se-mirror-variants");
+      for(const [index,key] of ["mirror","tritos","inex"].entries()){
+        const b=btn("se-mirror-variant",m.variants[index],()=>{mirrorVariant=key;render();});
+        b.setAttribute("aria-pressed",String(mirrorVariant===key));
+        b.setAttribute("data-variant",key);
+        variants.append(b);
+      }
+      seriesPanel.append(variants);
+    }
     if(!s.range){info.append(el("strong","",fmt(s.offset)),el("div","se-status",l[9]));return;}
     if(!relationAnchor)relationAnchor=nearestEvent(s.offset,list);
     const ref=relationAnchor;
@@ -336,19 +378,25 @@
       el("span","",label(ref)+" · "+(ref.source==="nasa"?"NASA":"SE")+(mode==="saros"&&ref.saros!==null?" · Saros "+ref.saros:"")));
     if(s.offset!==ref.day)heading.append(el("span","se-reference-detail",
       r.selected+": "+fmt(s.offset)+(nearestEvent(s.offset,list)?.day===ref.day?" · "+r.nearest:"")));
-    seriesPanel.append(heading,buttons,el("div","se-period",mode==="mirror"?r.mirrorInfo:r.sarosInfo));
+    const periodInfo=seriesMode==="saros"?r.sarosInfo:seriesMode==="mirror"?r.mirrorInfo:m[seriesMode];
+    seriesPanel.append(heading,buttons,el("div","se-period",periodInfo));
     const table=el("table","se-series-table"),thead=el("thead"),tr=el("tr");
     for(const h of ["#",r.date,r.days,"Kin / G",r.hex,"γ"])tr.append(el("th","",h));
     thead.append(tr);table.append(thead);
     const body=el("tbody");
-    for(const row of matchSeries(ref,mode,direction)){
+    for(const row of matchSeries(ref,seriesMode,direction)){
       const e=row.event;
       const tr=el("tr","se-series-row");
       tr.setAttribute("data-step",String(row.step));
       const date=e?e.day:row.expected;
       if(s.offset===date)tr.classList.add("se-series-selected");
       if(!e)tr.classList.add("se-series-missing");
-      tr.append(el("td","se-series-step",row.step>0?"+"+row.step:String(row.step)));
+      const stepCell=el("td","se-series-step",row.step>0?"+"+row.step:String(row.step));
+      if(row.mirrorBoundary){
+        tr.classList.add("se-mirror-boundary");
+        stepCell.title=m.boundary;
+      }
+      tr.append(stepCell);
       const td=el("td","se-series-date");
       const dateButton=btn("se-series-jump",fmt(date),()=>jumpSeries(date));
       dateButton.disabled=row.outside;
@@ -372,10 +420,18 @@
       tr.append(gamma);body.append(tr);
     }
     table.append(body);seriesPanel.append(table);
+    if(seriesMode==="tritos")note.append(el("div","",m.groupNote));
     note.append(el("div","",r.legend),el("div","",r.matchNote),el("div","",(mode==="saros"?"* "+r.sarosUnknown+". ":"")+r.sourceUnknown));
   }
   function appendCredits(){
     footer.append(el("span","",sourceLex()[2]),el("span","","NASA GSFC · Fred Espenak & Jean Meeus"),el("span","","Swiss Ephemeris · Astrodienst · JPL DE441"));
+    if(mode==="mirror"){
+      const source=el("a","se-cycle-source","A Catalogue of Eclipse Cycles · Utrecht");
+      source.setAttribute("href","https://webspace.science.uu.nl/~gent0113/eclipse/eclipsecycles_cycles.htm");
+      source.setAttribute("target","_blank");
+      source.setAttribute("rel","noopener noreferrer");
+      footer.append(source);
+    }
   }
   function render() {
     if(!panel)return;
@@ -461,6 +517,11 @@
 #soulkinEclipsePanel .se-modes{display:flex;gap:6px;margin-bottom:8px}
 #soulkinEclipsePanel .se-modes button{flex:1}
 #soulkinEclipsePanel .se-series:empty{display:none}
+#soulkinEclipsePanel .se-mirror-variants{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+#soulkinEclipsePanel .se-mirror-variants button{font-size:13px;line-height:1.2;padding:4px 3px;white-space:normal;overflow-wrap:anywhere;min-width:0}
+#soulkinEclipsePanel .se-mirror-boundary td{border-top:2px solid #857256}
+#soulkinEclipsePanel .se-mirror-boundary .se-series-step{font-weight:bold;background:#e6d9c0}
+#soulkinEclipsePanel .se-cycle-source{color:inherit;text-decoration:underline}
 #soulkinEclipsePanel .se-reference{display:flex;flex-direction:column;gap:3px;margin:12px 0 8px;font-size:15px}
 #soulkinEclipsePanel .se-reference span{font-size:13px}
 #soulkinEclipsePanel .se-reference-detail{color:#655b4b}
