@@ -22,6 +22,7 @@
  * Mean synodic month 29.530589 d. All offsets are rounded from the
  * reference event, not chained from previously matched dates.
  * Eclipse-cycle reference: https://webspace.science.uu.nl/~gent0113/eclipse/eclipsecycles_cycles.htm
+ * Parallel (v10): 18 fixed and 34 variable exact-day closed route pairs.
  * Tone Geometry (v9): exact-day research patterns, one tone back per link;
  * 5 selected squares, 12 cubes, 4 networks; G and System fixed along each edge.
  * Geometry (v8.1): unchanged 4×4 letter layout; colour-normalised relative tiles;
@@ -593,7 +594,7 @@
   const geoLocale=()=>({en:"en",nl:"nl",tr:"tr",jp:"ja",ja:"ja",ru:"ru"})[byId("languageSelect")?.value]||"en";
   const geoNum=n=>n.toLocaleString(geoLocale());
   let geometryView="absolute",geometryExplore=null,geometryRouteStart=null,geometryLetterFilter="all",geometryCache=null;
-  function resetGeometry(){geometryExplore=null;geometryRouteStart=null;resetTone();}
+  function resetGeometry(){geometryExplore=null;geometryRouteStart=null;resetTone();resetParallel();}
   function rotatePairs(code,step){
     return (code.match(/../g)||[]).map(b=>bits[mod(bits.indexOf(b)+step,4)]).join("");
   }
@@ -966,15 +967,177 @@
     return (toneGraphs()[key]||[]).map(({byDay,...g})=>JSON.parse(JSON.stringify(g)));
   }
 
+  // Parallel — 52 closed 13-step route pairs from the exact-day catalog.
+  // Fixed: 18; Flexible includes those 18 plus 34 variable-offset pairs.
+  // A/B are dates in the catalog, not new astronomical predictions.
+  const parallelPatterns=[{"mode":"fixed","days":[[176029,1231837],[619549,1675357],[838429,1894237],[840157,1895965],[841885,1897693],[1173085,2228893],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1838941,2894749],[2170141,3225949],[2171869,3227677],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"fixed","days":[[176029,1231837],[619549,1675357],[838429,1894237],[840157,1895965],[841885,1897693],[1173085,2228893],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1838941,2894749],[2170141,3225949],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"fixed","days":[[176029,1231837],[619549,1675357],[838429,1894237],[840157,1895965],[841885,1897693],[1173085,2228893],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1838941,2894749],[2282461,3338269],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"fixed","days":[[176029,1231837],[619549,1675357],[838429,1894237],[840157,1895965],[841885,1897693],[1173085,2228893],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1951261,3007069],[2170141,3225949],[2171869,3227677],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"fixed","days":[[176029,1231837],[619549,1675357],[838429,1894237],[840157,1895965],[841885,1897693],[1173085,2228893],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1951261,3007069],[2170141,3225949],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"fixed","days":[[176029,1231837],[619549,1675357],[838429,1894237],[840157,1895965],[841885,1897693],[1173085,2228893],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1951261,3007069],[2282461,3338269],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"fixed","days":[[176029,1231837],[619549,1675357],[838429,1894237],[840157,1895965],[841885,1897693],[1285405,2341213],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1838941,2894749],[2170141,3225949],[2171869,3227677],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"fixed","days":[[176029,1231837],[619549,1675357],[838429,1894237],[840157,1895965],[841885,1897693],[1285405,2341213],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1838941,2894749],[2170141,3225949],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"fixed","days":[[176029,1231837],[619549,1675357],[838429,1894237],[840157,1895965],[841885,1897693],[1285405,2341213],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1838941,2894749],[2282461,3338269],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"fixed","days":[[176029,1231837],[619549,1675357],[838429,1894237],[840157,1895965],[841885,1897693],[1285405,2341213],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1951261,3007069],[2170141,3225949],[2171869,3227677],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"fixed","days":[[176029,1231837],[619549,1675357],[838429,1894237],[840157,1895965],[841885,1897693],[1285405,2341213],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1951261,3007069],[2170141,3225949],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"fixed","days":[[176029,1231837],[619549,1675357],[838429,1894237],[840157,1895965],[841885,1897693],[1285405,2341213],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1951261,3007069],[2282461,3338269],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"fixed","days":[[130094,1185902],[461294,1517102],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1458350,2514158],[1460078,2515886],[1903598,2959406],[1905326,2961134],[2236526,3292334],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"fixed","days":[[130094,1185902],[461294,1517102],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1458350,2514158],[1901870,2957678],[1903598,2959406],[1905326,2961134],[2236526,3292334],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"fixed","days":[[130094,1185902],[461294,1517102],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1570670,2626478],[1901870,2957678],[1903598,2959406],[1905326,2961134],[2236526,3292334],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"fixed","days":[[130094,1185902],[573614,1629422],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1458350,2514158],[1460078,2515886],[1903598,2959406],[1905326,2961134],[2236526,3292334],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"fixed","days":[[130094,1185902],[573614,1629422],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1458350,2514158],[1901870,2957678],[1903598,2959406],[1905326,2961134],[2236526,3292334],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"fixed","days":[[130094,1185902],[573614,1629422],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1570670,2626478],[1901870,2957678],[1903598,2959406],[1905326,2961134],[2236526,3292334],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"variable","days":[[176029,1231837],[619549,1450717],[838429,1894237],[840157,1895965],[841885,1897693],[1173085,2228893],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1838941,2894749],[2170141,3225949],[2171869,3227677],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"variable","days":[[176029,1231837],[619549,1450717],[838429,1894237],[840157,1895965],[841885,1897693],[1173085,2228893],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1838941,2894749],[2170141,3225949],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"variable","days":[[176029,1231837],[619549,1450717],[838429,1894237],[840157,1895965],[841885,1897693],[1173085,2228893],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1838941,2894749],[2282461,3338269],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"variable","days":[[176029,1231837],[619549,1450717],[838429,1894237],[840157,1895965],[841885,1897693],[1173085,2228893],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1951261,3007069],[2170141,3225949],[2171869,3227677],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"variable","days":[[176029,1231837],[619549,1450717],[838429,1894237],[840157,1895965],[841885,1897693],[1173085,2228893],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1951261,3007069],[2170141,3225949],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"variable","days":[[176029,1231837],[619549,1450717],[838429,1894237],[840157,1895965],[841885,1897693],[1173085,2228893],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1951261,3007069],[2282461,3338269],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"variable","days":[[176029,1231837],[619549,1450717],[838429,1894237],[840157,1895965],[841885,1897693],[1285405,2341213],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1838941,2894749],[2170141,3225949],[2171869,3227677],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"variable","days":[[176029,1231837],[619549,1450717],[838429,1894237],[840157,1895965],[841885,1897693],[1285405,2341213],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1838941,2894749],[2170141,3225949],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"variable","days":[[176029,1231837],[619549,1450717],[838429,1894237],[840157,1895965],[841885,1897693],[1285405,2341213],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1838941,2894749],[2282461,3338269],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"variable","days":[[176029,1231837],[619549,1450717],[838429,1894237],[840157,1895965],[841885,1897693],[1285405,2341213],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1951261,3007069],[2170141,3225949],[2171869,3227677],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"variable","days":[[176029,1231837],[619549,1450717],[838429,1894237],[840157,1895965],[841885,1897693],[1285405,2341213],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1951261,3007069],[2170141,3225949],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"variable","days":[[176029,1231837],[619549,1450717],[838429,1894237],[840157,1895965],[841885,1897693],[1285405,2341213],[1504285,2560093],[1506013,2561821],[1507741,2563549],[1951261,3007069],[2282461,3338269],[2501341,3557149],[2615389,3671197],[2946589,4002397]],"sounds":["ʃo","ĩ","ʃ","ʒ","ʃa","ʒa","ʃi","ʒu","ʃe","ʒo","ʒi","ʃu","ʒe","ʃo"]},{"mode":"variable","days":[[130094,1185902],[461294,1517102],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1458350,2514158],[1460078,2515886],[1903598,2959406],[1905326,2961134],[2124206,3404654],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"variable","days":[[130094,1185902],[461294,1517102],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1458350,2514158],[1901870,2957678],[1903598,2959406],[1905326,2961134],[2124206,3404654],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"variable","days":[[130094,1185902],[461294,1517102],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1458350,2738798],[1901870,2957678],[1903598,2959406],[1905326,2961134],[2124206,3404654],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"variable","days":[[130094,1185902],[461294,1517102],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1458350,2738798],[1901870,2957678],[1903598,2959406],[1905326,2961134],[2236526,3292334],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"variable","days":[[130094,1185902],[461294,1517102],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1570670,2626478],[1901870,2957678],[1903598,2959406],[1905326,2961134],[2124206,3404654],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"variable","days":[[130094,1185902],[573614,1629422],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1458350,2514158],[1460078,2515886],[1903598,2959406],[1905326,2961134],[2124206,3404654],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"variable","days":[[130094,1185902],[573614,1629422],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1458350,2514158],[1901870,2957678],[1903598,2959406],[1905326,2961134],[2124206,3404654],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"variable","days":[[130094,1185902],[573614,1629422],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1458350,2738798],[1901870,2957678],[1903598,2959406],[1905326,2961134],[2124206,3404654],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"variable","days":[[130094,1185902],[573614,1629422],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1458350,2738798],[1901870,2957678],[1903598,2959406],[1905326,2961134],[2236526,3292334],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"variable","days":[[130094,1185902],[573614,1629422],[904814,1960622],[1236014,2291822],[1237742,2293550],[1239470,2295278],[1570670,2626478],[1901870,2957678],[1903598,2959406],[1905326,2961134],[2124206,3404654],[2350574,3406382],[2569454,3625262],[3012974,4068782]],"sounds":["ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ","ɖ","ʈa","ɖa","ʈi"]},{"mode":"variable","days":[[-1696402,520046],[-1365202,851246],[-1034002,1182446],[-1032274,1184174],[-1030546,1185902],[-811666,1629422],[-480466,1960622],[-149266,2291822],[-147538,2293550],[-145810,2295278],[185390,2626478],[516590,2957678],[518318,2959406],[961838,3402926]],"sounds":["ʈ","ɖ","ʈa","ɖa","ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ"]},{"mode":"variable","days":[[-1696402,520046],[-1365202,851246],[-1034002,1182446],[-1032274,1184174],[-1030546,1185902],[-811666,1629422],[-480466,1960622],[-149266,2291822],[-147538,2293550],[-145810,2295278],[297710,2514158],[516590,2957678],[518318,2959406],[961838,3402926]],"sounds":["ʈ","ɖ","ʈa","ɖa","ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ"]},{"mode":"variable","days":[[-1696402,520046],[-1365202,851246],[-1034002,1182446],[-1032274,1184174],[-1030546,1185902],[-811666,1629422],[-480466,1960622],[-149266,2291822],[-147538,2293550],[-145810,2295278],[297710,2738798],[516590,2957678],[518318,2959406],[961838,3402926]],"sounds":["ʈ","ɖ","ʈa","ɖa","ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ"]},{"mode":"variable","days":[[-1696402,520046],[-1365202,851246],[-1034002,1182446],[-1032274,1184174],[-1030546,1185902],[-811666,1629422],[-368146,1848302],[-149266,2291822],[-147538,2293550],[-145810,2295278],[185390,2626478],[516590,2957678],[518318,2959406],[961838,3402926]],"sounds":["ʈ","ɖ","ʈa","ɖa","ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ"]},{"mode":"variable","days":[[-1696402,520046],[-1365202,851246],[-1034002,1182446],[-1032274,1184174],[-1030546,1185902],[-811666,1629422],[-368146,1848302],[-149266,2291822],[-147538,2293550],[-145810,2295278],[297710,2514158],[516590,2957678],[518318,2959406],[961838,3402926]],"sounds":["ʈ","ɖ","ʈa","ɖa","ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ"]},{"mode":"variable","days":[[-1696402,520046],[-1365202,851246],[-1034002,1182446],[-1032274,1184174],[-1030546,1185902],[-811666,1629422],[-368146,1848302],[-149266,2291822],[-147538,2293550],[-145810,2295278],[297710,2738798],[516590,2957678],[518318,2959406],[961838,3402926]],"sounds":["ʈ","ɖ","ʈa","ɖa","ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ"]},{"mode":"variable","days":[[-1696402,520046],[-1365202,851246],[-1034002,1182446],[-1032274,1184174],[-1030546,1185902],[-699346,1517102],[-480466,1960622],[-149266,2291822],[-147538,2293550],[-145810,2295278],[185390,2626478],[516590,2957678],[518318,2959406],[961838,3402926]],"sounds":["ʈ","ɖ","ʈa","ɖa","ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ"]},{"mode":"variable","days":[[-1696402,520046],[-1365202,851246],[-1034002,1182446],[-1032274,1184174],[-1030546,1185902],[-699346,1517102],[-480466,1960622],[-149266,2291822],[-147538,2293550],[-145810,2295278],[297710,2514158],[516590,2957678],[518318,2959406],[961838,3402926]],"sounds":["ʈ","ɖ","ʈa","ɖa","ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ"]},{"mode":"variable","days":[[-1696402,520046],[-1365202,851246],[-1034002,1182446],[-1032274,1184174],[-1030546,1185902],[-699346,1517102],[-480466,1960622],[-149266,2291822],[-147538,2293550],[-145810,2295278],[297710,2738798],[516590,2957678],[518318,2959406],[961838,3402926]],"sounds":["ʈ","ɖ","ʈa","ɖa","ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ"]},{"mode":"variable","days":[[-1696402,520046],[-1365202,851246],[-1034002,1182446],[-1032274,1184174],[-1030546,1185902],[-699346,1517102],[-368146,1848302],[-149266,2291822],[-147538,2293550],[-145810,2295278],[185390,2626478],[516590,2957678],[518318,2959406],[961838,3402926]],"sounds":["ʈ","ɖ","ʈa","ɖa","ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ"]},{"mode":"variable","days":[[-1696402,520046],[-1365202,851246],[-1034002,1182446],[-1032274,1184174],[-1030546,1185902],[-699346,1517102],[-368146,1848302],[-149266,2291822],[-147538,2293550],[-145810,2295278],[297710,2514158],[516590,2957678],[518318,2959406],[961838,3402926]],"sounds":["ʈ","ɖ","ʈa","ɖa","ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ"]},{"mode":"variable","days":[[-1696402,520046],[-1365202,851246],[-1034002,1182446],[-1032274,1184174],[-1030546,1185902],[-699346,1517102],[-368146,1848302],[-149266,2291822],[-147538,2293550],[-145810,2295278],[297710,2738798],[516590,2957678],[518318,2959406],[961838,3402926]],"sounds":["ʈ","ɖ","ʈa","ɖa","ʈi","ɖu","ʈe","ɖo","ɖi","ʈu","ɖe","ʈo","ɑ̃","ʈ"]}];
+  const parallelWords={
+    en:{title:"Parallel",fixed:"Fixed",flexible:"Flexible",variable:"Variable",route:"Route",step:"Step",wave:"Wave",sound:"Sound",earlier:"Earlier",later:"Later",offset:"Difference",days:"days",closed:"Closed · 13 steps",previous:"Previous step",next:"Next step",empty:"No matching patterns for this calendar anchor.",note:"Same tone, night lord, hexagrams, eclipse kind and phonetic code on both routes. The central pentagon is the castle; both pentagrams follow Soulkin's rotation. Selected catalog matches, not new astronomical predictions.",variableNote:"Flexible includes fixed routes; the date difference may change by multiples of 37,440 days.",fixedNote:"The date difference stays constant throughout the route."},
+    nl:{title:"Parallel",fixed:"Vast",flexible:"Flexibel",variable:"Variabel",route:"Route",step:"Stap",wave:"Reeks",sound:"Klank",earlier:"Eerder",later:"Later",offset:"Verschil",days:"dagen",closed:"Gesloten · 13 stappen",previous:"Vorige stap",next:"Volgende stap",empty:"Geen passende patronen voor dit kalenderanker.",note:"Beide routes hebben dezelfde toon, Night Lord, hexagrammen, eclipssoort en fonetische code. Het centrale pentagon is het kasteel; beide pentagrammen volgen de rotatie van Soulkin. Geselecteerde catalogusovereenkomsten, geen nieuwe astronomische voorspellingen.",variableNote:"Flexibel bevat ook de vaste routes; het datumverschil kan met veelvouden van 37.440 dagen veranderen.",fixedNote:"Het datumverschil blijft de hele route gelijk."},
+    tr:{title:"Paralel",fixed:"Sabit",flexible:"Esnek",variable:"Değişken",route:"Rota",step:"Adım",wave:"Dizi",sound:"Ses",earlier:"Önceki",later:"Sonraki",offset:"Fark",days:"gün",closed:"Kapalı · 13 adım",previous:"Önceki adım",next:"Sonraki adım",empty:"Bu takvim başlangıcı için eşleşen desen yok.",note:"İki rotada da ton, gece lordu, heksagramlar, tutulma türü ve fonetik kod aynıdır. Ortadaki beşgen kaleyi gösterir; pentagramlar Soulkin'in dönüşünü izler. Katalog eşleşmeleridir, yeni astronomik tahminler değildir.",variableNote:"Esnek, sabit rotaları da içerir; tarih farkı 37.440 günün katlarıyla değişebilir.",fixedNote:"Tarih farkı rota boyunca sabit kalır."},
+    jp:{title:"並行",fixed:"固定",flexible:"可変",variable:"変動",route:"経路",step:"ステップ",wave:"周期",sound:"音",earlier:"前の時期",later:"後の時期",offset:"日数差",days:"日",closed:"閉じた経路・13ステップ",previous:"前のステップ",next:"次のステップ",empty:"この暦の基準日に一致するパターンはありません。",note:"両経路でトーン、夜の主、六十四卦、食の種類、音声コードが一致します。中央の五角形は城を表し、五芒星はSoulkinの回転に従います。カタログ内の一致であり、新たな天文予測ではありません。",variableNote:"可変には固定経路も含まれます。日数差は37,440日の倍数だけ変化できます。",fixedNote:"日数差は経路全体で一定です。"},
+    ru:{title:"Параллель",fixed:"Постоянный",flexible:"Гибкий",variable:"Переменный",route:"Маршрут",step:"Шаг",wave:"Серия",sound:"Звук",earlier:"Раньше",later:"Позже",offset:"Разница",days:"дней",closed:"Замкнутый · 13 шагов",previous:"Предыдущий шаг",next:"Следующий шаг",empty:"Нет подходящих узоров для этой точки отсчёта календаря.",note:"В обоих маршрутах совпадают тон, владыка ночи, гексаграммы, вид затмения и фонетический код. Центральный пятиугольник — замок; пентаграммы следуют вращению Soulkin. Это совпадения в каталоге, а не новые астрономические прогнозы.",variableNote:"Гибкий режим включает постоянные маршруты; разница дат может меняться на величины, кратные 37 440 дням.",fixedNote:"Разница дат постоянна на протяжении маршрута."}
+  };
+  parallelWords.ja=parallelWords.jp;
+  const parallelLex=()=>parallelWords[byId("languageSelect")?.value]||parallelWords.en;
+  let parallelMode="flexible",parallelIndex=null,parallelStep=0,parallelCache=null;
+  function resetParallel(){parallelIndex=null;parallelStep=0;}
+  function parallelRoutes(){
+    if(parallelCache?.origin===anchor())return parallelCache.routes;
+    const routes=[];
+    for(const [index,p] of parallelPatterns.entries()){
+      const rows=p.days.map(([a,b],step)=>({step,a:toneEvent(a),b:toneEvent(b),sound:p.sounds[step],delta:b-a}));
+      const valid=rows.length===14&&rows.every((r,i)=>{
+        if(!r.a||!r.b||!r.sound||r.delta<=0)return false;
+        const {a,b}=r,k=(a.kin-1),kb=b.kin-1;
+        if(a.tone!==b.tone||a.g!==b.g||a.system!==b.system||a.yinYang!==b.yinYang||
+          a.kind!==b.kind||mod(kb-k,260)!==208||mod(r.delta-rows[0].delta,37440)!==0)return false;
+        if(i){const prev=rows[i-1];if(!prev.a||!prev.b)return false;
+          for(const [now,past] of [[a,prev.a],[b,prev.b]]){
+            const d=now.day-past.day;
+            if(d<=0||d>1057536||mod(d,7488)!==1728||now.g!==past.g||now.system!==past.system||mod(now.tone-past.tone,13)!==12)return false;
+          }
+        }
+        return true;
+      });
+      if(!valid||rows[0].a.kin!==rows[13].a.kin||rows[0].b.kin!==rows[13].b.kin)continue;
+      const fixed=rows.every(r=>r.delta===rows[0].delta);
+      if(fixed!==(p.mode==="fixed"))continue;
+      routes.push({index,fixed,rows});
+    }
+    parallelCache={origin:anchor(),routes};return routes;
+  }
+  function getParallelRoutes(mode="flexible"){
+    return JSON.parse(JSON.stringify(parallelRoutes().filter(r=>mode==="fixed"?r.fixed:mode==="variable"?!r.fixed:true)));
+  }
+  // Coordinates from Soulkin's original rotGroup. If present, read the
+  // actual polygon coordinates, cycle and pts from the parent mechanism.
+  const parallelPolygons=[
+    ["greenPoint","0,250 -57,76 58,76",4],
+    ["redPoint","-238,77 -91,-30 -57,76",0],
+    ["whitePoint","-147,-202 -91,-30 0,-95",1],
+    ["bluePoint","147,-202 91,-29 0,-95",2],
+    ["yellowPoint","238,77 58,76 91,-29",3]
+  ];
+  const parallelPoints=[[0,250],[-147,-202],[238,77],[-238,77],[147,-202]];
+  function parallelMechanism(n){
+    const k=n.kin-1,wave=Math.floor(k/13),tone=k%13;
+    let position=mod(2*wave+tone,5),rotation=mod(wave,5)*72;
+    if(typeof cycle!=="undefined"&&Number.isFinite(cycle?.[k]?.rot)&&Number.isInteger(cycle?.[k]?.pos)){
+      position=mod(cycle[k].pos,5);rotation=cycle[k].rot;
+    }
+    let point=parallelPoints[position];
+    if(typeof pts!=="undefined"&&Array.isArray(pts?.[position])&&pts[position].length>=2&&pts[position].slice(0,2).every(Number.isFinite))point=pts[position];
+    return {castle:Math.floor(k/52),wave:wave%4+1,rotation,position,point};
+  }
+  function parallelPentagram(n){
+    const st=parallelMechanism(n);
+    const svg=svgEl("svg",{class:"se-parallel-svg",viewBox:"-270 -270 540 540",width:540,height:540,role:"img","aria-label":lex()[5]+" "+(st.castle+1)+" · "+fmt(n.day)});
+    svg.setAttribute("data-castle",st.castle+1);svg.setAttribute("data-rotation",st.rotation);svg.setAttribute("data-position",st.position);
+    const group=svgEl("g",{transform:"rotate("+st.rotation+")"});
+    for(const [id,fallback,c] of parallelPolygons){
+      const shape=byId(id)?.getAttribute("points")||fallback;
+      group.append(svgEl("polygon",{points:shape,fill:castleColors[c],"fill-opacity":.8,stroke:"#554936","stroke-width":2}));
+    }
+    group.append(svgEl("polygon",{class:"se-parallel-core",points:byId("castleCore")?.getAttribute("points")||"0,-95 91,-29 58,76 -57,76 -91,-30",fill:castleColors[st.castle],"fill-opacity":.85,stroke:"#554936","stroke-width":2.5}));
+    group.append(svgEl("path",{d:"M 0 250 L -147 -202 L 238 77 L -238 77 L 147 -202 Z",fill:"none",stroke:"#554936","stroke-width":1.5,opacity:.65}));
+    group.append(svgEl("circle",{class:"se-parallel-dot",cx:st.point[0],cy:st.point[1],r:12,fill:n.tone%2?"#fff":"#171717",stroke:"#29241d","stroke-width":3}));
+    svg.append(group);return svg;
+  }
+  function parallelKin(n){
+    const c=Math.floor((n.kin-1)/52),b=el("span","se-parallel-kin",String(n.kin));
+    b.style.background=castleColors[c];b.style.color=c===2?"#fff":"#161616";return b;
+  }
+  function parallelNearest(route,offset){
+    let best={step:0,distance:Infinity};
+    for(const r of route.rows){
+      const distance=Math.min(Math.abs(r.a.day-offset),Math.abs(r.b.day-offset));
+      if(distance<best.distance)best={step:r.step,distance};
+    }
+    return best;
+  }
+  function drawParallel(s){
+    const w=parallelLex(),tw=toneLex(),block=el("div","se-parallel se-tone");
+    const all=parallelRoutes(),list=all.filter(r=>parallelMode!=="fixed"||r.fixed);
+    const modes=el("div","se-parallel-modes");
+    for(const m of ["fixed","flexible"]){
+      const n=m==="fixed"?all.filter(r=>r.fixed).length:all.length;
+      const b=btn("se-parallel-mode",w[m]+" · "+n,()=>{
+        const selected=all.find(r=>r.index===parallelIndex);
+        parallelMode=m;if(m==="fixed"&&!selected?.fixed)resetParallel();render();
+      });b.setAttribute("aria-pressed",String(parallelMode===m));modes.append(b);
+    }
+    block.append(modes);
+    if(!list.length){block.append(el("div","se-geo-caption",w.empty));seriesPanel.append(block);return;}
+    let route=list.find(r=>r.index===parallelIndex);
+    if(!route){
+      route=list.reduce((a,b)=>parallelNearest(a,s.offset).distance<=parallelNearest(b,s.offset).distance?a:b);
+      parallelIndex=route.index;parallelStep=parallelNearest(route,s.offset).step;
+    }
+    parallelStep=Math.max(0,Math.min(13,parallelStep));
+    const selected=route.rows[parallelStep];
+    const status=el("div","se-tone-status");status.append(el("span","",tw.selected+": "+fmt(s.offset)),btn("se-parallel-use",tw.use,()=>{resetParallel();render();}));block.append(status);
+    const label=el("label","",w.route),row=el("div","se-tone-route-row");
+    const routePosition=list.indexOf(route);
+    const choose=i=>{const r=list[i];if(!r)return;parallelIndex=r.index;parallelStep=parallelNearest(r,s.offset).step;render();};
+    const prevRoute=btn("se-parallel-route-prev","‹",()=>choose(routePosition-1)),nextRoute=btn("se-parallel-route-next","›",()=>choose(routePosition+1));
+    prevRoute.disabled=routePosition===0;nextRoute.disabled=routePosition===list.length-1;
+    prevRoute.setAttribute("aria-label",tw.back);nextRoute.setAttribute("aria-label",tw.next);
+    row.append(prevRoute,toneSelect(list.map((r,i)=>[i,w.route+" "+(i+1)+" · "+(r.fixed?w.fixed:w.variable)+" · "+fmt(r.rows[0].a.day)]),routePosition,"se-parallel-route",w.route,choose),nextRoute);label.append(row);block.append(label);
+    const meta=el("div","se-tone-meta");meta.append(el("strong","",w.closed),el("span","",route.fixed?w.fixed:w.variable));block.append(meta);
+    const controls=el("div","se-parallel-stepnav");
+    const selectStep=step=>{parallelStep=step;render();};
+    const back=btn("se-parallel-prev","‹",()=>selectStep(parallelStep-1)),forward=btn("se-parallel-next","›",()=>selectStep(parallelStep+1));
+    back.disabled=parallelStep===0;forward.disabled=parallelStep===13;
+    back.setAttribute("aria-label",w.previous);forward.setAttribute("aria-label",w.next);
+    controls.append(back,el("strong","",w.step+" "+parallelStep+" / 13 · T"+selected.a.tone+" · G"+selected.a.g+" · "+w.wave+" "+parallelMechanism(selected.a).wave),forward);block.append(controls);
+    const diagrams=el("div","se-parallel-diagrams");
+    const go=(n,step)=>{parallelStep=step;jumpSeries(n.day);};
+    for(const [n,name] of [[selected.a,"A"],[selected.b,"B"]]){
+      const group=el("div","se-parallel-diagram");
+      group.append(el("div","se-parallel-side",name+" · "+(name==="A"?w.earlier:w.later)),parallelPentagram(n));
+      const d=btn("se-parallel-go",fmt(n.day),()=>go(n,parallelStep));d.setAttribute("data-day",n.day);
+      d.setAttribute("aria-pressed",String(s.offset===n.day));d.title=(n.kind==="solar"?tw.sun:tw.moon)+" · "+(n.source==="nasa"?"NASA":"SE");
+      const info=el("div","se-parallel-identity");info.append(el("span","","Kin"),parallelKin(n),el("span","",lex()[5]+" "+(parallelMechanism(n).castle+1)));
+      group.append(d,info,el("small","se-parallel-source",(n.kind==="solar"?"☉ "+tw.sun:"☾ "+tw.moon)+" · "+(n.source==="nasa"?"NASA":"SE")));diagrams.append(group);
+    }
+    block.append(diagrams);
+    const sound=el("div","se-parallel-sound");sound.append(el("span","",w.sound),el("strong","",selected.sound),el("span","",w.offset+": "+geoNum(selected.delta)+" "+w.days));block.append(sound);
+    const codes=el("div","se-tone-codes");
+    for(const [name,value] of [[tw.system,selected.a.system],[tw.combined,selected.a.yinYang],[tw.relation,selected.a.relation]]){
+      const cell=el("div","se-tone-code");cell.append(el("span","",name),geoTiles(value));codes.append(cell);
+    }
+    block.append(codes);
+    const table=el("table","se-parallel-table"),head=el("thead"),tr=el("tr");
+    for(const word of [w.step,"T · G","A","B",w.offset])tr.append(el("th","",word));head.append(tr);table.append(head);
+    const body=el("tbody");
+    for(const r of route.rows){
+      const line=el("tr","se-parallel-row");line.setAttribute("data-step",r.step);
+      if(r.step===parallelStep)line.classList.add("se-parallel-selected");
+      const step=el("td","");const b=btn("se-parallel-step",String(r.step),()=>selectStep(r.step));b.setAttribute("aria-pressed",String(r.step===parallelStep));step.append(b);
+      line.append(step,el("td","",r.a.tone+" · "+r.a.g));
+      for(const n of [r.a,r.b]){
+        const cell=el("td",""),d=btn("se-parallel-date",fmt(n.day),()=>go(n,r.step));
+        d.setAttribute("data-day",n.day);d.setAttribute("aria-pressed",String(s.offset===n.day));d.title=(n.kind==="solar"?tw.sun:tw.moon)+" · "+(n.source==="nasa"?"NASA":"SE");
+        const kin=el("div","se-parallel-rowkin");kin.append(parallelKin(n),el("small","",n.kind==="solar"?"☉":"☾"));
+        cell.append(d,kin);line.append(cell);
+      }
+      line.append(el("td","",geoNum(r.delta)));body.append(line);
+    }
+    table.append(body);block.append(table);
+    block.append(el("div","se-geo-caption",route.fixed?w.fixedNote:w.variableNote),el("div","se-geo-caption",tw.relationHelp),el("div","se-geo-caption",w.note));
+    seriesPanel.append(block);
+  }
+
   function drawGeometry(s){
     if(!s||s.formation||!s.code)return;
     const w=geoLex(),modes=el("div","se-geo-modes");
-    for(const [i,key] of ["absolute","relative","rotation","tone"].entries()){
-      const b=btn("se-geo-mode",key==="tone"?toneLex().title:w.views[i],()=>{geometryView=key;render();});
+    for(const [i,key] of ["absolute","relative","rotation","tone","parallel"].entries()){
+      const b=btn("se-geo-mode",key==="parallel"?parallelLex().title:key==="tone"?toneLex().title:w.views[i],()=>{geometryView=key;render();});
       b.setAttribute("aria-pressed",String(key===geometryView));modes.append(b);
     }
     seriesPanel.append(modes);
-    if(geometryView==="tone")drawToneGeometry(s);else if(geometryView==="rotation")drawGeoRotation(s);else drawGeoExplorer(s,geometryView==="relative");
+    if(geometryView==="parallel")drawParallel(s);else if(geometryView==="tone")drawToneGeometry(s);else if(geometryView==="rotation")drawGeoRotation(s);else drawGeoExplorer(s,geometryView==="relative");
   }
 
   function appendCredits(){
@@ -1216,6 +1379,34 @@
 #soulkinEclipsePanel .se-tone-code .se-geo-pairs{max-width:108px}
 #soulkinEclipsePanel .se-tone-code .se-geo-pair{font-size:13px;padding:4px 0}
 
+
+#soulkinEclipsePanel .se-geo-modes button{min-width:0;white-space:normal;overflow-wrap:anywhere}
+#soulkinEclipsePanel .se-parallel-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+#soulkinEclipsePanel .se-parallel-stepnav{display:grid;grid-template-columns:36px minmax(0,1fr) 36px;gap:6px;align-items:center;text-align:center;font-size:13px}
+#soulkinEclipsePanel .se-parallel-diagrams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#soulkinEclipsePanel .se-parallel-diagram{display:grid;justify-items:center;gap:3px;min-width:0;border:1px solid #c7b89a;background:#fff5;border-radius:4px;padding:5px}
+#soulkinEclipsePanel .se-parallel-side{font-size:12px;color:#625841}
+#soulkinEclipsePanel svg.se-parallel-svg{position:static!important;inset:auto!important;transform:none!important;display:block;width:100%!important;height:auto!important;max-width:175px;margin:0 auto;overflow:hidden}
+#soulkinEclipsePanel .se-parallel-go{width:100%;font-size:15px;font-weight:bold}
+#soulkinEclipsePanel .se-parallel-identity{display:flex;align-items:center;justify-content:center;gap:4px;font-size:12px;flex-wrap:wrap}
+#soulkinEclipsePanel .se-parallel-kin{display:inline-block;min-width:25px;padding:2px 3px;border:1px solid #807263;text-align:center;font-weight:bold;font-variant-numeric:tabular-nums}
+#soulkinEclipsePanel .se-parallel-source{font-size:11px;color:#625841}
+#soulkinEclipsePanel .se-parallel-sound{display:flex;justify-content:center;align-items:center;gap:9px;flex-wrap:wrap;font-size:12px}
+#soulkinEclipsePanel .se-parallel-sound strong{font:500 26px Arial,sans-serif}
+#soulkinEclipsePanel .se-parallel-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:12px;text-align:center;font-variant-numeric:tabular-nums}
+#soulkinEclipsePanel .se-parallel-table th{background:#d9ccb3;padding:4px 2px;font-size:11px;overflow-wrap:anywhere}
+#soulkinEclipsePanel .se-parallel-table th:nth-child(1){width:8%}
+#soulkinEclipsePanel .se-parallel-table th:nth-child(2){width:11%}
+#soulkinEclipsePanel .se-parallel-table th:nth-child(3),#soulkinEclipsePanel .se-parallel-table th:nth-child(4){width:29%}
+#soulkinEclipsePanel .se-parallel-table th:nth-child(5){width:23%}
+#soulkinEclipsePanel .se-parallel-table td{padding:3px 2px;border-bottom:1px solid #c8bfa9;vertical-align:middle}
+#soulkinEclipsePanel .se-parallel-table tr:nth-child(even){background:#fff8}
+#soulkinEclipsePanel .se-parallel-table tr.se-parallel-selected{background:#fff;box-shadow:inset 0 0 0 2px #756347}
+#soulkinEclipsePanel .se-parallel-date{width:100%;padding:3px 2px;font-size:12px;white-space:nowrap}
+#soulkinEclipsePanel .se-parallel-step{width:100%;padding:3px 1px;font-size:12px}
+#soulkinEclipsePanel .se-parallel-rowkin{display:flex;align-items:center;justify-content:center;gap:3px;margin-top:1px;font-size:10px}
+#soulkinEclipsePanel .se-parallel-rowkin .se-parallel-kin{padding:1px 2px}
+
 `;
     document.head.append(css);
     toggle=btn("longCountLevel",lex()[0],()=>setVisible(!open));toggle.id="eclipseButton";toggle.setAttribute("aria-pressed","false");
@@ -1232,7 +1423,7 @@
     byId("languageSelect")?.addEventListener("change",render);
     update();
   }
-  window.SoulkinEclipse={getState,update,setVisible,getSeries,getEchoes,getGeometry:geometryDescribe,getRotations,getToneGeometry,getEvents:()=>events.map(({day,kind,type,source})=>({day,kind,type,source}))};
+  window.SoulkinEclipse={getState,update,setVisible,getSeries,getEchoes,getGeometry:geometryDescribe,getRotations,getToneGeometry,getParallelRoutes,getEvents:()=>events.map(({day,kind,type,source})=>({day,kind,type,source}))};
   window.updateSoulkinEclipse=update;
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount,{once:true});else mount();
 })();
