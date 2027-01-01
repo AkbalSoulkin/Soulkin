@@ -22,6 +22,8 @@
  * Mean synodic month 29.530589 d. All offsets are rounded from the
  * reference event, not chained from previously matched dates.
  * Eclipse-cycle reference: https://webspace.science.uu.nl/~gent0113/eclipse/eclipsecycles_cycles.htm
+ * Dresden (v11): exact 11,960-day Night Lord layers; castle paths and one translated cube witness.
+ * https://pmc.ncbi.nlm.nih.gov/articles/PMC13141895/
  * Parallel (v10): 18 fixed and 34 variable exact-day closed route pairs.
  * Tone Geometry (v9): exact-day research patterns, one tone back per link;
  * 5 selected squares, 12 cubes, 4 networks; G and System fixed along each edge.
@@ -1140,8 +1142,210 @@
     if(geometryView==="parallel")drawParallel(s);else if(geometryView==="tone")drawToneGeometry(s);else if(geometryView==="rotation")drawGeoRotation(s);else drawGeoExplorer(s,geometryView==="relative");
   }
 
+  // Dresden: exact TT dates, derived from the same packed catalog, on demand.
+  // The documented 11,960-day interval preserves Kin and moves G backward one step.
+  const dresdenPeriod=11960,dresdenA=-426348,dresdenB=207792;
+  const dresdenWords={
+    en:{title:"Dresden",views:["Night Lords","Castles","Cubes"],all:"All sources",nasa:"NASA only",pattern:"Pattern",nearest:"Nearest to selected date",empty:"No complete pattern in this selection.",run:"Exact 11,960-day intervals · same Kin and eclipse type per column.",castle:"Each column advances one castle; eclipse type alternates.",cube:"Eight system hexagrams per row. The first trigram alternates; * marks a constant-XOR cube.",return:"Return",closure:"Same Kin, G and system hexagram; opposite eclipse type after five castle steps.",model:"Includes calculated eclipses outside NASA coverage.",detail:"Selected eclipse",go:"Go to date",source:"Dresden Codex · eclipse-table research",fixed:"First trigram",patterns:"patterns",inspect:"Select a cell to inspect its full date and hexagrams.",nasaLabel:"NASA",seLabel:"SE"},
+    nl:{title:"Dresden",views:["Night Lords","Kastelen","Kubussen"],all:"Alle bronnen",nasa:"Alleen NASA",pattern:"Patroon",nearest:"Dichtstbij gekozen datum",empty:"Geen volledig patroon in deze selectie.",run:"Exact 11.960 dagen · dezelfde Kin en eclipssoort per kolom.",castle:"Elke volgende kolom gaat één kasteel verder; de eclipssoort wisselt.",cube:"Acht systeemhexagrammen per rij. Het eerste trigram wisselt; * markeert een kubus met constante XOR.",return:"Terugkeer",closure:"Dezelfde Kin, G en systeemhexagram; tegengestelde eclipssoort na vijf kasteelstappen.",model:"Bevat berekende eclipsen buiten het NASA-bereik.",detail:"Geselecteerde eclips",go:"Ga naar datum",source:"Dresden Codex · onderzoek eclipsentabel",fixed:"Eerste trigram",patterns:"patronen",inspect:"Selecteer een vakje voor de volledige datum en hexagrammen.",nasaLabel:"NASA",seLabel:"SE"},
+    tr:{title:"Dresden",views:["Gece Lordları","Kaleler","Küpler"],all:"Tüm kaynaklar",nasa:"Yalnızca NASA",pattern:"Desen",nearest:"Seçilen tarihe en yakın",empty:"Bu seçimde tam desen yok.",run:"Tam 11.960 gün · her sütunda aynı Kin ve tutulma türü.",castle:"Her sütun bir sonraki kaleye geçer; tutulma türü değişir.",cube:"Her satırda sekiz sistem heksagramı. İlk trigram değişir; * sabit XOR küpünü gösterir.",return:"Dönüş",closure:"Beş kale adımından sonra aynı Kin, G ve sistem heksagramı; karşıt tutulma türü.",model:"NASA kapsamı dışında hesaplanmış tutulmalar içerir.",detail:"Seçilen tutulma",go:"Tarihe git",source:"Dresden Kodeksi · tutulma tablosu araştırması",fixed:"İlk trigram",patterns:"desen",inspect:"Tam tarih ve heksagramları görmek için bir hücre seçin.",nasaLabel:"NASA",seLabel:"SE"},
+    jp:{title:"ドレスデン",views:["夜の神々","城","キューブ"],all:"全データ",nasa:"NASAのみ",pattern:"パターン",nearest:"選択日に最も近い",empty:"この条件では完全なパターンがありません。",run:"正確に11,960日間隔・各列のキンと食の種類は同じです。",castle:"列ごとに次の城へ進み、日食と月食が交互に現れます。",cube:"各行に8つのシステム六十四卦。最初の八卦が交互に変わり、* は一定のXORを持つキューブです。",return:"回帰",closure:"城を5回進むとキン・G・システム六十四卦が一致し、食の種類が逆になります。",model:"NASAの範囲外の計算による食を含みます。",detail:"選択した食",go:"日付へ移動",source:"ドレスデン絵文書・食の表の研究",fixed:"最初の八卦",patterns:"件",inspect:"セルを選択すると日付と六十四卦を確認できます。",nasaLabel:"NASA",seLabel:"SE"},
+    ru:{title:"Дрезден",views:["Владыки ночи","Замки","Кубы"],all:"Все источники",nasa:"Только NASA",pattern:"Схема",nearest:"Ближайшая к выбранной дате",empty:"Нет полной схемы для этого выбора.",run:"Ровно 11 960 дней · одинаковые кин и тип затмения в столбце.",castle:"Каждый столбец переходит к следующему замку; тип затмения чередуется.",cube:"В строке восемь гексаграмм системы. Первая триграмма чередуется; * отмечает куб с постоянным XOR.",return:"Возврат",closure:"После пяти переходов совпадают кин, G и гексаграмма; тип затмения противоположный.",model:"Включены расчётные затмения вне каталога NASA.",detail:"Выбранное затмение",go:"Перейти к дате",source:"Дрезденский кодекс · исследование таблицы затмений",fixed:"Первая триграмма",patterns:"схем",inspect:"Выберите ячейку, чтобы увидеть дату и гексаграммы.",nasaLabel:"NASA",seLabel:"SE"}
+  };
+  dresdenWords.ja=dresdenWords.jp;
+  const dresdenLex=()=>dresdenWords[byId("languageSelect")?.value]||dresdenWords.en;
+  let dresdenView="g",dresdenSource="all",dresdenColumns=5,dresdenReturn=false;
+  let dresdenCase=null,dresdenSelected=null,dresdenCache=null;
+  function resetDresden(){dresdenCase=null;dresdenSelected=null;}
+  function dresdenBase(){
+    if(dresdenCache)return dresdenCache;
+    const map=new Map(events.map(e=>[e.day,e])),chains=[],byStart=new Map();
+    for(const e of events){
+      let nasa=e.source==="nasa",valid=true;
+      for(let j=1;j<9;j++){
+        const next=map.get(e.day+j*dresdenPeriod);
+        if(next?.kind!==e.kind){valid=false;break;}
+        nasa=nasa&&next.source==="nasa";
+      }
+      if(!valid)continue;
+      const r={start:e.day,roots:[e.day],word:"",nasa,rows:9};
+      const next=map.get(e.day+9*dresdenPeriod);
+      r.returning=next?.kind===e.kind;r.returnNASA=r.returning&&nasa&&next.source==="nasa";
+      chains.push(r);byStart.set(e.day,r);
+    }
+    dresdenCache={map,chains,byStart,routes:new Map()};
+    return dresdenCache;
+  }
+  function dresdenCastleRoutes(cols){
+    const c=dresdenBase();
+    if(c.routes.has(cols))return c.routes.get(cols);
+    if(!Number.isInteger(cols)||cols<2||cols>6)return [];
+    const result=[];
+    const visit=(root,roots,word,nasa)=>{
+      if(roots.length===cols){
+        if(cols===6&&word.split("A").length!==5)return; // 4A+B: exact calendar closure
+        result.push({start:root,roots:roots.slice(),word,nasa,rows:9});return;
+      }
+      const prev=roots.at(-1),kind=c.map.get(prev).kind;
+      for(const [letter,lag] of [["A",dresdenA],["B",dresdenB]]){
+        const next=prev+lag,p=c.byStart.get(next);
+        if(!p||c.map.get(next).kind===kind)continue;
+        // Exact calendar check against the active Soulkin anchor.
+        if(mod(getState(next).castle-getState(prev).castle,5)!==1)continue;
+        visit(root,[...roots,next],word+letter,nasa&&p.nasa);
+      }
+    };
+    for(const p of c.chains)visit(p.start,p.roots,"",p.nasa);
+    c.routes.set(cols,result);return result;
+  }
+  function dresdenCubeCases(){
+    const c=dresdenBase();
+    if(c.cubes)return c.cubes;
+    // The single complete nine-layer translated cube found in the prior strict-cube scan.
+    // These are research offsets, not a new astronomical prediction. Revalidate each cell.
+    const start=Date.UTC(4805,9,27)/MS-base,axes=[dresdenA,dresdenB,2968992];
+    const roots=Array.from({length:8},(_,m)=>start+axes.reduce((a,d,i)=>a+((m>>i)&1)*d,0));
+    const ok=roots.every(v=>c.byStart.has(v))&&roots.every((v,m)=>
+      (c.map.get(v).kind!==c.map.get(start).kind)===Boolean(((m&1)+((m>>1)&1)+((m>>2)&1))%2));
+    if(!ok){c.cubes=[];return c.cubes;}
+    const r={start,roots,word:"",nasa:roots.every(v=>c.byStart.get(v).nasa),rows:9,axes,
+      returning:roots.every(v=>c.byStart.get(v).returning),returnNASA:roots.every(v=>c.byStart.get(v).returnNASA)};
+    const ds=new Set(roots.flatMap(v=>Array.from({length:9},(_,i)=>v+i*dresdenPeriod)));
+    // Keep eight actual system codes with one shared prefix and one Yin/Yang per layer.
+    const valid=ds.size===72&&Array.from({length:9},(_,i)=>roots.map(v=>toneEvent(v+i*dresdenPeriod))).every(line=>
+      line.every(Boolean)&&new Set(line.map(n=>n.system)).size===8&&
+      new Set(line.map(n=>n.system.slice(0,3))).size===1&&new Set(line.map(n=>n.yinYang)).size===1);
+    c.cubes=valid?[r]:[];return c.cubes;
+  }
+  function dresdenPatterns(view="g",columns=5,source="all"){
+    const rows=view==="g"?dresdenBase().chains:view==="castle"?dresdenCastleRoutes(columns):view==="cube"?dresdenCubeCases():[];
+    return source==="nasa"?rows.filter(r=>r.nasa):rows;
+  }
+  function dresdenPatternRows(r,showReturn=false,source="all"){
+    if(!r)return [];
+    const count=r.rows+(showReturn&&(source==="nasa"?r.returnNASA:r.returning)?1:0);
+    return Array.from({length:count},(_,i)=>r.roots.map(v=>toneEvent(v+i*dresdenPeriod)));
+  }
+  function dresdenXor(line){
+    if(line.length!==8)return false;
+    const a=line.map(n=>parseInt(n.system,2)),m=[a[0]^a[1],a[0]^a[2],a[0]^a[4]];
+    return new Set(a).size===8&&a.every((v,i)=>m.every((x,j)=>(i>>j)&1||(v^a[i|(1<<j)])===x));
+  }
+  function getDresdenPatterns(view="g",columns=5,source="all"){
+    return dresdenPatterns(view,columns,source).map(r=>({...r,roots:[...r.roots],axes:r.axes?[...r.axes]:undefined}));
+  }
+  function getDresdenPattern(view="g",index=0,columns=5,source="all",showReturn=false){
+    const r=dresdenPatterns(view,columns,source)[index];
+    return r?{...r,roots:[...r.roots],rows:dresdenPatternRows(r,showReturn,source)}:null;
+  }
+  function dresdenNearest(list,offset,showReturn){
+    let best={index:0,day:null,distance:Infinity,center:Infinity};
+    for(const [index,r] of list.entries()){
+      const n=9+(showReturn&&(dresdenSource==="nasa"?r.returnNASA:r.returning)?1:0);
+      for(const root of r.roots){
+        const k=Math.max(0,Math.min(n-1,Math.round((offset-root)/dresdenPeriod)));
+        const day=root+k*dresdenPeriod,distance=Math.abs(day-offset),center=Math.abs(k-(n-1)/2);
+        if(distance<best.distance||(distance===best.distance&&center<best.center))best={index,day,distance,center};
+      }
+    }
+    return best;
+  }
+  function dresdenSelect(items,value,cls,onchange){
+    const s=el("select",cls);
+    for(const [v,label] of items){const o=el("option","",label);o.value=String(v);s.append(o);}
+    s.value=String(value);s.onchange=()=>onchange(s.value);return s;
+  }
+  function drawDresden(s){
+    const w=dresdenLex(),l=lex(),block=el("div","se-dresden");
+    const tabs=el("div","se-dresden-tabs");
+    for(const [i,key] of ["g","castle","cube"].entries()){
+      const b=btn("se-dresden-tab",w.views[i],()=>{dresdenView=key;resetDresden();render();});
+      b.setAttribute("aria-pressed",String(dresdenView===key));tabs.append(b);
+    }
+    block.append(tabs);
+    const opts=el("div","se-dresden-options");
+    const src=dresdenSelect([["all",w.all],["nasa",w.nasa]],dresdenSource,"se-dresden-source",v=>{dresdenSource=v;resetDresden();render();});
+    src.setAttribute("aria-label",w.all+" / "+w.nasa);opts.append(src);
+    if(dresdenView==="castle"){
+      const cols=dresdenSelect([2,3,4,5,6].map(n=>[n,"9 × "+n+(n===6?" · "+w.return:"")]),dresdenColumns,"se-dresden-columns",v=>{dresdenColumns=+v;resetDresden();render();});
+      cols.setAttribute("aria-label",w.views[1]);opts.append(cols);
+    }else{
+      const b=btn("se-dresden-return",w.return,()=>{dresdenReturn=!dresdenReturn;resetDresden();render();});
+      b.setAttribute("aria-pressed",String(dresdenReturn));opts.append(b);
+    }
+    block.append(opts);
+    const list=dresdenPatterns(dresdenView,dresdenColumns,dresdenSource).filter(r=>dresdenView==="castle"||!dresdenReturn||(dresdenSource==="nasa"?r.returnNASA:r.returning));
+    const status=el("div","se-dresden-status");status.append(el("span","",l[4]+": "+fmt(s.offset)),btn("se-dresden-nearest",w.nearest,()=>{resetDresden();render();}));block.append(status);
+    if(!list.length){block.append(el("p","se-dresden-empty",w.empty));seriesPanel.append(block);return;}
+    if(dresdenCase===null||dresdenCase>=list.length){
+      const near=dresdenNearest(list,s.offset,dresdenReturn);dresdenCase=near.index;dresdenSelected=near.day;
+    }
+    const r=list[dresdenCase],rows=dresdenPatternRows(r,dresdenReturn,dresdenSource);
+    const nodes=rows.flat(),chosen=nodes.find(n=>n.day===dresdenSelected)||nodes.reduce((a,b)=>Math.abs(a.day-s.offset)<=Math.abs(b.day-s.offset)?a:b);
+    dresdenSelected=chosen.day;
+    const nav=el("div","se-dresden-nav");
+    const select=i=>{dresdenCase=Math.max(0,Math.min(list.length-1,i));dresdenSelected=null;render();};
+    const prev=btn("se-dresden-prev","‹",()=>select(dresdenCase-1)),next=btn("se-dresden-next","›",()=>select(dresdenCase+1));
+    prev.disabled=dresdenCase===0;next.disabled=dresdenCase===list.length-1;
+    prev.setAttribute("aria-label",l[10]);next.setAttribute("aria-label",l[11]);
+    const field=el("input","se-dresden-index");field.type="number";field.min=1;field.max=list.length;field.step=1;field.value=String(dresdenCase+1);
+    field.setAttribute("aria-label",w.pattern);field.onchange=()=>{const v=Number(field.value);if(Number.isInteger(v))select(v-1);else field.value=String(dresdenCase+1);};
+    const position=el("div","se-dresden-position");position.append(field,el("span","","/ "+geoNum(list.length)));
+    nav.append(prev,position,next);block.append(nav);
+    const meta=el("div","se-dresden-meta");meta.append(el("strong","",rows.length+" × "+r.roots.length+" · "+geoNum(new Set(nodes.map(n=>n.day)).size)),el("span","",w.run));
+    if(r.word)meta.append(el("span","",r.word.split("").join(" · ")+" — "+w.castle));
+    if(dresdenView==="castle"&&dresdenColumns===6)meta.append(el("span","",w.closure));
+    if(dresdenView==="cube")meta.append(el("span","",w.cube));
+    block.append(meta);
+    const table=el("table","se-dresden-table"),head=el("thead"),tr=el("tr");
+    table.setAttribute("data-view",dresdenView);tr.append(el("th","se-dresden-ghead","G"));
+    for(const n of rows[0]){
+      const castle=getState(n.day).castle,cell=el("th","se-dresden-column");
+      cell.style.background=castleColors[castle];cell.style.color=castle===2?"#fff":"#161616";
+      cell.append(el("strong","","Kin "+n.kin),el("small","",(n.kind==="solar"?"☉":"☾")+" · "+(castle+1)));
+      cell.title=l[5]+" "+(castle+1)+" · "+label(n);tr.append(cell);
+    }
+    head.append(tr);table.append(head);
+    const body=el("tbody");
+    for(const [i,line] of rows.entries()){
+      const row=el("tr","se-dresden-row"),g=el("th","se-dresden-g","G"+line[0].g+(i===9?" ↻":""));
+      if(dresdenView==="cube")g.append(el("small","",line[0].system.slice(0,3)+(dresdenXor(line)?"*":"")));
+      row.append(g);
+      for(const n of line){
+        const td=el("td",""),b=btn("se-dresden-cell","",()=>{dresdenSelected=n.day;render();});
+        b.setAttribute("data-day",String(n.day));b.setAttribute("aria-pressed",String(n.day===chosen.day));
+        if(n.day===s.offset)b.classList.add("se-dresden-current");
+        b.title=fmt(n.day)+" · "+label(n)+" · "+sourceLabel(n)+" · "+l[6]+" "+n.system+" · Yin/Yang "+n.yinYang;
+        b.setAttribute("aria-label",b.title);
+        if(dresdenView==="cube")b.append(el("strong","",n.system.slice(3)),el("small","",fmt(n.day).split("/").at(-1)));
+        else{
+          b.append(el("span","se-dresden-date",fmt(n.day)));
+          if(dresdenView==="g")b.append(geoTiles(n.system),el("small","",n.source==="nasa"?w.nasaLabel:w.seLabel));
+        }
+        td.append(b);row.append(td);
+      }
+      body.append(row);
+    }
+    table.append(body);block.append(table);
+    const detail=el("div","se-dresden-detail"),line=el("div","se-dresden-detailhead");
+    line.append(el("strong","",fmt(chosen.day)),btn("se-dresden-go",w.go,()=>jumpSeries(chosen.day)));detail.append(line);
+    detail.append(el("span","","Kin "+chosen.kin+" · T"+chosen.tone+" · G"+chosen.g+" · "+label(chosen)+" · "+sourceLabel(chosen)));
+    const codes=el("div","se-dresden-codes");
+    for(const [name,value] of [[l[6],chosen.system],["Yin + Yang",chosen.yinYang]]){
+      const col=el("div","");col.append(el("span","",name),geoTiles(value));codes.append(col);
+    }
+    detail.append(codes);block.append(detail);
+    if(nodes.some(n=>n.source!=="nasa"))block.append(el("div","se-dresden-meta",w.model));
+    seriesPanel.append(block);note.append(el("div","",w.inspect));
+  }
+
   function appendCredits(){
     footer.append(el("span","",sourceLex()[2]),el("span","","NASA GSFC · Fred Espenak & Jean Meeus"),el("span","","Swiss Ephemeris · Astrodienst · JPL DE441"));
+    if(mode==="dresden"){
+      const link=el("a","se-cycle-source",dresdenLex().source);
+      link.setAttribute("href","https://pmc.ncbi.nlm.nih.gov/articles/PMC13141895/");
+      link.setAttribute("target","_blank");link.setAttribute("rel","noopener noreferrer");footer.append(link);
+    }
     if(mode==="mirror"){
       const source=el("a","se-cycle-source","A Catalogue of Eclipse Cycles · Utrecht");
       source.setAttribute("href","https://webspace.science.uu.nl/~gent0113/eclipse/eclipsecycles_cycles.htm");
@@ -1155,18 +1359,19 @@
     const l=lex();toggle.textContent=l[0];
     if(!open)return;
     const s=getState(current);
-    if(s?.formation){mode="eclipse";relationAnchor=null;echoAnchor=null;echoPage=0;resetGeometry();}
-    modebar.replaceChildren(...["eclipse","saros","mirror","echo","geometry"].map((k,i)=>{
-      const b=btn("se-mode",k==="geometry"?geoLex().title:k==="echo"?echoLex().title:relLex().modes[i],()=>{
+    if(s?.formation){mode="eclipse";relationAnchor=null;echoAnchor=null;echoPage=0;resetGeometry();resetDresden();}
+    modebar.replaceChildren(...["eclipse","saros","mirror","echo","geometry","dresden"].map((k,i)=>{
+      const b=btn("se-mode",k==="dresden"?dresdenLex().title:k==="geometry"?geoLex().title:k==="echo"?echoLex().title:relLex().modes[i],()=>{
         if(mode==="eclipse"||mode==="echo"||k==="echo")relationAnchor=null;
         if(k==="echo"&&mode!=="echo"){echoAnchor=s.offset;echoPage=0;}
         if(k==="geometry"&&mode!=="geometry"){resetGeometry();relationAnchor=null;}
+        if(k==="dresden"&&mode!=="dresden")resetDresden();
         mode=k;render();
       });
       b.setAttribute("aria-pressed",String(mode===k));b.disabled=k!=="eclipse"&&(!s||s.formation);
       return b;
     }));
-    toolbar.hidden=mode==="geometry";
+    toolbar.hidden=mode==="geometry"||mode==="dresden";
     toolbar.replaceChildren(...["both","solar","lunar"].map((k,i)=>{
       const b=btn("se-filter",l[i+1],()=>{if(filter!==k){relationAnchor=null;echoPage=0;}filter=k;render();});b.setAttribute("aria-pressed",String(k===filter));return b;
     }));
@@ -1174,6 +1379,7 @@
     chart.replaceChildren();matrix.replaceChildren();seriesPanel.replaceChildren();
     if(!s||s.stage<0){info.append(el("p","",l[16]));return;}
     const list=filtered();
+    if(mode==="dresden"){drawDresden(s);appendCredits();return;}
     if(mode==="geometry"){drawGeometry(s);appendCredits();return;}
     if(mode==="echo"){drawEcho(s);appendCredits();return;}
     if(mode!=="eclipse"){drawSeries(s,list);appendCredits();return;}
@@ -1204,7 +1410,7 @@
   }
   function update(offset=readOffset()){
     if(!Number.isSafeInteger(offset))return;
-    if(offset!==current&&offset!==relationJump){relationAnchor=null;echoAnchor=null;echoPage=0;resetGeometry();}
+    if(offset!==current&&offset!==relationJump){relationAnchor=null;echoAnchor=null;echoPage=0;resetGeometry();resetDresden();}
     current=offset;render();
   }
   function setVisible(visible){
@@ -1219,7 +1425,7 @@
       window.setSoulkinCubeVisible?.(false);
     }
     open=visible;panel.hidden=!open;toggle.setAttribute("aria-pressed",String(open));
-    if(open){const d=readOffset();if(Number.isSafeInteger(d)){if(d!==current){relationAnchor=null;echoAnchor=null;echoPage=0;resetGeometry();}current=d;}render();}
+    if(open){const d=readOffset();if(Number.isSafeInteger(d)){if(d!==current){relationAnchor=null;echoAnchor=null;echoPage=0;resetGeometry();resetDresden();}current=d;}render();}
     return open;
   }
   function mount(){
@@ -1407,6 +1613,38 @@
 #soulkinEclipsePanel .se-parallel-rowkin{display:flex;align-items:center;justify-content:center;gap:3px;margin-top:1px;font-size:10px}
 #soulkinEclipsePanel .se-parallel-rowkin .se-parallel-kin{padding:1px 2px}
 
+
+#soulkinEclipsePanel .se-dresden{display:grid;gap:7px;min-width:0}
+#soulkinEclipsePanel .se-dresden-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+#soulkinEclipsePanel .se-dresden-tabs button{min-width:0;font-size:13px;padding:5px 3px;white-space:normal;overflow-wrap:anywhere}
+#soulkinEclipsePanel .se-dresden-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+#soulkinEclipsePanel .se-dresden-options select,#soulkinEclipsePanel .se-dresden-index{min-width:0;max-width:100%;font:13px Arial,sans-serif;border:1px solid #807263;border-radius:3px;background:#fff9;color:inherit;padding:5px}
+#soulkinEclipsePanel .se-dresden-status{display:grid;grid-template-columns:1fr minmax(0,1fr);align-items:center;gap:5px;font-size:12px}
+#soulkinEclipsePanel .se-dresden-status button{font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:4px}
+#soulkinEclipsePanel .se-dresden-nav{display:grid;grid-template-columns:40px 1fr 40px;gap:5px;align-items:center}
+#soulkinEclipsePanel .se-dresden-position{display:flex;align-items:center;justify-content:center;gap:4px;font-size:12px}
+#soulkinEclipsePanel .se-dresden-index{width:80px;text-align:right;padding:3px 4px}
+#soulkinEclipsePanel .se-dresden-meta{display:grid;gap:3px;font-size:11px;line-height:1.35;color:#625841}
+#soulkinEclipsePanel .se-dresden-meta strong{font-size:13px;color:#161616}
+#soulkinEclipsePanel .se-dresden-table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:2px;text-align:center;font-size:12px;font-variant-numeric:tabular-nums}
+#soulkinEclipsePanel .se-dresden-table th{padding:3px 1px;border-radius:2px;font-size:11px;background:#d9ccb3}
+#soulkinEclipsePanel .se-dresden-table .se-dresden-ghead{width:39px}
+#soulkinEclipsePanel .se-dresden-column small,#soulkinEclipsePanel .se-dresden-g small{display:block;font-size:10px;font-weight:normal}
+#soulkinEclipsePanel .se-dresden-table .se-dresden-column{overflow-wrap:anywhere}
+#soulkinEclipsePanel .se-dresden-table td{padding:0;vertical-align:middle}
+#soulkinEclipsePanel .se-dresden-cell{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1px;width:100%;min-height:31px;min-width:0;padding:3px 1px;font-size:11px;white-space:nowrap;line-height:1.2}
+#soulkinEclipsePanel .se-dresden-table[data-view="g"] .se-dresden-cell{flex-direction:row;gap:10px;font-size:13px;justify-content:space-between;padding:4px 10px}
+#soulkinEclipsePanel .se-dresden-table[data-view="g"] .se-dresden-date{min-width:85px;text-align:left}
+#soulkinEclipsePanel .se-dresden-table[data-view="cube"] .se-dresden-cell strong{font-size:12px}
+#soulkinEclipsePanel .se-dresden-cell small{font-size:10px;color:#625841}
+#soulkinEclipsePanel .se-dresden-cell.se-dresden-current{outline:2px solid #b78a26;outline-offset:-2px}
+#soulkinEclipsePanel .se-dresden-detail{display:grid;gap:5px;padding:7px;border:1px solid #c7b89a;background:#fff5;border-radius:3px;font-size:12px}
+#soulkinEclipsePanel .se-dresden-detailhead{display:flex;justify-content:space-between;align-items:center;gap:6px}
+#soulkinEclipsePanel .se-dresden-detailhead strong{font-size:15px}
+#soulkinEclipsePanel .se-dresden-go{font-size:12px}
+#soulkinEclipsePanel .se-dresden-codes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#soulkinEclipsePanel .se-dresden-codes>div{display:grid;gap:3px;justify-items:center;min-width:0;text-align:center;font-size:11px}
+
 `;
     document.head.append(css);
     toggle=btn("longCountLevel",lex()[0],()=>setVisible(!open));toggle.id="eclipseButton";toggle.setAttribute("aria-pressed","false");
@@ -1423,7 +1661,7 @@
     byId("languageSelect")?.addEventListener("change",render);
     update();
   }
-  window.SoulkinEclipse={getState,update,setVisible,getSeries,getEchoes,getGeometry:geometryDescribe,getRotations,getToneGeometry,getParallelRoutes,getEvents:()=>events.map(({day,kind,type,source})=>({day,kind,type,source}))};
+  window.SoulkinEclipse={getState,update,setVisible,getSeries,getEchoes,getGeometry:geometryDescribe,getRotations,getToneGeometry,getParallelRoutes,getDresdenPatterns,getDresdenPattern,getEvents:()=>events.map(({day,kind,type,source})=>({day,kind,type,source}))};
   window.updateSoulkinEclipse=update;
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount,{once:true});else mount();
 })();
